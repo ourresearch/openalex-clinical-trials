@@ -53,6 +53,10 @@ def check_crosswalks():
         at = [i for i, k in enumerate(same) if k in ("status", "type", "nearest", "could_be")]
         used = {x for m in js.values() for i in at for x in m[i].split()}
         need(used <= ids, f"{name}: not on the list: {sorted(used - ids)}")
+        if "standards" in d:   # the other standards' terms: the same in both files, and only our values
+            std = {(n, w["term"]): (text(w.get("id")), text(w["match"])) for n, ws in d["standards"].items() for w in ws}
+            need(std == {(r["list"], r["their_word"]): (r["nearest"], r["match"]) for r in rows(CROSS / f"{name}.csv") if r["kind"] == "standard"}, f"{name}: the standards differ")
+            need({v[0] for v in std.values()} - {""} <= ids, f"{name}: a standard's term leads to a value that isn't on the list")
         given = sum(1 for m in js.values() if m[0])
         print(f"  {name}: {len(ids)} values; {len(js)} words from {len({k[0] for k in js})} registries; {given} of them give a {field}, the other {len(js) - given} give none")
 
@@ -113,7 +117,7 @@ def grouping():
     right = sum(hand[("protocol code", "isrctn:" + r["isrctn"])]["join_is_right"] == "yes" for r in other)
     print(f"  joins by protocol code, British records: {len(rs) - len(other)} of {len(rs)} lead to the printed number; of the other {len(other)}, read by hand, {right} are right")
     c = collections.Counter((r["reviewer_verdict"], r["confidence"]) for r in once(rows(g / "shared_code_joins.csv"), pair, "shared_code_joins.csv"))
-    print(f"  joins by protocol code, Canada and Taiwan: the model says the same, with high confidence, for {c[('same', 'high')]} of {sum(c.values())}")
+    print(f"  joins by protocol code, Canada and Taiwan: the model says the same, with high confidence, for {c[('same', 'high')]} of {sum(c.values())}, and with medium confidence for {c[('same', 'medium')]}")
 
     second = {tuple(r[k] for k in pair): r for r in rows(g / "second_reader.csv") if r["drawn_as"].startswith("known")}
     for rubric in ("ISRCTN with ClinicalTrials.gov", "any two registries"):
@@ -121,12 +125,12 @@ def grouping():
         once(known, pair + ("known_answer",), "reviewer_known_answers.csv")
         print(f"  the first model on known answers, {rubric}:")
         for (truth, verdict), k in sorted(collections.Counter((r["known_answer"], r["verdict"] + ", " + r["confidence"]) for r in known).items()):
-            print(f"    really {truth:10} called {verdict:18} {k}")
+            print(f"    reference {truth:10} called {verdict:18} {k}")
         medium = [r for r in known if r["known_answer"] == "same" and (r["verdict"], r["confidence"]) == ("same", "medium") and tuple(r[k] for k in pair) in second]
         if medium:
             yes = sum((second[tuple(r[k] for k in pair)]["second_reader_verdict"], second[tuple(r[k] for k in pair)]["confidence"]) == ("same", "high") for r in medium)
-            print(f"    the second model on the {len(medium)} really the same that the first called the same with medium confidence: the same, with high confidence, for {yes}")
-    for k, label in (("known same", "really the same"), ("known different", "really different")):
+            print(f"    the second model on the {len(medium)} of the same trial that the first called the same with medium confidence: the same, with high confidence, for {yes}")
+    for k, label in (("known same", "of one trial"), ("known different", "of different trials")):
         s = [r for r in second.values() if r["drawn_as"] == k]
         print(f"  the second model alone, pairs {label}: the same, with high confidence, for {sum((r['second_reader_verdict'], r['confidence']) == ('same', 'high') for r in s)} of {len(s)}")
 

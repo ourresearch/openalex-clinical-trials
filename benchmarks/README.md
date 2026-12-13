@@ -35,7 +35,7 @@ Explained in [when two registrations are one trial](../docs/grouping-registratio
 | `hand_check_isrctn.csv` | 200 joins between ISRCTN and ClinicalTrials.gov that we read by hand: sample 1 under the first rule, sample 2 under the stricter one |
 | `shared_code_vs_printed.csv` | 426 British records joined by protocol code and title that also print a number, and whether the two agree |
 | `shared_code_joins.csv` | The reviewer on joins made by protocol code and title |
-| `reviewer_known_answers.csv` | The reviewer on pairs whose answer we knew |
+| `reviewer_known_answers.csv` | The reviewer on pairs with a known answer: records that print each other's number, most of them agreeing on a second fact too, and records beside their trial's closest sister |
 | `second_reader.csv` | The second reader on pairs the reviewer called the same with medium confidence, and on controls. `drawn_as` says which: `known same` and `known different` have a known answer |
 | `screen.csv` | The small model that reads near titles first, beside the reviewer's verdict on the same pairs |
 | `blind_test.csv` | 343 records with their printed number hidden: how many near titles the search found, whether the printed trial was one of them, the trial the record joined, and the outcome |

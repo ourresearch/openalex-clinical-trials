@@ -43,10 +43,10 @@ We chose one record for the whole trial because people ask about trials: how man
 | What they share | Also needed |
 |---|---|
 | Each prints the other's number | The same acronym, the same sponsor, or 30% of the title's words |
-| One prints the other's number, or both print one EU number | The same acronym and a similar title or sponsor; or 60% of the title's words; or 40% and the same sponsor |
+| One prints the other's number, or both print one EU number | The same acronym, with 20% of the title's words or nearly the same sponsor name; or 60% of the title's words; or 40% and the same sponsor |
 | The same protocol code | 60% of the title's words, and no difference in phase |
 
-"The title's words" means the words the two titles share, as a part of all the words in either one. Common words such as "study" and "randomized", and words of one or two letters, don't count. "The same sponsor" means that the names match once they are compared in the same way.
+"30% of the title's words" means that the words found in both titles are 30% of all the different words in the two. Each record may have a public title and a scientific one, and the closest pair counts. A German or Chinese title shares few words with an English one, so most such pairs go on to the next step. Common words such as "study" and "randomized", and words of one or two letters, don't count. "The same sponsor" means that a sponsor or collaborator named in one record shares at least half the words of its name with one in the other, counted the same way.
 
 The second row is stricter because a number printed on one side only is often a related study's. A pair is not joined by rule if either record is tied as strongly to a second record of the other registry, or if only one of the two calls itself a sub-study.
 
@@ -56,32 +56,34 @@ The second row is stricter because a number printed on one side only is often a 
 
 When a pair rests on titles alone, a model must also have read and rejected every sister trial whose title is as near.
 
-**5. Check the whole group.** The strongest evidence joins first: printed numbers, then codes, then titles. A trial holds at most five registrations and at most one from each registry. The limit of five stops one wrong link from chaining many trials together, and a sixth registration is kept out until somebody looks at it. Two records that were judged different never end up in one trial through a third. And a third registry's record can't be the only thing that links a ClinicalTrials.gov trial to an ISRCTN one.
+**5. Check the whole group.** The strongest evidence joins first: printed numbers, then codes, then titles. A trial holds at most five registrations and at most one from each registry. The limit of five stops one wrong link from chaining many trials together. It is a safeguard for now: few trials reach it with eight registries, and we expect to raise it as we add more. Two records that were judged different never end up in one trial through a third. And a third registry's record can't be the only thing that links a ClinicalTrials.gov trial to an ISRCTN one, because those two are matched with each other first, by a rule we checked by hand.
 
 **6. If it is still open, wait.** A new record that may belong to a trial we already have is left out of OpenAlex until that is settled. A trial that is missing is easier to fix than one that is there twice. But a wait can be long: the models read a pair again only when one of the two records changes.
 
-Near titles alone never join two records. All of this runs every night on new and changed records, and the [code is public](https://github.com/ourresearch/openalex-walden/tree/main/notebooks/clinical_trials/sources/registry_pairs).
+No rule joins two records on their titles alone: a model always reads both first. All of this runs every night on new and changed records, and the [code is public](https://github.com/ourresearch/openalex-walden/tree/main/notebooks/clinical_trials/sources/registry_pairs).
 
 ## How often it is right
 
-In short: we found very few wrong joins, and records that print no number are where we fall short. About one in eight of those would become a second copy of a trial, and about one in seven would be left out.
+In short: we found very few wrong joins. What we miss more often is a join that should be there.
 
-These tests check one join at a time, nearly always with a ClinicalTrials.gov record. We haven't checked a sample of whole trials with three or more registrations.
+These tests check one join at a time, nearly always with a ClinicalTrials.gov record. We haven't checked a sample of whole trials with three or more registrations. And most of them lean on the numbers that registrants print, which are sometimes a related study's. Where our answer and the printed number disagreed, we read both records. Where they agreed, we mostly didn't, so a mistake that both make would go unseen.
 
 **Joins by printed number.** We read 100 pairs that our first rule had joined between ISRCTN and ClinicalTrials.gov, and 95 were right. The five wrong ones had all printed a related study's number. One was a British trial of exercise for people with chronic kidney disease ([ISRCTN36489137](https://www.isrctn.com/ISRCTN36489137)) that prints the number of a study of [handgrip exercise before dialysis](https://clinicaltrials.gov/study/NCT01061008). We made the rule stricter, drew 100 new pairs, and all 100 were right.
 
-**Joins by protocol code.** Some British records that share a protocol code and most of the title with a ClinicalTrials.gov record also print a number, so we could check the one against the other. They agreed for 419 of 426. We read the other seven. In five the join is right, because the trial is registered twice or the printed number is a mistake. In two it is wrong, because the code is an earlier trial's: the Canadian trial [ISRCTN12367952](https://www.isrctn.com/ISRCTN12367952) prints the code of [its pilot](https://clinicaltrials.gov/study/NCT06878443). The first model also read 260 such joins from Canada and Taiwan, and agreed with all of them.
+**Joins by protocol code.** For some pairs of a British record and a ClinicalTrials.gov one that share a protocol code and most of the title, one of the two also prints a number from the other registry, so we could check the code against it. They agreed for 419 of 426. We read the other seven. In five the join is right, because the trial is registered twice or the printed number is a mistake. In two it is wrong, because the code is an earlier trial's: the Canadian trial [ISRCTN12367952](https://www.isrctn.com/ISRCTN12367952) prints the code of [its pilot](https://clinicaltrials.gov/study/NCT06878443). The first model also read 260 such joins from Canada and Taiwan. It called all of them the same trial, 257 with high confidence and 3 with medium. That shows that the model and the rule agree, not that both are right.
 
-**The models on known answers.** We gave them pairs whose answer we knew, with the number that gives it away removed or a wrong one put in. The table counts the pairs that the first model called the same with high confidence.
+**The models on pairs with a known answer.** Most of the pairs that are the same trial print each other's number and agree on a second fact, such as the sponsor's code in the title. The different ones are hard on purpose: a record beside its trial's closest sister, from the same sponsor and with the most similar title. We removed the number that gives the answer away, or put the sister's in. The table counts the pairs that the first model called the same with high confidence.
 
-| Pairs | Really the same | Really different |
+| Pairs | The same trial | Different trials |
 |---|---:|---:|
 | ISRCTN and ClinicalTrials.gov | 40 of 40 | 0 of 50 |
 | Other registries, many in two languages | 74 of 85 | 0 of 81 |
 
-It called 10 of the other 11 the same with medium confidence, which is why there is a second model. That one joined 9 of the 10. On its own, it was sure of 82 of the 85, and wrongly sure of 1 of the 81. The small model that reads near titles first kept all 186 pairs that the first model was sure of, and dropped 260 of 285 near titles drawn at random.
+It called 10 of the other 11 the same with medium confidence. We added the second model after seeing that, and it joined 9 of the 10. None of the different pairs reached it here, so this test doesn't show how often it would join one wrongly. When we gave it every pair, it was sure of 82 of the 85, and wrongly sure of 1 of the 81.
 
-**A record with its number hidden.** What happens to a record that prints no number? We took 343 that print a ClinicalTrials.gov number, nearly all of them Swiss or Argentine and so mostly in German, French or Spanish. We drew 200 at random, and chose the other 143 because a sister trial looks much like theirs. We removed the number from both records and ran the steps above, looking for pairs by title only.
+The small model that reads near titles first kept all 186 pairs that the first model was sure of, and dropped 260 of 285 near titles drawn at random. Neither saw the printed numbers.
+
+**A record with its number hidden.** Can we find a record's trial without its number? We took 343 that print a ClinicalTrials.gov number, nearly all of them Swiss or Argentine and so mostly in German, French or Spanish. We drew 200 at random, and chose the other 143 because a sister trial looks much like theirs. We removed the number from both records and ran the steps above, looking for pairs by title only.
 
 | What happened | Drawn at random | Chosen for a look-alike |
 |---|---:|---:|
@@ -92,11 +94,13 @@ It called 10 of the other 11 the same with medium confidence, which is why there
 
 We read the six that joined another trial, and in each the join is right and the printed number is a related study's. One is a [Swiss record](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/44869) titled LEAP-003, a trial of two cancer drugs. It prints the number of [LEAP-004](https://clinicaltrials.gov/study/NCT03776136). We joined it to [LEAP-003](https://clinicaltrials.gov/study/NCT03820986). We didn't read the 248 that joined the trial they print.
 
-So none of the 254 joins is known to be wrong. But every one of these records has a right trial to find, and a record that has none might be tempted by a look-alike. So we took the right trial away and ran the test again. 258 of the records still had a similar title to choose from. None joined it: 12 were left to wait, and the rest started a trial of their own, which is then the right answer.
+So none of the 254 joins is known to be wrong. But nearly all of these records have a right trial to find, and a record that has none might be tempted by a look-alike. So we ran the test again with the right trial taken off the list: the one the record prints, or in eight cases the one we had found to be right. 258 of the records still had a similar title to choose from. None joined one of those: 12 were left to wait, and the rest started a trial of their own, which is then the right answer.
 
-The cost shows in the last row of the table. We read all 40 of those records. At least 37 have a trial on ClinicalTrials.gov already, so each would become a second copy of it. For most of them, the title search never found the right one, because a Swiss record often has a title for the public and not the scientific one. One is called just ["PEERLESS-Studie"](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/60873).
+The misses are in the last row of the table. We read all 40 of those records. At least 37 have a trial on ClinicalTrials.gov already, so each would become a second copy of it. For most of them, the title search never found the right one, because a Swiss record often has a title for the public and not the scientific one. One is called just ["PEERLESS-Studie"](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/60873).
 
-**Looking harder for duplicates.** So before we add a registry, we take a sample of the records that would become new trials and search for each one with more effort. A model writes the searches, in English, for ClinicalTrials.gov's own search and for ISRCTN, and reads what comes back. That tells us how many duplicates a registry would bring. To know whether the search can be trusted, we first ran it on records whose trial we knew, with the number hidden:
+This doesn't tell us how many of the records that really print no number will be duplicates. All of these print one, so they have a ClinicalTrials.gov record to find. Many of the others may have none.
+
+**Looking harder for duplicates.** To find that out, before we add a registry, we take a sample of the records that would become new trials and search for each one with more effort. A model writes the searches, in English, for ClinicalTrials.gov's own search and for ISRCTN, and reads what comes back. That tells us how many duplicates a registry would bring. To know whether the search can be trusted, we first ran it on records whose trial we knew, with the number hidden:
 
 | Registry | Its trial was found |
 |---|---:|
@@ -110,7 +114,7 @@ The pairs and verdicts behind these numbers are in [benchmarks/data/grouping](..
 
 ## Which registration speaks for the trial
 
-A trial's record shows one registration's title, status, dates and size, and never a mix of two. ClinicalTrials.gov's comes first when there is one, because its records are the most detailed and papers cite its numbers most. Next comes the earliest registration in a registry that describes whole trials, such as ISRCTN or Germany's. A notice that describes only one country's part leads only when nothing else registers the trial, and then the earliest one does.
+A trial's record shows one registration's title, status, dates and size, and never a mix of two. ClinicalTrials.gov's comes first when there is one, because its records are the most detailed and papers cite its numbers most. Next comes the earliest registration in a registry that describes whole trials, such as ISRCTN or Germany's. A notice that describes only one country's part leads only when nothing else registers the trial, and then the earliest one does. Its status still isn't the whole trial's, so it stays on the registration, and the trial's own status is empty ([why](trial-statuses.md#how-other-registries-words-fit)).
 
 ## When we get it wrong
 

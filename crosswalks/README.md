@@ -30,7 +30,7 @@ One row for each word of each registry.
 | `note` | What the registry means by it, and any rule we apply |
 | `url` | Where we read it |
 
-For two registries, the word isn't enough. ISRCTN's "Stopped" becomes Terminated only when the record reports participants. Argentina's file has no update dates, so we use its open statuses only for trials that began in the last five years. These rules are under `rules` in the JSON.
+For two registries, the word isn't enough. ISRCTN's "Stopped" becomes Terminated only when the record reports participants. Argentina's file has no update dates, so we use its open statuses only for trials that began in the last five years, and we don't use its "Activo incorporando pacientes" (active and recruiting) for observational studies or ones its health ministry funds. These rules are under `rules` in the JSON.
 
 ## intervention-types.csv
 
@@ -43,11 +43,11 @@ One row for each word of each registry (`kind` = `registry`) and of each standar
 | `their_word`, `english`, `their_code` | The word, our English for it where it needs one, and its code where the standard has one |
 | `nearest` | Our closest type |
 | `match` | See above |
-| `type` | The type a treatment gets from this word. Empty when the word doesn't settle it, even if one of ours is near |
+| `type` | Registries only: the type a treatment gets from this word. Empty when the word doesn't settle it, even if one of ours is near. For a standard's terms, use `nearest` and `match` |
 | `note`, `url` | What the word covers, and where we read it |
 
 A registry with one row and no word gives its treatments no type.
 
 ## Two lists we left out
 
-We also compared the treatment types with the Research Activity Codes of the UK's Health Research Classification System and with Cochrane's classification. Their terms don't allow them in a CC0 file, so the comparison is described in the [document](../docs/intervention-types.md) and not copied here.
+We also compared the treatment types with the Research Activity Codes of the UK's Health Research Classification System and with Cochrane's classification. Their terms don't allow them in an open file like this one, so the comparison is described in the [document](../docs/intervention-types.md) and not copied here.

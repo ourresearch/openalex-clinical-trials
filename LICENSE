@@ -34,9 +34,12 @@ named so that a reader can find them in their source, and they stay under their
 owners' terms:
 
 - ClinicalTrials.gov's values and definitions are a work of the US government.
-- NCI Thesaurus codes and terms are from the US National Cancer Institute, under
-  CC BY 4.0. We took CDISC's and ICH M11's lists from there.
-- ICH M11 is copyright ICH, which allows reuse with this acknowledgment. The
-  comparison with our list is ours.
+- NCI Thesaurus codes and terms are from the US National Cancer Institute
+  (https://evsexplore.semantics.cancer.gov), under CC BY 4.0:
+  https://creativecommons.org/licenses/by/4.0/
+  We took CDISC's and ICH M11's lists from there.
+- ICH M11 (Clinical Electronic Structured Harmonised Protocol, 2025) is
+  copyright ICH (https://www.ich.org), which allows reuse with this
+  acknowledgment. The comparison with our list is ours.
 - HL7 FHIR codes are from HL7 International. The FHIR specification is CC0.
 - Each registry's words are from that registry. The crosswalks give the link.
