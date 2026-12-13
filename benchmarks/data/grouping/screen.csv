@@ -1,0 +1,586 @@
+drawn_as,record_1,record_2,screen_lets_through,reviewer_verdict,confidence
+near title,drks:DRKS00040588,humres:SNCTP000005124,no,different,high
+near title,renis:IS003990,tfda:9607276,no,different,high
+cited,humres:SNCTP000004059,nct:NCT04015817,yes,same,high
+cited,humres:SNCTP000002021,nct:NCT02854631,yes,same,high
+near title,drks:DRKS00037949,isrctn:ISRCTN20081026,no,different,high
+cited,humres:SNCTP000001670,nct:NCT02216084,yes,same,high
+near title,renis:IS002403,tfda:1091490762,no,different,high
+cited,humres:SNCTP000002544,nct:NCT03111407,yes,same,high
+cited,renis:IS002198,nct:NCT03470922,yes,same,high
+cited,renis:IS002654,nct:NCT03778931,yes,same,high
+cited,humres:SNCTP000001528,nct:NCT02552537,yes,same,medium
+cited,renis:IS005282,nct:NCT07266831,yes,same,high
+near title,humres:SNCTP000004561,healthcanada:290557,no,different,high
+near title,humres:SNCTP000004905,isrctn:ISRCTN33520468,yes,unsure,medium
+cited,renis:IS002465,nct:NCT03460704,yes,same,medium
+cited,renis:IS002744,nct:NCT03762265,yes,same,high
+near title,humres:SNCTP000005696,healthcanada:299358,no,different,high
+near title,drks:DRKS00039177,nct:NCT03518619,no,different,high
+near title,humres:SNCTP000005945,drks:DRKS00036216,no,different,high
+near title,drks:DRKS00041720,humres:SNCTP000007160,no,different,high
+near title,renis:IS004797,humres:SNCTP000007192,no,different,high
+cited,renis:IS001560,nct:NCT02665364,yes,same,high
+near title,drks:DRKS00042025,healthcanada:275138,no,different,high
+near title,humres:SNCTP000004437,healthcanada:204560,no,different,high
+near title,drks:DRKS00037127,tfda:1025032496,no,different,high
+cited,humres:SNCTP000003495,nct:NCT04169646,yes,same,medium
+near title,drks:DRKS00040809,nct:NCT03333122,no,different,high
+near title,humres:SNCTP000004866,tfda:1066061297,no,different,high
+near title,drks:DRKS00039893,isrctn:ISRCTN21981284,no,different,high
+near title,humres:SNCTP000005994,drks:DRKS00037163,no,different,high
+cited,renis:IS001968,nct:NCT03242928,yes,same,high
+cited,renis:IS004525,nct:NCT05563220,yes,same,high
+cited,renis:IS001168,nct:NCT02052310,yes,same,high
+cited,renis:IS002362,nct:NCT03148418,yes,same,high
+cited,renis:IS005160,nct:NCT07096843,yes,same,high
+cited,renis:IS002463,nct:NCT03884101,yes,same,high
+cited,renis:IS004927,nct:NCT06064929,yes,same,high
+cited,renis:IS003324,nct:NCT04788511,yes,same,high
+cited,renis:IS002296,nct:NCT01451450,no,different,high
+near title,drks:DRKS00041600,humres:SNCTP000002562,no,different,high
+cited,humres:SNCTP000001182,nct:NCT02274727,yes,same,medium
+cited,renis:IS004965,nct:NCT04613596,yes,same,high
+cited,humres:SNCTP000001259,nct:NCT02358031,yes,same,medium
+cited,renis:IS002988,nct:NCT04100018,yes,same,high
+cited,humres:SNCTP000001585,nct:NCT02589418,yes,same,high
+cited,renis:IS002282,nct:NCT02014636,no,different,high
+cited,humres:SNCTP000002718,nct:NCT03397810,yes,same,medium
+cited,humres:SNCTP000002300,nct:NCT02908685,yes,same,medium
+near title,drks:DRKS00038175,nct:NCT03739034,no,different,high
+near title,drks:DRKS00036688,healthcanada:306152,no,different,high
+near title,drks:DRKS00037627,healthcanada:268103,no,different,high
+near title,drks:DRKS00042378,nct:NCT05318235,no,different,high
+near title,renis:IS001318,tfda:9707949,no,different,high
+near title,drks:DRKS00036182,humres:SNCTP000006298,no,different,high
+near title,drks:DRKS00035945,isrctn:ISRCTN11820725,no,different,high
+near title,humres:SNCTP000003901,nct:NCT05575895,no,different,high
+cited,humres:SNCTP000001238,nct:NCT02136069,yes,same,high
+cited,renis:IS004992,nct:NCT06679140,yes,same,high
+near title,humres:SNCTP000005600,healthcanada:252178,no,different,high
+near title,humres:SNCTP000003439,nct:NCT06840782,no,different,high
+cited,renis:IS000686,nct:NCT01642004,yes,same,high
+cited,renis:IS003809,nct:NCT04379713,yes,same,medium
+cited,renis:IS000237,nct:NCT01595438,yes,unsure,medium
+near title,humres:SNCTP000002843,drks:DRKS00040145,no,different,high
+cited,renis:IS001795,nct:NCT03114657,yes,unsure,medium
+near title,humres:SNCTP000005776,healthcanada:264918,no,different,high
+near title,renis:IS004072,humres:SNCTP000005591,yes,same,medium
+cited,renis:IS001926,nct:NCT03333109,yes,same,high
+near title,renis:IS000368,humres:SNCTP000000941,no,different,high
+near title,humres:SNCTP000006974,isrctn:ISRCTN69163448,no,different,high
+near title,drks:DRKS00036534,healthcanada:217993,no,different,high
+cited,renis:IS004530,nct:NCT06472076,yes,same,high
+cited,renis:IS004690,nct:NCT05976243,yes,same,high
+cited,humres:SNCTP000005057,nct:NCT04711252,yes,same,high
+cited,renis:IS000236,nct:NCT01715285,yes,same,high
+cited,renis:IS002200,nct:NCT02853604,yes,same,high
+cited,humres:SNCTP000004980,nct:NCT05423002,yes,same,medium
+cited,humres:SNCTP000003770,nct:NCT03336216,yes,same,medium
+cited,humres:SNCTP000003025,nct:NCT03481660,yes,same,high
+near title,humres:SNCTP000004422,tfda:1101491818,yes,same,low
+near title,drks:DRKS00040212,healthcanada:287921,no,different,high
+near title,humres:SNCTP000003160,isrctn:ISRCTN12615549,no,different,high
+near title,drks:DRKS00037131,humres:SNCTP000006493,no,different,high
+near title,humres:SNCTP000003775,nct:NCT02522884,yes,different,medium
+cited,humres:SNCTP000001236,nct:NCT02318823,yes,same,medium
+cited,humres:SNCTP000002937,nct:NCT03603678,yes,same,medium
+near title,humres:SNCTP000007188,isrctn:ISRCTN15871371,no,different,high
+near title,drks:DRKS00036204,nct:NCT07529444,no,different,high
+near title,drks:DRKS00042276,healthcanada:195247,no,different,high
+cited,humres:SNCTP000002305,nct:NCT03133442,yes,same,low
+cited,humres:SNCTP000002936,nct:NCT03338816,yes,unsure,low
+cited,humres:SNCTP000005060,nct:NCT04512235,yes,same,medium
+cited,renis:IS000317,nct:NCT01641939,yes,same,high
+near title,humres:SNCTP000005910,healthcanada:167933,no,different,high
+near title,drks:DRKS00037964,nct:NCT06810258,no,different,high
+cited,renis:IS005422,nct:NCT07634471,yes,same,high
+cited,renis:IS003314,nct:NCT03771898,yes,same,high
+cited,renis:IS004649,nct:NCT06054555,yes,same,high
+cited,renis:IS005313,nct:NCT07311850,yes,same,high
+near title,humres:SNCTP000003092,isrctn:ISRCTN16736293,yes,different,high
+near title,renis:IS003754,nct:NCT04084678,yes,same,high
+near title,humres:SNCTP000005524,drks:DRKS00040733,no,different,high
+near title,renis:IS001615,nct:NCT02879305,yes,different,high
+cited,renis:IS000872,nct:NCT02164864,yes,same,high
+near title,renis:IS003975,healthcanada:292688,no,different,high
+cited,humres:SNCTP000002032,nct:NCT02605447,yes,same,medium
+near title,humres:SNCTP000006995,isrctn:ISRCTN12299388,no,different,high
+cited,humres:SNCTP000002053,nct:NCT02792218,yes,unsure,medium
+near title,humres:SNCTP000003512,isrctn:ISRCTN87606522,no,different,high
+near title,humres:SNCTP000007213,healthcanada:255104,no,different,high
+near title,drks:DRKS00037779,isrctn:ISRCTN18692174,no,different,high
+cited,humres:SNCTP000001652,nct:NCT02657018,yes,same,medium
+near title,renis:IS003742,tfda:1091495616,yes,same,high
+near title,drks:DRKS00038586,isrctn:ISRCTN12121281,no,different,high
+cited,humres:SNCTP000004163,nct:NCT04589481,yes,same,medium
+near title,drks:DRKS00040200,isrctn:ISRCTN29691307,no,different,high
+cited,humres:SNCTP000002946,nct:NCT03628365,yes,same,medium
+cited,humres:SNCTP000002404,nct:NCT03153579,yes,same,medium
+cited,humres:SNCTP000002106,nct:NCT02778360,yes,same,high
+cited,humres:SNCTP000003225,nct:NCT03992326,yes,same,medium
+near title,drks:DRKS00040950,humres:SNCTP000005669,yes,different,high
+cited,renis:IS002908,nct:NCT03491215,yes,same,medium
+near title,humres:SNCTP000005336,healthcanada:213448,no,different,high
+near title,humres:SNCTP000005879,drks:DRKS00038604,no,different,high
+cited,humres:SNCTP000003324,nct:NCT04029025,yes,same,medium
+near title,renis:IS005075,nct:NCT06290141,no,different,high
+cited,renis:IS005201,nct:NCT05827081,yes,same,high
+cited,humres:SNCTP000003150,nct:NCT03156946,yes,same,high
+cited,humres:SNCTP000003727,nct:NCT04327466,yes,same,medium
+cited,humres:SNCTP000001510,nct:NCT01819077,yes,same,medium
+cited,humres:SNCTP000001158,nct:NCT01718808,yes,same,high
+near title,drks:DRKS00037704,nct:NCT06868121,no,different,high
+near title,humres:SNCTP000004253,isrctn:ISRCTN73971514,no,different,high
+cited,humres:SNCTP000002416,nct:NCT03105128,yes,unsure,medium
+near title,drks:DRKS00041988,healthcanada:239408,no,different,high
+near title,humres:SNCTP000006514,drks:DRKS00036915,no,different,high
+near title,drks:DRKS00039113,humres:SNCTP000005297,no,different,high
+near title,renis:IS001862,nct:NCT02659059,no,different,high
+cited,humres:SNCTP000003323,nct:NCT03783026,yes,same,medium
+cited,humres:SNCTP000003445,nct:NCT04141501,yes,same,high
+near title,renis:IS004433,humres:SNCTP000003016,no,different,high
+cited,humres:SNCTP000003209,nct:NCT03216772,yes,same,medium
+near title,drks:DRKS00040606,nct:NCT06103708,no,different,high
+cited,renis:IS005337,nct:NCT07532603,yes,same,medium
+near title,renis:IS002598,healthcanada:302544,no,different,high
+cited,renis:IS001338,nct:NCT02571777,yes,same,high
+cited,renis:IS001896,nct:NCT03299686,yes,same,high
+near title,humres:SNCTP000007000,healthcanada:288696,no,different,high
+cited,humres:SNCTP000002426,nct:NCT03133546,yes,same,medium
+near title,drks:DRKS00037160,isrctn:ISRCTN11714665,no,different,high
+cited,renis:IS001390,nct:NCT02999178,yes,same,high
+near title,drks:DRKS00035955,humres:SNCTP000004640,no,different,high
+near title,humres:SNCTP000002111,drks:DRKS00038924,no,different,high
+near title,drks:DRKS00039488,isrctn:ISRCTN20019630,no,different,high
+near title,drks:DRKS00036407,healthcanada:223307,no,different,high
+near title,renis:IS000068,tfda:1086013741,no,different,high
+near title,drks:DRKS00037199,humres:SNCTP000001965,yes,different,medium
+near title,renis:IS003473,humres:SNCTP000001453,no,different,high
+cited,humres:SNCTP000003837,nct:NCT04138238,yes,same,high
+cited,renis:IS000424,nct:NCT01455896,yes,same,medium
+cited,humres:SNCTP000006582,nct:NCT06861361,yes,same,high
+near title,renis:IS002219,healthcanada:189732,no,different,high
+cited,renis:IS004772,nct:NCT06081894,yes,same,high
+cited,renis:IS002366,nct:NCT03580369,yes,same,high
+cited,renis:IS004388,nct:NCT05463731,yes,different,medium
+near title,renis:IS004126,healthcanada:268835,no,different,high
+near title,renis:IS005058,nct:NCT07137598,yes,same,high
+cited,renis:IS005090,nct:NCT06948214,yes,same,high
+cited,renis:IS002787,nct:NCT03766581,yes,same,high
+cited,renis:IS004788,nct:NCT06454240,yes,same,high
+cited,renis:IS005088,nct:NCT07227402,yes,same,high
+near title,drks:DRKS00040428,humres:SNCTP000005190,no,different,high
+cited,humres:SNCTP000001989,nct:NCT02787005,yes,same,medium
+cited,humres:SNCTP000003647,nct:NCT04190602,yes,same,high
+cited,humres:SNCTP000003065,nct:NCT03766568,yes,same,medium
+near title,drks:DRKS00037853,humres:SNCTP000002394,no,different,high
+cited,humres:SNCTP000001384,nct:NCT02148887,yes,unsure,low
+cited,humres:SNCTP000002988,nct:NCT03669341,yes,same,medium
+near title,drks:DRKS00036210,tfda:1026006590,no,different,high
+near title,renis:IS004837,nct:NCT07085117,no,different,high
+near title,drks:DRKS00040661,nct:NCT02482051,no,different,high
+near title,drks:DRKS00036900,nct:NCT05053464,no,different,high
+cited,humres:SNCTP000004887,nct:NCT03766581,yes,same,high
+cited,renis:IS004770,nct:NCT06551324,yes,same,high
+near title,humres:SNCTP000002822,nct:NCT05506384,no,different,high
+near title,drks:DRKS00033299,isrctn:ISRCTN55767124,no,different,high
+cited,renis:IS004109,nct:NCT05822830,yes,same,medium
+cited,renis:IS000425,nct:NCT01580384,yes,same,medium
+near title,humres:SNCTP000004607,isrctn:ISRCTN75717636,no,different,high
+cited,renis:IS004796,nct:NCT05972629,yes,same,high
+near title,humres:SNCTP000005924,isrctn:ISRCTN81412545,yes,different,high
+near title,humres:SNCTP000006759,nct:NCT03409562,yes,different,high
+cited,renis:IS004669,nct:NCT05776004,yes,same,high
+near title,humres:SNCTP000002472,healthcanada:247087,no,different,high
+near title,humres:SNCTP000004197,healthcanada:165681,no,different,high
+near title,humres:SNCTP000005861,healthcanada:229702,no,different,high
+cited,renis:IS004954,nct:NCT06311721,yes,same,high
+cited,renis:IS004718,nct:NCT06570772,yes,same,high
+cited,renis:IS001131,nct:NCT02757352,yes,same,high
+near title,renis:IS002119,nct:NCT02370238,no,different,high
+near title,humres:SNCTP000006937,drks:DRKS00039750,no,different,high
+cited,renis:IS002806,nct:NCT04123366,yes,same,high
+near title,drks:DRKS00040437,humres:SNCTP000006614,no,different,high
+cited,renis:IS000890,nct:NCT01778049,yes,same,high
+near title,drks:DRKS00037127,humres:SNCTP000006760,no,different,high
+cited,humres:SNCTP000005151,nct:NCT05497713,yes,same,medium
+near title,renis:IS000068,tfda:1025005927,no,different,high
+cited,humres:SNCTP000000967,nct:NCT01890421,yes,same,low
+cited,humres:SNCTP000001327,nct:NCT02451111,yes,same,high
+near title,humres:SNCTP000005883,healthcanada:241979,no,different,high
+cited,humres:SNCTP000002343,nct:NCT03102320,yes,same,high
+cited,humres:SNCTP000002414,nct:NCT02676141,yes,same,medium
+near title,renis:IS001374,tfda:1159035784,no,different,high
+cited,renis:IS005162,nct:NCT06649110,yes,same,high
+cited,renis:IS002001,nct:NCT03338790,yes,same,high
+near title,renis:IS001782,nct:NCT02889796,no,different,high
+cited,renis:IS004896,nct:NCT06051617,yes,same,high
+cited,humres:SNCTP000004877,nct:NCT05235958,yes,same,high
+cited,humres:SNCTP000006114,nct:NCT06571981,yes,same,high
+cited,renis:IS004361,nct:NCT06106828,no,different,high
+cited,renis:IS005246,nct:NCT05856448,yes,same,high
+cited,humres:SNCTP000003785,nct:NCT03253120,yes,same,high
+near title,humres:SNCTP000004113,healthcanada:261053,no,different,high
+cited,humres:SNCTP000003920,nct:NCT04078152,yes,same,high
+cited,humres:SNCTP000006905,nct:NCT07138495,yes,unsure,low
+cited,humres:SNCTP000001843,nct:NCT02556203,yes,same,medium
+near title,drks:DRKS00035916,isrctn:ISRCTN91449949,no,different,high
+near title,drks:DRKS00041251,healthcanada:250232,no,different,high
+near title,drks:DRKS00036211,isrctn:ISRCTN12742775,no,different,high
+near title,drks:DRKS00036027,healthcanada:182187,no,different,high
+cited,humres:SNCTP000001668,nct:NCT02667379,yes,same,medium
+near title,humres:SNCTP000005218,healthcanada:271793,no,different,high
+near title,humres:SNCTP000005407,healthcanada:240395,no,different,high
+near title,renis:IS005006,healthcanada:283657,no,different,high
+cited,renis:IS004290,nct:NCT06045221,yes,same,high
+cited,renis:IS003755,nct:NCT04657991,yes,same,high
+near title,renis:IS003255,nct:NCT07481747,no,different,high
+near title,renis:IS000210,healthcanada:211268,no,different,high
+near title,renis:IS000351,isrctn:ISRCTN81765620,no,different,high
+near title,renis:IS001494,healthcanada:186280,no,different,high
+near title,renis:IS004556,healthcanada:213622,no,different,high
+near title,renis:IS001688,nct:NCT02561806,no,different,high
+cited,humres:SNCTP000001036,nct:NCT02154425,yes,same,high
+near title,renis:IS002887,nct:NCT03191162,no,different,high
+cited,humres:SNCTP000004081,nct:NCT04520841,yes,same,high
+cited,renis:IS005062,nct:NCT04521231,yes,same,high
+cited,humres:SNCTP000004410,nct:NCT04462536,yes,same,high
+near title,humres:SNCTP000001665,isrctn:ISRCTN38949950,no,different,high
+cited,humres:SNCTP000003976,nct:NCT04413032,yes,same,high
+cited,humres:SNCTP000002722,nct:NCT03150862,yes,same,high
+near title,humres:SNCTP000003165,nct:NCT01814397,no,different,high
+near title,drks:DRKS00040151,healthcanada:299762,no,different,high
+near title,humres:SNCTP000005990,healthcanada:297652,no,different,high
+cited,renis:IS001851,nct:NCT02953821,no,same,medium
+cited,humres:SNCTP000002888,nct:NCT03568227,yes,same,medium
+near title,drks:DRKS00040067,nct:NCT02027350,no,different,high
+cited,humres:SNCTP000004915,nct:NCT04516941,yes,same,medium
+near title,renis:IS003527,healthcanada:504669,no,different,high
+near title,renis:IS001822,nct:NCT04088396,no,different,high
+near title,humres:SNCTP000005476,healthcanada:303028,no,different,high
+cited,renis:IS000710,nct:NCT01697579,yes,same,high
+near title,renis:IS002977,humres:SNCTP000004564,yes,different,high
+cited,renis:IS000259,nct:NCT01351415,yes,same,high
+near title,renis:IS003862,nct:NCT07348393,no,different,high
+cited,renis:IS004031,nct:NCT04521478,yes,same,high
+near title,renis:IS002941,healthcanada:203327,no,different,high
+cited,renis:IS004146,nct:NCT05789082,yes,same,high
+near title,renis:IS001409,healthcanada:504441,no,different,high
+cited,humres:SNCTP000004818,nct:NCT04767555,yes,same,medium
+cited,renis:IS005041,nct:NCT07043400,yes,same,high
+cited,renis:IS001247,nct:NCT02003924,yes,same,high
+cited,humres:SNCTP000000050,nct:NCT01951625,yes,same,high
+near title,humres:SNCTP000001971,tfda:1076039585,no,different,high
+near title,drks:DRKS00040000,nct:NCT01662154,no,different,high
+cited,humres:SNCTP000002976,nct:NCT03600688,yes,same,high
+near title,humres:SNCTP000006222,renis:IS004111,no,different,high
+cited,humres:SNCTP000001047,nct:NCT01813019,yes,same,high
+cited,renis:IS004704,nct:NCT06741969,yes,same,high
+near title,drks:DRKS00035616,nct:NCT01701765,no,different,high
+cited,humres:SNCTP000001626,nct:NCT02615847,yes,same,medium
+cited,humres:SNCTP000002980,nct:NCT03603379,yes,same,high
+near title,humres:SNCTP000006984,isrctn:ISRCTN15021247,no,different,high
+near title,renis:IS005007,healthcanada:302135,no,different,high
+near title,renis:IS003271,tfda:1086005765,no,different,high
+cited,renis:IS002326,nct:NCT03178552,yes,same,high
+near title,renis:IS004639,humres:SNCTP000004414,no,different,high
+near title,humres:SNCTP000006045,healthcanada:289742,no,different,high
+cited,renis:IS000072,nct:NCT01490450,yes,same,high
+near title,renis:IS002081,healthcanada:286333,no,different,high
+cited,renis:IS003232,nct:NCT04320342,yes,unsure,medium
+near title,renis:IS003229,healthcanada:182628,no,different,high
+near title,drks:DRKS00041870,nct:NCT05998278,no,different,high
+cited,renis:IS003378,nct:NCT04837040,yes,same,high
+cited,renis:IS000571,nct:NCT01265784,no,different,high
+near title,humres:SNCTP000006237,isrctn:ISRCTN18183156,no,different,high
+cited,humres:SNCTP000003933,nct:NCT04440748,yes,same,medium
+near title,renis:IS002405,healthcanada:227308,no,different,high
+near title,drks:DRKS00039180,isrctn:ISRCTN65243663,no,different,high
+cited,humres:SNCTP000003752,nct:NCT03559699,yes,same,medium
+near title,drks:DRKS00040871,healthcanada:284925,no,different,high
+near title,drks:DRKS00039339,tfda:9711583,no,different,high
+near title,humres:SNCTP000004537,isrctn:ISRCTN32414363,no,different,high
+near title,humres:SNCTP000004235,healthcanada:174178,no,different,high
+near title,drks:DRKS00041726,humres:SNCTP000006517,no,different,high
+cited,renis:IS005151,nct:NCT07029555,yes,same,high
+cited,humres:SNCTP000002126,nct:NCT02929329,yes,same,high
+near title,drks:DRKS00035298,humres:SNCTP000002155,no,different,high
+near title,drks:DRKS00039479,humres:SNCTP000001915,no,different,high
+cited,renis:IS002037,nct:NCT03493854,yes,same,high
+cited,renis:IS005239,nct:NCT07225569,yes,same,high
+cited,renis:IS004719,nct:NCT06141473,yes,same,high
+near title,humres:SNCTP000003520,healthcanada:223421,no,different,high
+cited,renis:IS001884,nct:NCT02855164,yes,same,high
+near title,humres:SNCTP000001733,healthcanada:187713,no,different,high
+cited,renis:IS002388,nct:NCT03635983,yes,same,high
+cited,renis:IS004833,nct:NCT06492616,yes,same,high
+cited,humres:SNCTP000004735,nct:NCT05096325,yes,same,high
+cited,humres:SNCTP000000788,nct:NCT01624545,yes,same,medium
+near title,drks:DRKS00036020,isrctn:ISRCTN55332315,no,different,high
+near title,humres:SNCTP000002345,nct:NCT01960504,yes,different,high
+cited,humres:SNCTP000004466,nct:NCT04877561,yes,same,medium
+cited,humres:SNCTP000001229,nct:NCT02197416,yes,same,medium
+near title,renis:IS003471,tfda:1119012849,no,different,high
+cited,humres:SNCTP000003446,nct:NCT04151004,yes,same,high
+cited,renis:IS002793,nct:NCT04026165,no,unsure,medium
+near title,drks:DRKS00040452,nct:NCT02853890,no,different,high
+near title,drks:DRKS00042229,healthcanada:264322,no,different,high
+cited,humres:SNCTP000004950,nct:NCT04419558,yes,same,low
+near title,drks:DRKS00037651,nct:NCT07881029,no,different,high
+near title,drks:DRKS00041213,humres:SNCTP000006772,no,different,high
+cited,humres:SNCTP000003658,nct:NCT03996070,yes,different,medium
+near title,drks:DRKS00041249,humres:SNCTP000001955,no,different,high
+cited,renis:IS005204,nct:NCT05263934,yes,same,high
+near title,renis:IS001790,healthcanada:504603,no,different,high
+cited,renis:IS002199,nct:NCT02972840,yes,same,high
+cited,renis:IS000690,nct:NCT02181413,yes,same,high
+cited,renis:IS000861,nct:NCT02111564,yes,same,high
+cited,renis:IS004454,nct:NCT06256588,yes,same,high
+cited,renis:IS004414,nct:NCT04873362,yes,same,high
+near title,renis:IS000222,isrctn:ISRCTN46136861,no,different,high
+cited,renis:IS003499,nct:NCT04908202,yes,same,high
+cited,renis:IS004945,nct:NCT06532656,yes,same,high
+near title,humres:SNCTP000001298,drks:DRKS00038779,no,different,high
+near title,renis:IS004639,healthcanada:228676,no,different,high
+near title,humres:SNCTP000005689,healthcanada:244024,no,different,high
+cited,humres:SNCTP000002348,nct:NCT03640793,yes,same,high
+cited,humres:SNCTP000002393,nct:NCT02916680,yes,same,high
+near title,drks:DRKS00039384,healthcanada:248977,no,different,high
+near title,renis:IS002513,humres:SNCTP000003424,no,different,high
+cited,humres:SNCTP000002422,nct:NCT03522025,yes,same,medium
+cited,humres:SNCTP000004878,nct:NCT02427867,yes,same,high
+near title,humres:SNCTP000007181,isrctn:ISRCTN66828876,no,different,high
+cited,humres:SNCTP000002317,nct:NCT03216187,yes,same,high
+cited,humres:SNCTP000002439,nct:NCT04684186,yes,same,medium
+near title,renis:IS003029,healthcanada:221439,no,different,high
+near title,humres:SNCTP000004276,isrctn:ISRCTN19822753,no,different,high
+cited,humres:SNCTP000004683,nct:NCT05167084,yes,same,medium
+near title,renis:IS005062,healthcanada:197909,no,different,high
+near title,humres:SNCTP000004442,nct:NCT06674083,yes,different,medium
+near title,humres:SNCTP000006556,healthcanada:254048,no,different,high
+near title,humres:SNCTP000005303,tfda:1026006590,no,different,high
+near title,renis:IS002615,tfda:1036057227,no,different,high
+near title,drks:DRKS00031721,isrctn:ISRCTN15950448,no,different,high
+near title,renis:IS003928,humres:SNCTP000005527,no,different,high
+cited,renis:IS003055,nct:NCT04403646,yes,same,high
+cited,renis:IS001840,nct:NCT03125902,yes,same,high
+cited,renis:IS001019,nct:NCT02195479,yes,same,high
+near title,humres:SNCTP000004640,drks:DRKS00036623,no,different,high
+near title,renis:IS004124,healthcanada:296054,no,different,high
+near title,humres:SNCTP000007108,healthcanada:501624,no,different,high
+cited,renis:IS005031,nct:NCT05208047,yes,same,high
+cited,renis:IS000670,nct:NCT02106832,yes,same,medium
+near title,humres:SNCTP000006450,drks:DRKS00041239,no,different,high
+near title,drks:DRKS00035981,healthcanada:507167,no,different,high
+cited,humres:SNCTP000002646,nct:NCT03347630,yes,same,medium
+cited,humres:SNCTP000006039,nct:NCT06335628,yes,same,medium
+near title,renis:IS003097,isrctn:ISRCTN12138139,no,different,high
+cited,humres:SNCTP000002780,nct:NCT03510390,yes,same,medium
+cited,humres:SNCTP000004725,nct:NCT05028400,yes,same,medium
+cited,humres:SNCTP000001947,nct:NCT02946437,yes,same,medium
+near title,renis:IS001305,tfda:1106002103,no,different,high
+cited,humres:SNCTP000004599,nct:NCT04939259,yes,same,medium
+cited,humres:SNCTP000001671,nct:NCT02291029,yes,same,medium
+near title,humres:SNCTP000002153,nct:NCT03357224,no,different,high
+near title,drks:DRKS00034556,isrctn:ISRCTN01886640,no,different,high
+cited,humres:SNCTP000000826,nct:NCT01820572,yes,same,medium
+cited,humres:SNCTP000002054,nct:NCT02979067,yes,same,medium
+near title,humres:SNCTP000001088,healthcanada:218130,no,different,high
+near title,renis:IS004708,healthcanada:280128,yes,same,high
+near title,drks:DRKS00039217,nct:NCT04554420,no,different,high
+near title,renis:IS005096,healthcanada:245148,no,different,high
+near title,humres:SNCTP000004242,healthcanada:170495,no,different,high
+cited,renis:IS003173,nct:NCT04170543,yes,same,high
+cited,renis:IS001401,nct:NCT02879305,yes,same,high
+near title,humres:SNCTP000006892,healthcanada:286754,no,different,high
+near title,humres:SNCTP000006180,healthcanada:300627,no,different,high
+near title,renis:IS000915,nct:NCT02539225,no,different,high
+near title,drks:DRKS00037312,humres:SNCTP000006874,no,different,high
+near title,humres:SNCTP000006015,healthcanada:286754,no,different,high
+near title,humres:SNCTP000006735,healthcanada:174902,no,different,high
+cited,renis:IS003493,nct:NCT04454658,yes,same,high
+cited,renis:IS002227,nct:NCT03481660,no,different,high
+near title,humres:SNCTP000005155,drks:DRKS00033839,no,different,high
+near title,humres:SNCTP000005270,drks:DRKS00041533,no,different,high
+near title,humres:SNCTP000006283,healthcanada:260021,no,different,high
+cited,renis:IS000679,nct:NCT01663402,yes,same,high
+near title,drks:DRKS00040123,isrctn:ISRCTN17413599,no,different,high
+cited,renis:IS005187,nct:NCT05552326,yes,unsure,medium
+cited,humres:SNCTP000003800,nct:NCT04873219,yes,same,medium
+cited,humres:SNCTP000005974,nct:NCT06472336,yes,same,medium
+cited,humres:SNCTP000003418,nct:NCT03846752,yes,same,high
+cited,humres:SNCTP000002762,nct:NCT03426423,yes,same,medium
+cited,humres:SNCTP000001487,nct:NCT02098473,yes,same,high
+near title,humres:SNCTP000005154,healthcanada:273601,no,different,high
+cited,humres:SNCTP000003334,nct:NCT03684174,yes,same,high
+cited,humres:SNCTP000004693,nct:NCT04910685,yes,same,high
+cited,humres:SNCTP000001458,nct:NCT02461810,yes,same,medium
+near title,humres:SNCTP000005960,drks:DRKS00041282,yes,different,high
+near title,humres:SNCTP000003415,tfda:1091495962,yes,different,medium
+near title,drks:DRKS00034089,healthcanada:501475,no,different,high
+near title,humres:SNCTP000005895,isrctn:ISRCTN13770586,no,different,high
+cited,humres:SNCTP000001869,nct:NCT02205593,yes,same,medium
+cited,humres:SNCTP000004039,nct:NCT04510493,yes,same,high
+near title,humres:SNCTP000004967,healthcanada:203798,no,different,high
+cited,renis:IS001111,nct:NCT02998983,yes,same,high
+near title,drks:DRKS00042378,isrctn:ISRCTN69859970,no,different,high
+cited,renis:IS005292,nct:NCT07020832,yes,unsure,low
+cited,renis:IS000597,nct:NCT02015520,yes,same,high
+cited,renis:IS003010,nct:NCT04505722,yes,same,high
+cited,renis:IS001426,nct:NCT02397096,yes,same,high
+near title,drks:DRKS00038833,nct:NCT06288113,no,different,high
+near title,drks:DRKS00034870,healthcanada:506770,no,different,high
+cited,renis:IS004667,nct:NCT06003426,yes,same,medium
+near title,renis:IS004723,healthcanada:282666,yes,same,medium
+cited,humres:SNCTP000002614,nct:NCT03850158,yes,unsure,low
+near title,humres:SNCTP000003063,tfda:9921950,no,different,high
+cited,humres:SNCTP000004576,nct:NCT04680637,yes,same,medium
+near title,drks:DRKS00037489,humres:SNCTP000004598,yes,different,high
+near title,drks:DRKS00037715,isrctn:ISRCTN10929065,no,different,high
+cited,humres:SNCTP000005065,nct:NCT04552899,yes,same,high
+near title,drks:DRKS00037965,nct:NCT07753330,no,different,high
+cited,humres:SNCTP000000927,nct:NCT01266226,yes,same,medium
+cited,renis:IS005141,nct:NCT06793215,yes,same,high
+cited,renis:IS003634,nct:NCT05127434,yes,same,high
+cited,renis:IS004535,nct:NCT06317285,yes,same,high
+cited,renis:IS004230,nct:NCT05611801,yes,same,high
+near title,humres:SNCTP000006620,isrctn:ISRCTN93750927,no,different,high
+near title,humres:SNCTP000003198,healthcanada:251366,no,different,high
+near title,renis:IS003842,healthcanada:225889,no,different,high
+near title,drks:DRKS00041749,healthcanada:177497,no,different,high
+near title,renis:IS000947,nct:NCT02326025,no,different,high
+cited,renis:IS002729,nct:NCT03987919,yes,same,high
+near title,humres:SNCTP000005296,healthcanada:255857,no,different,high
+near title,drks:DRKS00034674,humres:SNCTP000007017,no,different,high
+cited,renis:IS000079,nct:NCT01575834,yes,same,high
+cited,humres:SNCTP000004317,nct:NCT04793555,yes,same,medium
+near title,renis:IS003222,tfda:1101498180,no,different,high
+near title,humres:SNCTP000005676,isrctn:ISRCTN05245917,no,different,high
+near title,renis:IS000091,nct:NCT01515202,no,different,high
+near title,drks:DRKS00039145,isrctn:ISRCTN28270972,no,different,high
+cited,humres:SNCTP000002277,nct:NCT03242837,yes,same,medium
+near title,drks:DRKS00035891,healthcanada:300680,no,different,high
+cited,humres:SNCTP000003466,nct:NCT04670601,yes,same,medium
+cited,humres:SNCTP000002850,nct:NCT04761341,yes,same,medium
+near title,drks:DRKS00040364,nct:NCT01067846,no,different,high
+cited,humres:SNCTP000004227,nct:NCT04652557,yes,same,medium
+cited,humres:SNCTP000002279,nct:NCT03269747,yes,same,medium
+near title,drks:DRKS00042025,healthcanada:253065,no,different,high
+cited,humres:SNCTP000002309,nct:NCT02981355,yes,same,high
+cited,humres:SNCTP000003099,nct:NCT03497260,yes,same,high
+near title,drks:DRKS00040367,isrctn:ISRCTN14131492,no,different,high
+near title,renis:IS005106,humres:SNCTP000004558,no,different,high
+cited,humres:SNCTP000003095,nct:NCT02864953,yes,same,medium
+cited,humres:SNCTP000002182,nct:NCT03300479,yes,same,high
+cited,humres:SNCTP000005344,nct:NCT04381650,yes,same,high
+near title,renis:IS005307,nct:NCT07284901,no,different,high
+near title,renis:IS001369,healthcanada:198754,no,different,high
+near title,renis:IS005190,healthcanada:502380,no,different,high
+cited,renis:IS002338,nct:NCT03635567,yes,same,high
+cited,renis:IS000996,nct:NCT02291289,yes,same,high
+near title,humres:SNCTP000003267,healthcanada:221807,no,different,high
+cited,renis:IS002159,nct:NCT03560466,yes,same,high
+near title,renis:IS003556,healthcanada:211145,no,different,high
+cited,renis:IS001520,nct:NCT02918019,yes,same,high
+cited,renis:IS000879,nct:NCT01728454,yes,same,medium
+cited,humres:SNCTP000002265,nct:NCT03214497,yes,same,medium
+cited,humres:SNCTP000002100,nct:NCT02861534,yes,same,high
+cited,humres:SNCTP000001189,nct:NCT02295267,yes,same,medium
+cited,renis:IS000709,nct:NCT01739348,yes,same,medium
+near title,drks:DRKS00037292,isrctn:ISRCTN15438979,no,different,high
+near title,drks:DRKS00040055,isrctn:ISRCTN56481825,no,different,high
+cited,humres:SNCTP000002837,nct:NCT03519815,yes,same,medium
+cited,humres:SNCTP000002224,nct:NCT03033511,yes,same,high
+cited,renis:IS004537,nct:NCT03568318,yes,different,medium
+cited,humres:SNCTP000002364,nct:NCT02670083,yes,unsure,medium
+near title,drks:DRKS00040655,humres:SNCTP000003954,no,different,high
+near title,drks:DRKS00035943,isrctn:ISRCTN05152123,no,different,high
+near title,humres:SNCTP000006228,isrctn:ISRCTN14213432,no,different,high
+cited,renis:IS003696,nct:NCT04821622,yes,same,high
+near title,drks:DRKS00036420,isrctn:ISRCTN54690027,no,different,high
+cited,humres:SNCTP000002626,nct:NCT03060018,yes,same,high
+near title,renis:IS001808,healthcanada:268388,no,different,high
+near title,renis:IS002951,tfda:1066025736,no,different,high
+cited,humres:SNCTP000003100,nct:NCT03652519,yes,same,medium
+cited,renis:IS004659,nct:NCT06307431,yes,same,high
+near title,humres:SNCTP000007184,healthcanada:279691,no,different,high
+near title,humres:SNCTP000005795,healthcanada:283961,no,different,high
+near title,renis:IS003271,humres:SNCTP000006651,no,different,high
+near title,humres:SNCTP000003808,drks:DRKS00038019,no,different,high
+cited,renis:IS004810,nct:NCT05360446,yes,same,high
+cited,renis:IS004971,nct:NCT06508658,yes,same,high
+cited,renis:IS002639,nct:NCT04072575,yes,same,high
+cited,renis:IS004666,nct:NCT04663308,yes,same,high
+cited,renis:IS004577,nct:NCT06252649,yes,same,high
+near title,humres:SNCTP000006457,isrctn:ISRCTN11272862,no,different,high
+cited,humres:SNCTP000003272,nct:NCT03937492,yes,same,medium
+near title,renis:IS002639,nct:NCT03345342,no,different,high
+near title,renis:IS003541,healthcanada:294923,no,different,high
+near title,drks:DRKS00036793,healthcanada:172109,no,different,high
+cited,renis:IS000546,nct:NCT01560624,yes,same,high
+near title,renis:IS002563,tfda:1086008400,yes,same,high
+near title,drks:DRKS00041666,isrctn:ISRCTN71238249,no,different,high
+near title,drks:DRKS00041938,nct:NCT06679491,no,different,high
+cited,humres:SNCTP000002326,nct:NCT03497598,yes,same,high
+cited,humres:SNCTP000004584,nct:NCT04845243,yes,same,medium
+cited,humres:SNCTP000001456,nct:NCT02044822,yes,same,medium
+cited,humres:SNCTP000002014,nct:NCT02980263,yes,same,medium
+near title,renis:IS003791,tfda:1101499161,yes,same,high
+cited,humres:SNCTP000004296,nct:NCT04379986,yes,same,medium
+cited,humres:SNCTP000006240,nct:NCT06067620,yes,same,high
+near title,humres:SNCTP000006494,isrctn:ISRCTN55316336,no,different,high
+near title,drks:DRKS00041315,isrctn:ISRCTN80619088,no,different,high
+near title,humres:SNCTP000005165,nct:NCT02287792,no,different,high
+near title,renis:IS002462,tfda:1066055444,no,different,high
+cited,humres:SNCTP000002460,nct:NCT03325270,yes,same,medium
+cited,humres:SNCTP000000625,nct:NCT01889290,yes,same,high
+near title,renis:IS000322,nct:NCT02588586,no,different,high
+near title,humres:SNCTP000003571,drks:DRKS00042294,no,different,high
+cited,humres:SNCTP000003250,nct:NCT03340688,yes,same,medium
+cited,renis:IS001207,nct:NCT02700919,yes,same,medium
+near title,renis:IS004577,isrctn:ISRCTN39913423,no,different,high
+cited,humres:SNCTP000004193,nct:NCT03731260,yes,same,high
+cited,renis:IS005393,nct:NCT06655896,yes,same,high
+cited,renis:IS004303,nct:NCT06039579,yes,same,high
+cited,renis:IS001861,nct:NCT01084252,yes,same,high
+near title,humres:SNCTP000002210,healthcanada:193499,yes,same,medium
+cited,renis:IS000272,nct:NCT01014208,yes,same,high
+cited,renis:IS004368,nct:NCT05251259,yes,same,high
+cited,renis:IS004406,nct:NCT05999799,yes,same,high
+near title,humres:SNCTP000006309,healthcanada:269748,no,different,high
+cited,renis:IS000669,nct:NCT02115347,no,different,high
+near title,renis:IS001011,healthcanada:180675,no,different,high
+near title,humres:SNCTP000006242,nct:NCT05817435,no,different,high
+cited,humres:SNCTP000005391,nct:NCT04827927,yes,same,high
+near title,drks:DRKS00036157,nct:NCT03984175,no,different,high
+near title,drks:DRKS00042566,isrctn:ISRCTN64254080,no,different,high
+near title,drks:DRKS00034315,isrctn:ISRCTN71463496,no,different,high
+cited,humres:SNCTP000000963,nct:NCT01065454,yes,same,medium
+cited,humres:SNCTP000003032,nct:NCT03721939,yes,same,high
+near title,drks:DRKS00037860,healthcanada:269892,no,different,high
+near title,drks:DRKS00037160,humres:SNCTP000004280,no,different,high
+cited,humres:SNCTP000001938,nct:NCT01794793,yes,same,medium
+near title,humres:SNCTP000006705,healthcanada:251727,no,different,high
+cited,humres:SNCTP000003529,nct:NCT03504020,yes,same,medium
+cited,humres:SNCTP000003709,nct:NCT03055026,yes,same,medium
+near title,renis:IS002492,isrctn:ISRCTN06473203,no,different,high
+cited,renis:IS005146,nct:NCT04534205,yes,same,high
+near title,humres:SNCTP000005023,healthcanada:229723,no,different,high
+near title,renis:IS005024,healthcanada:294939,yes,same,high
+cited,renis:IS000955,nct:NCT02606864,yes,same,high
+near title,renis:IS003826,healthcanada:192982,no,different,high
+cited,renis:IS004332,nct:NCT05852938,yes,same,high
+near title,renis:IS004281,nct:NCT05305547,no,different,high
+cited,renis:IS001238,nct:NCT02388906,yes,same,high
+near title,humres:SNCTP000004751,healthcanada:500258,no,different,high
+cited,renis:IS000466,nct:NCT01764841,yes,unsure,low
+near title,renis:IS002615,healthcanada:225389,no,different,high
+cited,renis:IS004281,nct:NCT05897541,yes,same,high
+near title,renis:IS002491,healthcanada:216073,no,different,high
+near title,renis:IS005290,nct:NCT04955964,no,different,high
+cited,renis:IS003412,nct:NCT04655976,yes,same,high
+cited,renis:IS000382,nct:NCT01575873,yes,same,high
+cited,renis:IS003492,nct:NCT04451772,yes,same,high
+cited,humres:SNCTP000003999,nct:NCT04245085,yes,same,medium
+cited,humres:SNCTP000001131,nct:NCT02510911,yes,same,medium

@@ -1,0 +1,286 @@
+kind,list,loaded_first,their_word,their_code,nearest,match,type,note,url
+standard,ICH M11 Intervention Type,,Drug,C1909,drug,exact,,,
+standard,ICH M11 Intervention Type,,Medical Device,C16830,device,exact,,,
+standard,ICH M11 Intervention Type,,Biologic,C307,biological,narrow,,,
+standard,ICH M11 Intervention Type,,Vaccine,C923,biological,narrow,,,
+standard,ICH M11 Intervention Type,,Non-Surgical Procedure,C218507,procedure,narrow,,,
+standard,ICH M11 Intervention Type,,Surgery,C15329,procedure,narrow,,,
+standard,ICH M11 Intervention Type,,Radiation,C15313,radiation,exact,,,
+standard,ICH M11 Intervention Type,,Behavioral,C15184,behavioral,exact,,,
+standard,ICH M11 Intervention Type,,Genetic,C15238,genetic,narrow,,,
+standard,ICH M11 Intervention Type,,Dietary Supplement,C1505,dietary-supplement,exact,,,
+standard,ICH M11 Intervention Type,,Combination Product,C54696,combination-product,exact,,,
+standard,ICH M11 Intervention Type,,Diagnostic,C18020,diagnostic-test,exact,,,
+standard,CDISC SDTM Intervention Type,,DRUG,C1909,drug,exact,,,
+standard,CDISC SDTM Intervention Type,,DEVICE,C16830,device,exact,,,
+standard,CDISC SDTM Intervention Type,,BIOLOGIC,C307,biological,narrow,,,
+standard,CDISC SDTM Intervention Type,,VACCINE,C923,biological,narrow,,,
+standard,CDISC SDTM Intervention Type,,PROCEDURE,C98769,procedure,exact,,,
+standard,CDISC SDTM Intervention Type,,NON-SURGICAL PROCEDURE,C218507,procedure,narrow,,,
+standard,CDISC SDTM Intervention Type,,SURGERY,C15329,procedure,narrow,,,
+standard,CDISC SDTM Intervention Type,,RADIATION,C15313,radiation,exact,,,
+standard,CDISC SDTM Intervention Type,,BEHAVIORAL THERAPY,C15184,behavioral,exact,,,
+standard,CDISC SDTM Intervention Type,,GENETIC,C15238,genetic,narrow,,,
+standard,CDISC SDTM Intervention Type,,DIETARY SUPPLEMENT,C1505,dietary-supplement,exact,,,
+standard,CDISC SDTM Intervention Type,,COMBINATION PRODUCT,C54696,combination-product,exact,,,
+standard,CDISC SDTM Intervention Type,,DIAGNOSTIC TEST,C18020,diagnostic-test,exact,,,
+registry,ClinicalTrials.gov,yes,DRUG,,drug,exact,drug,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ClinicalTrials.gov,yes,DEVICE,,device,exact,device,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ClinicalTrials.gov,yes,BIOLOGICAL,,biological,exact,biological,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ClinicalTrials.gov,yes,PROCEDURE,,procedure,exact,procedure,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ClinicalTrials.gov,yes,RADIATION,,radiation,exact,radiation,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ClinicalTrials.gov,yes,BEHAVIORAL,,behavioral,exact,behavioral,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ClinicalTrials.gov,yes,GENETIC,,genetic,exact,genetic,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ClinicalTrials.gov,yes,DIETARY_SUPPLEMENT,,dietary-supplement,exact,dietary-supplement,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ClinicalTrials.gov,yes,COMBINATION_PRODUCT,,combination-product,exact,combination-product,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ClinicalTrials.gov,yes,DIAGNOSTIC_TEST,,diagnostic-test,exact,diagnostic-test,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ClinicalTrials.gov,yes,OTHER,,other,exact,other,,https://clinicaltrials.gov/api/v2/studies/enums
+registry,ISRCTN,yes,Drug,,drug,exact,drug,,https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,Device,,device,exact,device,,https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,Biological/Vaccine,,biological,exact,biological,,https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,Procedure/Surgery,,procedure,exact,procedure,,https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,Behavioural,,behavioral,exact,behavioral,,https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,Supplement,,dietary-supplement,exact,dietary-supplement,,https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,Genetic,,genetic,close,genetic,ISRCTN also counts finding genes linked to a disease; ClinicalTrials.gov also counts stem cells and recombinant DNA,https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,Other,,other,broad,other,"ISRCTN has no radiation, diagnostic test or combination product, so its Other holds those too",https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,Mixed,,,,,"several kinds, not said which (843 trials)",https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,Drug/Device,,,,,"20 trials: a drug, a device or both, rarely one combined product",https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,Not Specified,,,,,77 trials,https://www.isrctn.com/page/definitions
+registry,ISRCTN,yes,,,,,,"blank, 55 trials",https://www.isrctn.com/page/definitions
+registry,RENIS (Argentina),yes,Medicamento,,drug,exact,drug,,https://datos.salud.gob.ar/
+registry,RENIS (Argentina),yes,Biológico/Vacunas,,biological,exact,biological,,https://datos.salud.gob.ar/
+registry,RENIS (Argentina),yes,Dispositivo,,device,exact,device,,https://datos.salud.gob.ar/
+registry,RENIS (Argentina),yes,Comportamiento,,behavioral,exact,behavioral,,https://datos.salud.gob.ar/
+registry,RENIS (Argentina),yes,Procedimiento/Cirugía,,procedure,exact,procedure,,https://datos.salud.gob.ar/
+registry,RENIS (Argentina),yes,Suplemento dietario,,dietary-supplement,exact,dietary-supplement,,https://datos.salud.gob.ar/
+registry,RENIS (Argentina),yes,Radiación,,radiation,exact,radiation,,https://datos.salud.gob.ar/
+registry,RENIS (Argentina),yes,Diagnóstico,,diagnostic-test,exact,diagnostic-test,,https://datos.salud.gob.ar/
+registry,RENIS (Argentina),yes,Otro,,other,broad,other,no combination product in its list,https://datos.salud.gob.ar/
+registry,RENIS (Argentina),yes,Terapia génica o celular,,genetic,related,,"5 trials: gene OR cell therapy, not said which. Three are also on ClinicalTrials.gov, typed Genetic (1) and Biological (2)",https://datos.salud.gob.ar/
+registry,RENIS (Argentina),yes,,,,,,"blank, 28 observational studies",https://datos.salud.gob.ar/
+registry,DRKS (Germany),yes,,,,,,Arms are free text; no list of treatments and no type.,https://drks.de/
+registry,ECLAIRE (France),yes,,,,,,"No treatments and no type. It prints the legal route (medicine, device, in-vitro diagnostic, or the Jardé law), which is not a treatment type.",https://eclaire-api.sante.gouv.fr/R4/ResearchStudy
+registry,HumRes (Switzerland),yes,,,,,,Treatments are free text. Some texts copied from WHO still carry ClinicalTrials.gov's words ('Device: ...'); those trials get their types from ClinicalTrials.gov's own record.,https://www.humanforschung-schweiz.ch/
+registry,Health Canada,yes,,,,,,A register of drug trials where 'drug' includes biologicals; no type printed.,https://health-products.canada.ca/ctdb-bdec/
+registry,Taiwan FDA,yes,,,,,,A register of drug trials; no type printed.,https://data.gov.tw/dataset/177198
+registry,ReBEC (Brazil),no,Drug,,drug,exact,drug,,https://ensaiosclinicos.gov.br/
+registry,ReBEC (Brazil),no,Device,,device,exact,device,,https://ensaiosclinicos.gov.br/
+registry,ReBEC (Brazil),no,Biological/vaccine,,biological,exact,biological,,https://ensaiosclinicos.gov.br/
+registry,ReBEC (Brazil),no,Procedure/surgery,,procedure,exact,procedure,,https://ensaiosclinicos.gov.br/
+registry,ReBEC (Brazil),no,Radiation,,radiation,exact,radiation,,https://ensaiosclinicos.gov.br/
+registry,ReBEC (Brazil),no,Behavioural,,behavioral,exact,behavioral,,https://ensaiosclinicos.gov.br/
+registry,ReBEC (Brazil),no,Genetics,,genetic,exact,genetic,,https://ensaiosclinicos.gov.br/
+registry,ReBEC (Brazil),no,Dietary supplement,,dietary-supplement,exact,dietary-supplement,,https://ensaiosclinicos.gov.br/
+registry,ReBEC (Brazil),no,Other,,other,broad,other,no combination product or diagnostic test in its list,https://ensaiosclinicos.gov.br/
+registry,RPCEC (Cuba),no,Fármacos (incluyendo placebo),,drug,exact,drug,,https://rpcec.sld.cu/
+registry,RPCEC (Cuba),no,Equipos médicos (incluyendo las simulaciones),,device,exact,device,,https://rpcec.sld.cu/
+registry,RPCEC (Cuba),no,Biológicos-Vacunas,,biological,exact,biological,,https://rpcec.sld.cu/
+registry,RPCEC (Cuba),no,Procedimientos-Quirúrgicos,,procedure,exact,procedure,,https://rpcec.sld.cu/
+registry,RPCEC (Cuba),no,Radiación,,radiation,exact,radiation,,https://rpcec.sld.cu/
+registry,RPCEC (Cuba),no,"Conductual (psicoterapia, estilos de vida aconsejables)",,behavioral,exact,behavioral,,https://rpcec.sld.cu/
+registry,RPCEC (Cuba),no,"Genética (incluye transferencia de genes, células madres, y ADN recombinante)",,genetic,exact,genetic,,https://rpcec.sld.cu/
+registry,RPCEC (Cuba),no,"Suplementos nutricionales (vitaminas, minerales)",,dietary-supplement,exact,dietary-supplement,,https://rpcec.sld.cu/
+registry,RPCEC (Cuba),no,Medicina natural y tradicional,,,,,"can be a drug, a supplement or a procedure",https://rpcec.sld.cu/
+registry,RPCEC (Cuba),no,Otros,,other,broad,other,,https://rpcec.sld.cu/
+registry,UMIN-CTR (Japan),no,Medicine,,drug,close,drug,includes Kampo herbal medicines,https://www.umin.ac.jp/ctr/
+registry,UMIN-CTR (Japan),no,Vaccine,,biological,narrow,biological,,https://www.umin.ac.jp/ctr/
+registry,UMIN-CTR (Japan),no,Gene,,genetic,narrow,genetic,,https://www.umin.ac.jp/ctr/
+registry,UMIN-CTR (Japan),no,Food,,dietary-supplement,related,,,https://www.umin.ac.jp/ctr/
+registry,UMIN-CTR (Japan),no,Device / equipment,,device,exact,device,,https://www.umin.ac.jp/ctr/
+registry,UMIN-CTR (Japan),no,Behavior / custom,,behavioral,close,behavioral,,https://www.umin.ac.jp/ctr/
+registry,UMIN-CTR (Japan),no,Maneuver,,procedure,broad,,"also radiotherapy, acupuncture, nursing and rehabilitation",https://www.umin.ac.jp/ctr/
+registry,UMIN-CTR (Japan),no,Other,,other,related,other,,https://www.umin.ac.jp/ctr/
+registry,IRCT (Iran),no,Treatment - Drugs,,drug,broad,,"from ANZCTR's list, where it includes biologicals and vaccines",https://irct.ir/
+registry,IRCT (Iran),no,Treatment - Devices,,device,close,device,,https://irct.ir/
+registry,IRCT (Iran),no,Treatment - Surgery,,procedure,narrow,procedure,,https://irct.ir/
+registry,IRCT (Iran),no,Treatment - Other,,other,related,other,"as in ANZCTR's list, covers exercise, talking therapies, food, herbal products and stem cells",https://irct.ir/
+registry,IRCT (Iran),no,Placebo,,drug,related,,"ClinicalTrials.gov puts placebo with Drug, but a sham with Device",https://irct.ir/
+registry,IRCT (Iran),no,Behavior,,behavioral,exact,behavioral,,https://irct.ir/
+registry,IRCT (Iran),no,Lifestyle,,behavioral,close,behavioral,,https://irct.ir/
+registry,IRCT (Iran),no,Diagnosis,,diagnostic-test,related,,,https://irct.ir/
+registry,IRCT (Iran),no,Other,,other,related,other,,https://irct.ir/
+registry,IRCT (Iran),no,Prevention,,,,,"names a purpose or setting, not a kind of treatment",https://irct.ir/
+registry,IRCT (Iran),no,Rehabilitation,,,,,"names a purpose or setting, not a kind of treatment",https://irct.ir/
+registry,IRCT (Iran),no,Early detection,,,,,"names a purpose or setting, not a kind of treatment",https://irct.ir/
+registry,IRCT (Iran),no,N/A,,,,,,https://irct.ir/
+registry,LBCTR (Lebanon),no,pharmacological,,drug,broad,,"no separate biological type, so its drugs include biologicals",https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,surgical,,procedure,narrow,procedure,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,behavioral treatment,,behavioral,exact,behavioral,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,devices,,device,exact,device,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,radiation,,radiation,exact,radiation,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,genetic,,genetic,exact,genetic,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,diagnostic,,diagnostic-test,close,diagnostic-test,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,life style changes,,behavioral,close,behavioral,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,educational programs,,,,,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,dietary intervention,,,,,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,quality improvement,,,,,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,process of care changes,,,,,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,preventive measures,,,,,"names a purpose or setting, not a kind of treatment",https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,complementary therapies,,,,,,https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,rehabilitation strategies,,,,,"names a purpose or setting, not a kind of treatment",https://lbctr.moph.gov.lb/
+registry,LBCTR (Lebanon),no,combination,,,,,"several kinds, not a combined product",https://lbctr.moph.gov.lb/
+registry,OMON (Netherlands),no,Medicine,,drug,broad,,"no separate biological type, so its drugs include biologicals",https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Medical device,,device,exact,device,,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Surigical procedure,,procedure,narrow,procedure,[sic]: the registry's own spelling,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Psychosocial intervention,,behavioral,narrow,behavioral,,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Life style intervention,,behavioral,close,behavioral,,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,In-vitro diagnostic,,diagnostic-test,narrow,diagnostic-test,,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Intervention with ionizing radiation,,radiation,close,radiation,,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Food (substances),,dietary-supplement,related,,,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Other intervention,,other,related,other,,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Movement therapy,,,,,,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Cell therapy,,,,,"registrants type it Biological, Procedure or Genetic",https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Product containing living (micro-) organisms or viruses,,,,,,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,Exposure research,,,,,,https://onderzoekmetmensen.nl/
+registry,OMON (Netherlands),no,No intervention,,,,,,https://onderzoekmetmensen.nl/
+registry,MyTrial (Israel),no,Drug,,drug,broad,,its definition includes biological substances,https://my.health.gov.il/CliniTrials/
+registry,MyTrial (Israel),no,Medical Device,,device,exact,device,,https://my.health.gov.il/CliniTrials/
+registry,MyTrial (Israel),no,Therapies (advanced therapies),,,,,"cells, genes and tissues",https://my.health.gov.il/CliniTrials/
+registry,MyTrial (Israel),no,Genetic,,diagnostic-test,related,,its definition is a genetic lab test,https://my.health.gov.il/CliniTrials/
+registry,MyTrial (Israel),no,No product,,,,,,https://my.health.gov.il/CliniTrials/
+registry,Chinese drug trial platform (CDE),no,化学药物,,drug,narrow,drug,,http://www.chinadrugtrials.org.cn/
+registry,Chinese drug trial platform (CDE),no,生物制品,,biological,close,biological,,http://www.chinadrugtrials.org.cn/
+registry,Chinese drug trial platform (CDE),no,中药/天然药物,,drug,narrow,drug,,http://www.chinadrugtrials.org.cn/
+registry,REPEC (Peru),no,Producto farmacéutico,,drug,broad,,"no separate biological type, so its drugs include biologicals",https://ensayosclinicos-repec.ins.gob.pe/
+registry,REPEC (Peru),no,Dispositivo médico,,device,exact,device,,https://ensayosclinicos-repec.ins.gob.pe/
+registry,REPEC (Peru),no,Producto herbario,,,,,,https://ensayosclinicos-repec.ins.gob.pe/
+registry,REPEC (Peru),no,Producto galénico,,drug,narrow,drug,,https://ensayosclinicos-repec.ins.gob.pe/
+registry,REPEC (Peru),no,Producto Complementario,,,,,,https://ensayosclinicos-repec.ins.gob.pe/
+registry,REPEC (Peru),no,Producto dietético y edulcorante,,dietary-supplement,related,,,https://ensayosclinicos-repec.ins.gob.pe/
+registry,REPEC (Peru),no,Otro,,other,related,other,,https://ensayosclinicos-repec.ins.gob.pe/
+registry,PACTR (Africa),no,Treatment: Drugs,,drug,close,drug,,https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Treatment: Devices,,device,close,device,,https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Treatment: Surgery,,procedure,narrow,procedure,,https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Treatment: Other,,other,related,other,"as in ANZCTR's list, covers exercise, talking therapies, food, herbal products and stem cells",https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Prevention,,,,,"names a purpose or setting, not a kind of treatment",https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Rehabilitation,,,,,"names a purpose or setting, not a kind of treatment",https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Prevention: Vaccines,,biological,narrow,biological,,https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Diagnosis / Prognosis,,diagnostic-test,related,,,https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Early detection /Screening,,,,,"names a purpose or setting, not a kind of treatment",https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Education /Training,,,,,,https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Physical activity and nutrition,,,,,,https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Psychosocial,,behavioral,narrow,behavioral,,https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Supportive care,,,,,"names a purpose or setting, not a kind of treatment",https://pactr.samrc.ac.za/
+registry,PACTR (Africa),no,Other Interventions,,other,related,other,,https://pactr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Treatment: Drugs,,drug,close,drug,,https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Treatment: Devices,,device,close,device,,https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Treatment: Surgery,,procedure,narrow,procedure,,https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Treatment: Other,,other,related,other,"as in ANZCTR's list, covers exercise, talking therapies, food, herbal products and stem cells",https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Prevention,,,,,"names a purpose or setting, not a kind of treatment",https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Rehabilitation,,,,,"names a purpose or setting, not a kind of treatment",https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Prevention: Vaccines,,biological,narrow,biological,,https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Diagnosis / Prognosis,,diagnostic-test,related,,,https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Early detection /Screening,,,,,"names a purpose or setting, not a kind of treatment",https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Education /Training,,,,,,https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Physical activity and nutrition,,,,,,https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Psychosocial,,behavioral,narrow,behavioral,,https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Supportive care,,,,,"names a purpose or setting, not a kind of treatment",https://sanctr.samrc.ac.za/
+registry,SANCTR (South Africa),no,Other Interventions,,other,related,other,,https://sanctr.samrc.ac.za/
+registry,NMRR (Malaysia),no,Drug,,drug,exact,drug,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Device,,device,exact,device,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Biological/Vaccine,,biological,exact,biological,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Procedure/Surgery,,procedure,exact,procedure,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Radiation,,radiation,exact,radiation,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Behavioral,,behavioral,exact,behavioral,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Genetic,,genetic,exact,genetic,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Dietary Supplement,,dietary-supplement,exact,dietary-supplement,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Combination Product,,combination-product,exact,combination-product,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Diagnostic Test,,diagnostic-test,exact,diagnostic-test,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Others (to specify),,other,close,other,Questionnaire and Qualitative Method have their own values,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Questionnaire,,,,,,https://nmrr.gov.my/
+registry,NMRR (Malaysia),no,Qualitative Method,,,,,,https://nmrr.gov.my/
+registry,TCTR (Thailand),no,Drug,,drug,exact,drug,,https://www.thaiclinicaltrials.org/
+registry,TCTR (Thailand),no,Device,,device,exact,device,,https://www.thaiclinicaltrials.org/
+registry,TCTR (Thailand),no,Biological/Vaccine,,biological,exact,biological,,https://www.thaiclinicaltrials.org/
+registry,TCTR (Thailand),no,Procedure/Surgery,,procedure,exact,procedure,,https://www.thaiclinicaltrials.org/
+registry,TCTR (Thailand),no,Radiation,,radiation,exact,radiation,,https://www.thaiclinicaltrials.org/
+registry,TCTR (Thailand),no,Behavioral,,behavioral,exact,behavioral,,https://www.thaiclinicaltrials.org/
+registry,TCTR (Thailand),no,Genetic,,genetic,exact,genetic,,https://www.thaiclinicaltrials.org/
+registry,TCTR (Thailand),no,Dietary Supplement,,dietary-supplement,exact,dietary-supplement,,https://www.thaiclinicaltrials.org/
+registry,TCTR (Thailand),no,No treatment,,,,,,https://www.thaiclinicaltrials.org/
+registry,TCTR (Thailand),no,Other,,other,broad,other,no combination product or diagnostic test in its list,https://www.thaiclinicaltrials.org/
+registry,ANZCTR (Australia and New Zealand),no,Treatment: drugs,,drug,broad,,defined to include biologicals and vaccines,https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Treatment: surgery,,procedure,narrow,procedure,,https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Treatment: devices,,device,close,device,,https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Treatment: other,,other,related,other,"covers exercise, talking therapies, food, herbal products and stem cells",https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Behaviour,,behavioral,close,behavioral,,https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Lifestyle,,behavioral,close,behavioral,ClinicalTrials.gov: 'lifestyle counseling',https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Other interventions,,other,related,other,,https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Prevention,,,,,"names a purpose or setting, not a kind of treatment",https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Rehabilitation,,,,,"names a purpose or setting, not a kind of treatment",https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Diagnosis / prognosis,,diagnostic-test,related,,covers diagnostic tests and tests that predict outcomes,https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Early detection / screening,,,,,"names a purpose or setting, not a kind of treatment",https://www.anzctr.org.au/
+registry,ANZCTR (Australia and New Zealand),no,Not applicable,,,,,,https://www.anzctr.org.au/
+registry,CTRI (India),no,Drug,,drug,exact,drug,,https://ctri.nic.in/
+registry,CTRI (India),no,Biological,,biological,close,biological,,https://ctri.nic.in/
+registry,CTRI (India),no,Vaccine,,biological,narrow,biological,,https://ctri.nic.in/
+registry,CTRI (India),no,Medical Device,,device,exact,device,,https://ctri.nic.in/
+registry,CTRI (India),no,Surgical/Anesthesia,,procedure,narrow,procedure,,https://ctri.nic.in/
+registry,CTRI (India),no,Radiation Therapy,,radiation,close,radiation,,https://ctri.nic.in/
+registry,CTRI (India),no,Behavioral,,behavioral,exact,behavioral,,https://ctri.nic.in/
+registry,CTRI (India),no,Nutraceutical,,dietary-supplement,close,dietary-supplement,,https://ctri.nic.in/
+registry,CTRI (India),no,Probiotic,,dietary-supplement,related,,,https://ctri.nic.in/
+registry,CTRI (India),no,Diagnostic,,diagnostic-test,close,diagnostic-test,,https://ctri.nic.in/
+registry,CTRI (India),no,Stem Cell Therapy,,genetic,narrow,genetic,"ClinicalTrials.gov: 'Including gene transfer, stem cell and recombinant DNA'; its registrants mostly type stem cells Procedure or Biological",https://ctri.nic.in/
+registry,CTRI (India),no,Screening,,,,,"names a purpose or setting, not a kind of treatment",https://ctri.nic.in/
+registry,CTRI (India),no,Preventive,,,,,"names a purpose or setting, not a kind of treatment",https://ctri.nic.in/
+registry,CTRI (India),no,Dentistry,,,,,,https://ctri.nic.in/
+registry,CTRI (India),no,Process of Care Changes,,,,,,https://ctri.nic.in/
+registry,CTRI (India),no,Physiotherapy (Not Including YOGA),,other,related,,"on ClinicalTrials.gov about 6 in 10 are typed Other, the rest Behavioral, Procedure or Device",https://ctri.nic.in/
+registry,CTRI (India),no,Yoga & Naturopathy,,,,,,https://ctri.nic.in/
+registry,CTRI (India),no,Ayurveda,,,,,"a system of medicine, not a kind of treatment",https://ctri.nic.in/
+registry,CTRI (India),no,Homeopathy,,,,,same,https://ctri.nic.in/
+registry,CTRI (India),no,Siddha,,,,,same,https://ctri.nic.in/
+registry,CTRI (India),no,Unani,,,,,same,https://ctri.nic.in/
+registry,CTRI (India),no,Other (Specify),,other,related,other,,https://ctri.nic.in/
+registry,jRCT (Japan),no,医薬品,,drug,broad,,"no separate biological type, so its drugs include biologicals",https://jrct.mhlw.go.jp/
+registry,jRCT (Japan),no,医療機器,,device,exact,device,,https://jrct.mhlw.go.jp/
+registry,jRCT (Japan),no,再生医療等製品,,biological,related,,"cell, gene and tissue products: some are Genetic by ClinicalTrials.gov's definition",https://jrct.mhlw.go.jp/
+registry,CRiS (South Korea),no,Drug,,drug,exact,drug,,https://cris.nih.go.kr/
+registry,CRiS (South Korea),no,Medical Device,,device,exact,device,,https://cris.nih.go.kr/
+registry,CRiS (South Korea),no,Biological/Vaccine,,biological,exact,biological,sub-choice: stem cell or not,https://cris.nih.go.kr/
+registry,CRiS (South Korea),no,Procedure/Surgery,,procedure,exact,procedure,,https://cris.nih.go.kr/
+registry,CRiS (South Korea),no,Radiation,,radiation,exact,radiation,,https://cris.nih.go.kr/
+registry,CRiS (South Korea),no,Behavioral,,behavioral,exact,behavioral,,https://cris.nih.go.kr/
+registry,CRiS (South Korea),no,Genetic,,genetic,exact,genetic,,https://cris.nih.go.kr/
+registry,CRiS (South Korea),no,Dietary Supplement,,dietary-supplement,exact,dietary-supplement,,https://cris.nih.go.kr/
+registry,CRiS (South Korea),no,Others,,other,broad,other,no combination product or diagnostic test in its list,https://cris.nih.go.kr/
+registry,CRiS (South Korea),no,혼합,,,,,mixed,https://cris.nih.go.kr/
+registry,NPCTR (Nepal),no,Drug,,drug,exact,drug,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Vaccine,,biological,narrow,biological,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Medical devices,,device,exact,device,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Surgical anesthesia,,procedure,narrow,procedure,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Radiation therapy,,radiation,close,radiation,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Behavioral,,behavioral,exact,behavioral,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Diagnostic,,diagnostic-test,close,diagnostic-test,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Stem cell therapy,,genetic,narrow,genetic,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Physiotherapy,,other,related,,"on ClinicalTrials.gov about 6 in 10 are typed Other, the rest Behavioral, Procedure or Device",https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Others (Specify),,other,related,other,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Preventive,,,,,"names a purpose or setting, not a kind of treatment",https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Screening,,,,,"names a purpose or setting, not a kind of treatment",https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Dentistry,,,,,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Traditional/Complementary medicine,,,,,,https://npctr.nhrc.gov.np/
+registry,EDA (Egypt),no,Pharmaceutical,,drug,close,drug,,https://edaegypt.gov.eg/
+registry,EDA (Egypt),no,Biological,,biological,close,biological,,https://edaegypt.gov.eg/
+registry,EDA (Egypt),no,medical device,,device,exact,device,,https://edaegypt.gov.eg/
+registry,EDA (Egypt),no,Herbal,,,,,,https://edaegypt.gov.eg/
+registry,EDA (Egypt),no,Innovative,,,,,,https://edaegypt.gov.eg/
+registry,"JMACCT-CTR (Japan, closed)",no,DRUG,,drug,exact,drug,,https://dbcentre3.jmacct.med.or.jp/
+registry,"JapicCTI (Japan, closed)",no,,,,,,"drug trials; a therapeutic category code, no type",https://www.clinicaltrials.jp/
+registry,DRAP (Pakistan),no,,,,,,no type field on the form,https://www.dra.gov.pk/
+registry,TzCTR (Tanzania),no,,,,,,no type,https://imis2.tmda.go.tz/
+registry,Nigeria's registry,no,,,,,,no type; feeds PACTR,https://pactr.samrc.ac.za/
+registry,INVIMA (Colombia),no,,,,,,no type,https://www.invima.gov.co/
+registry,Pharmacy and Poisons Board (Kenya),no,,,,,,no type,https://ctr.pharmacyboardkenya.org/
+registry,SLCTR (Sri Lanka),no,,,,,,free text,https://slctr.lk/
+registry,INA-CRR (Indonesia),no,,,,,,free text,https://ina-crr.kemkes.go.id/
+registry,PHRR (Philippines),no,,,,,,free text; some names copy ClinicalTrials.gov's prefix ('Biological: ...'),https://registry.healthresearch.ph/
+registry,HSA (Singapore),no,,,,,,free text,https://www.hsa.gov.sg/
+registry,ChiCTR (China),no,,,,,,free text,https://www.chictr.org.cn/
+registry,CTIS (EU),no,,,,,,"medicines only; yes/no flags on each product (recombinant, herbal, gene therapy), no type",https://euclinicaltrials.eu/
+registry,EU Clinical Trials Register,no,,,,,,"medicines only; yes/no flags on each product, no type",https://www.clinicaltrialsregister.eu/
+registry,ITMCTR (China),no,,,,,,free text,http://itmctr.ccebtcm.org.cn/
+registry,Netherlands Trial Register,no,,,,,,free text,https://onderzoekmetmensen.nl/
+registry,REec (Spain),no,,,,,,medicines only; no type,https://reec.aemps.es/
+registry,HMA-EMA catalogue,no,,,,,,free text,https://catalogues.ema.europa.eu/
+registry,SCTR (Saudi Arabia),no,,,,,,list not readable,https://sctr.sfda.gov.sa/

@@ -1,0 +1,3306 @@
+{
+ "about": "How each outside word compares with ours, in the words of the SKOS standard: exact, close (nearly equal), narrow (theirs is narrower), broad (theirs is wider), related (the two overlap), none. `nearest` is our closest type; `type` is what a treatment gets from the word, empty when the word doesn't settle it. CC0.",
+ "standard": {
+  "name": "ClinicalTrials.gov Intervention Type",
+  "maintainer": "US National Library of Medicine",
+  "version": "definitions of 18 Jan 2017, unchanged in API 2.0.5 on 11 Dec 2026",
+  "url": "https://clinicaltrials.gov/policy/protocol-definitions",
+  "values_api": "https://clinicaltrials.gov/api/v2/studies/enums"
+ },
+ "values": [
+  {
+   "id": "https://openalex.org/intervention-types/drug",
+   "display_name": "Drug",
+   "description": "A medicine or other chemical substance, including placebo.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Drug",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Drug",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1909"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "DRUG",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1909"
+    },
+    {
+     "vocabulary": "ISRCTN",
+     "term": "Drug",
+     "match": "exact",
+     "url": "https://www.isrctn.com/page/definitions"
+    },
+    {
+     "vocabulary": "RENIS (Argentina)",
+     "term": "Medicamento",
+     "match": "exact",
+     "url": "https://datos.salud.gob.ar/"
+    },
+    {
+     "vocabulary": "ReBEC (Brazil)",
+     "term": "Drug",
+     "match": "exact",
+     "url": "https://ensaiosclinicos.gov.br/"
+    },
+    {
+     "vocabulary": "RPCEC (Cuba)",
+     "term": "Fármacos (incluyendo placebo)",
+     "match": "exact",
+     "url": "https://rpcec.sld.cu/"
+    },
+    {
+     "vocabulary": "UMIN-CTR (Japan)",
+     "term": "Medicine",
+     "match": "close",
+     "url": "https://www.umin.ac.jp/ctr/"
+    },
+    {
+     "vocabulary": "IRCT (Iran)",
+     "term": "Treatment - Drugs",
+     "match": "broad",
+     "url": "https://irct.ir/"
+    },
+    {
+     "vocabulary": "IRCT (Iran)",
+     "term": "Placebo",
+     "match": "related",
+     "url": "https://irct.ir/"
+    },
+    {
+     "vocabulary": "LBCTR (Lebanon)",
+     "term": "pharmacological",
+     "match": "broad",
+     "url": "https://lbctr.moph.gov.lb/"
+    },
+    {
+     "vocabulary": "OMON (Netherlands)",
+     "term": "Medicine",
+     "match": "broad",
+     "url": "https://onderzoekmetmensen.nl/"
+    },
+    {
+     "vocabulary": "MyTrial (Israel)",
+     "term": "Drug",
+     "match": "broad",
+     "url": "https://my.health.gov.il/CliniTrials/"
+    },
+    {
+     "vocabulary": "Chinese drug trial platform (CDE)",
+     "term": "化学药物",
+     "match": "narrow",
+     "url": "http://www.chinadrugtrials.org.cn/"
+    },
+    {
+     "vocabulary": "Chinese drug trial platform (CDE)",
+     "term": "中药/天然药物",
+     "match": "narrow",
+     "url": "http://www.chinadrugtrials.org.cn/"
+    },
+    {
+     "vocabulary": "REPEC (Peru)",
+     "term": "Producto farmacéutico",
+     "match": "broad",
+     "url": "https://ensayosclinicos-repec.ins.gob.pe/"
+    },
+    {
+     "vocabulary": "REPEC (Peru)",
+     "term": "Producto galénico",
+     "match": "narrow",
+     "url": "https://ensayosclinicos-repec.ins.gob.pe/"
+    },
+    {
+     "vocabulary": "PACTR (Africa)",
+     "term": "Treatment: Drugs",
+     "match": "close",
+     "url": "https://pactr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "SANCTR (South Africa)",
+     "term": "Treatment: Drugs",
+     "match": "close",
+     "url": "https://sanctr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Drug",
+     "match": "exact",
+     "url": "https://nmrr.gov.my/"
+    },
+    {
+     "vocabulary": "TCTR (Thailand)",
+     "term": "Drug",
+     "match": "exact",
+     "url": "https://www.thaiclinicaltrials.org/"
+    },
+    {
+     "vocabulary": "ANZCTR (Australia and New Zealand)",
+     "term": "Treatment: drugs",
+     "match": "broad",
+     "url": "https://www.anzctr.org.au/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Drug",
+     "match": "exact",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "jRCT (Japan)",
+     "term": "医薬品",
+     "match": "broad",
+     "url": "https://jrct.mhlw.go.jp/"
+    },
+    {
+     "vocabulary": "CRiS (South Korea)",
+     "term": "Drug",
+     "match": "exact",
+     "url": "https://cris.nih.go.kr/"
+    },
+    {
+     "vocabulary": "NPCTR (Nepal)",
+     "term": "Drug",
+     "match": "exact",
+     "url": "https://npctr.nhrc.gov.np/"
+    },
+    {
+     "vocabulary": "EDA (Egypt)",
+     "term": "Pharmaceutical",
+     "match": "close",
+     "url": "https://edaegypt.gov.eg/"
+    },
+    {
+     "vocabulary": "JMACCT-CTR (Japan, closed)",
+     "term": "DRUG",
+     "match": "exact",
+     "url": "https://dbcentre3.jmacct.med.or.jp/"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/intervention-types/device",
+   "display_name": "Device",
+   "description": "A medical device, including a sham device.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Device",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Medical Device",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C16830"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "DEVICE",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C16830"
+    },
+    {
+     "vocabulary": "ISRCTN",
+     "term": "Device",
+     "match": "exact",
+     "url": "https://www.isrctn.com/page/definitions"
+    },
+    {
+     "vocabulary": "RENIS (Argentina)",
+     "term": "Dispositivo",
+     "match": "exact",
+     "url": "https://datos.salud.gob.ar/"
+    },
+    {
+     "vocabulary": "ReBEC (Brazil)",
+     "term": "Device",
+     "match": "exact",
+     "url": "https://ensaiosclinicos.gov.br/"
+    },
+    {
+     "vocabulary": "RPCEC (Cuba)",
+     "term": "Equipos médicos (incluyendo las simulaciones)",
+     "match": "exact",
+     "url": "https://rpcec.sld.cu/"
+    },
+    {
+     "vocabulary": "UMIN-CTR (Japan)",
+     "term": "Device / equipment",
+     "match": "exact",
+     "url": "https://www.umin.ac.jp/ctr/"
+    },
+    {
+     "vocabulary": "IRCT (Iran)",
+     "term": "Treatment - Devices",
+     "match": "close",
+     "url": "https://irct.ir/"
+    },
+    {
+     "vocabulary": "LBCTR (Lebanon)",
+     "term": "devices",
+     "match": "exact",
+     "url": "https://lbctr.moph.gov.lb/"
+    },
+    {
+     "vocabulary": "OMON (Netherlands)",
+     "term": "Medical device",
+     "match": "exact",
+     "url": "https://onderzoekmetmensen.nl/"
+    },
+    {
+     "vocabulary": "MyTrial (Israel)",
+     "term": "Medical Device",
+     "match": "exact",
+     "url": "https://my.health.gov.il/CliniTrials/"
+    },
+    {
+     "vocabulary": "REPEC (Peru)",
+     "term": "Dispositivo médico",
+     "match": "exact",
+     "url": "https://ensayosclinicos-repec.ins.gob.pe/"
+    },
+    {
+     "vocabulary": "PACTR (Africa)",
+     "term": "Treatment: Devices",
+     "match": "close",
+     "url": "https://pactr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "SANCTR (South Africa)",
+     "term": "Treatment: Devices",
+     "match": "close",
+     "url": "https://sanctr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Device",
+     "match": "exact",
+     "url": "https://nmrr.gov.my/"
+    },
+    {
+     "vocabulary": "TCTR (Thailand)",
+     "term": "Device",
+     "match": "exact",
+     "url": "https://www.thaiclinicaltrials.org/"
+    },
+    {
+     "vocabulary": "ANZCTR (Australia and New Zealand)",
+     "term": "Treatment: devices",
+     "match": "close",
+     "url": "https://www.anzctr.org.au/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Medical Device",
+     "match": "exact",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "jRCT (Japan)",
+     "term": "医療機器",
+     "match": "exact",
+     "url": "https://jrct.mhlw.go.jp/"
+    },
+    {
+     "vocabulary": "CRiS (South Korea)",
+     "term": "Medical Device",
+     "match": "exact",
+     "url": "https://cris.nih.go.kr/"
+    },
+    {
+     "vocabulary": "NPCTR (Nepal)",
+     "term": "Medical devices",
+     "match": "exact",
+     "url": "https://npctr.nhrc.gov.np/"
+    },
+    {
+     "vocabulary": "EDA (Egypt)",
+     "term": "medical device",
+     "match": "exact",
+     "url": "https://edaegypt.gov.eg/"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/intervention-types/biological",
+   "display_name": "Biological/Vaccine",
+   "description": "A product made from living sources, such as a vaccine, an antibody or a blood product.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Biological/Vaccine",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Biologic",
+     "match": "narrow",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C307"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Vaccine",
+     "match": "narrow",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C923"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "BIOLOGIC",
+     "match": "narrow",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C307"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "VACCINE",
+     "match": "narrow",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C923"
+    },
+    {
+     "vocabulary": "ISRCTN",
+     "term": "Biological/Vaccine",
+     "match": "exact",
+     "url": "https://www.isrctn.com/page/definitions"
+    },
+    {
+     "vocabulary": "RENIS (Argentina)",
+     "term": "Biológico/Vacunas",
+     "match": "exact",
+     "url": "https://datos.salud.gob.ar/"
+    },
+    {
+     "vocabulary": "ReBEC (Brazil)",
+     "term": "Biological/vaccine",
+     "match": "exact",
+     "url": "https://ensaiosclinicos.gov.br/"
+    },
+    {
+     "vocabulary": "RPCEC (Cuba)",
+     "term": "Biológicos-Vacunas",
+     "match": "exact",
+     "url": "https://rpcec.sld.cu/"
+    },
+    {
+     "vocabulary": "UMIN-CTR (Japan)",
+     "term": "Vaccine",
+     "match": "narrow",
+     "url": "https://www.umin.ac.jp/ctr/"
+    },
+    {
+     "vocabulary": "Chinese drug trial platform (CDE)",
+     "term": "生物制品",
+     "match": "close",
+     "url": "http://www.chinadrugtrials.org.cn/"
+    },
+    {
+     "vocabulary": "PACTR (Africa)",
+     "term": "Prevention: Vaccines",
+     "match": "narrow",
+     "url": "https://pactr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "SANCTR (South Africa)",
+     "term": "Prevention: Vaccines",
+     "match": "narrow",
+     "url": "https://sanctr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Biological/Vaccine",
+     "match": "exact",
+     "url": "https://nmrr.gov.my/"
+    },
+    {
+     "vocabulary": "TCTR (Thailand)",
+     "term": "Biological/Vaccine",
+     "match": "exact",
+     "url": "https://www.thaiclinicaltrials.org/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Biological",
+     "match": "close",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Vaccine",
+     "match": "narrow",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "jRCT (Japan)",
+     "term": "再生医療等製品",
+     "match": "related",
+     "url": "https://jrct.mhlw.go.jp/"
+    },
+    {
+     "vocabulary": "CRiS (South Korea)",
+     "term": "Biological/Vaccine",
+     "match": "exact",
+     "url": "https://cris.nih.go.kr/"
+    },
+    {
+     "vocabulary": "NPCTR (Nepal)",
+     "term": "Vaccine",
+     "match": "narrow",
+     "url": "https://npctr.nhrc.gov.np/"
+    },
+    {
+     "vocabulary": "EDA (Egypt)",
+     "term": "Biological",
+     "match": "close",
+     "url": "https://edaegypt.gov.eg/"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/intervention-types/procedure",
+   "display_name": "Procedure/Surgery",
+   "description": "An operation or other medical procedure.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Procedure/Surgery",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Non-Surgical Procedure",
+     "match": "narrow",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C218507"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Surgery",
+     "match": "narrow",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C15329"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "PROCEDURE",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C98769"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "NON-SURGICAL PROCEDURE",
+     "match": "narrow",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C218507"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "SURGERY",
+     "match": "narrow",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C15329"
+    },
+    {
+     "vocabulary": "ISRCTN",
+     "term": "Procedure/Surgery",
+     "match": "exact",
+     "url": "https://www.isrctn.com/page/definitions"
+    },
+    {
+     "vocabulary": "RENIS (Argentina)",
+     "term": "Procedimiento/Cirugía",
+     "match": "exact",
+     "url": "https://datos.salud.gob.ar/"
+    },
+    {
+     "vocabulary": "ReBEC (Brazil)",
+     "term": "Procedure/surgery",
+     "match": "exact",
+     "url": "https://ensaiosclinicos.gov.br/"
+    },
+    {
+     "vocabulary": "RPCEC (Cuba)",
+     "term": "Procedimientos-Quirúrgicos",
+     "match": "exact",
+     "url": "https://rpcec.sld.cu/"
+    },
+    {
+     "vocabulary": "UMIN-CTR (Japan)",
+     "term": "Maneuver",
+     "match": "broad",
+     "url": "https://www.umin.ac.jp/ctr/"
+    },
+    {
+     "vocabulary": "IRCT (Iran)",
+     "term": "Treatment - Surgery",
+     "match": "narrow",
+     "url": "https://irct.ir/"
+    },
+    {
+     "vocabulary": "LBCTR (Lebanon)",
+     "term": "surgical",
+     "match": "narrow",
+     "url": "https://lbctr.moph.gov.lb/"
+    },
+    {
+     "vocabulary": "OMON (Netherlands)",
+     "term": "Surigical procedure",
+     "match": "narrow",
+     "url": "https://onderzoekmetmensen.nl/"
+    },
+    {
+     "vocabulary": "PACTR (Africa)",
+     "term": "Treatment: Surgery",
+     "match": "narrow",
+     "url": "https://pactr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "SANCTR (South Africa)",
+     "term": "Treatment: Surgery",
+     "match": "narrow",
+     "url": "https://sanctr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Procedure/Surgery",
+     "match": "exact",
+     "url": "https://nmrr.gov.my/"
+    },
+    {
+     "vocabulary": "TCTR (Thailand)",
+     "term": "Procedure/Surgery",
+     "match": "exact",
+     "url": "https://www.thaiclinicaltrials.org/"
+    },
+    {
+     "vocabulary": "ANZCTR (Australia and New Zealand)",
+     "term": "Treatment: surgery",
+     "match": "narrow",
+     "url": "https://www.anzctr.org.au/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Surgical/Anesthesia",
+     "match": "narrow",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "CRiS (South Korea)",
+     "term": "Procedure/Surgery",
+     "match": "exact",
+     "url": "https://cris.nih.go.kr/"
+    },
+    {
+     "vocabulary": "NPCTR (Nepal)",
+     "term": "Surgical anesthesia",
+     "match": "narrow",
+     "url": "https://npctr.nhrc.gov.np/"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/intervention-types/radiation",
+   "display_name": "Radiation",
+   "description": "Treatment with radiation, such as radiotherapy.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Radiation",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Radiation",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C15313"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "RADIATION",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C15313"
+    },
+    {
+     "vocabulary": "RENIS (Argentina)",
+     "term": "Radiación",
+     "match": "exact",
+     "url": "https://datos.salud.gob.ar/"
+    },
+    {
+     "vocabulary": "ReBEC (Brazil)",
+     "term": "Radiation",
+     "match": "exact",
+     "url": "https://ensaiosclinicos.gov.br/"
+    },
+    {
+     "vocabulary": "RPCEC (Cuba)",
+     "term": "Radiación",
+     "match": "exact",
+     "url": "https://rpcec.sld.cu/"
+    },
+    {
+     "vocabulary": "LBCTR (Lebanon)",
+     "term": "radiation",
+     "match": "exact",
+     "url": "https://lbctr.moph.gov.lb/"
+    },
+    {
+     "vocabulary": "OMON (Netherlands)",
+     "term": "Intervention with ionizing radiation",
+     "match": "close",
+     "url": "https://onderzoekmetmensen.nl/"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Radiation",
+     "match": "exact",
+     "url": "https://nmrr.gov.my/"
+    },
+    {
+     "vocabulary": "TCTR (Thailand)",
+     "term": "Radiation",
+     "match": "exact",
+     "url": "https://www.thaiclinicaltrials.org/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Radiation Therapy",
+     "match": "close",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "CRiS (South Korea)",
+     "term": "Radiation",
+     "match": "exact",
+     "url": "https://cris.nih.go.kr/"
+    },
+    {
+     "vocabulary": "NPCTR (Nepal)",
+     "term": "Radiation therapy",
+     "match": "close",
+     "url": "https://npctr.nhrc.gov.np/"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/intervention-types/behavioral",
+   "display_name": "Behavioral",
+   "description": "An intervention that works through behavior, such as psychotherapy or lifestyle counseling.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Behavioral",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Behavioral",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C15184"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "BEHAVIORAL THERAPY",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C15184"
+    },
+    {
+     "vocabulary": "ISRCTN",
+     "term": "Behavioural",
+     "match": "exact",
+     "url": "https://www.isrctn.com/page/definitions"
+    },
+    {
+     "vocabulary": "RENIS (Argentina)",
+     "term": "Comportamiento",
+     "match": "exact",
+     "url": "https://datos.salud.gob.ar/"
+    },
+    {
+     "vocabulary": "ReBEC (Brazil)",
+     "term": "Behavioural",
+     "match": "exact",
+     "url": "https://ensaiosclinicos.gov.br/"
+    },
+    {
+     "vocabulary": "RPCEC (Cuba)",
+     "term": "Conductual (psicoterapia, estilos de vida aconsejables)",
+     "match": "exact",
+     "url": "https://rpcec.sld.cu/"
+    },
+    {
+     "vocabulary": "UMIN-CTR (Japan)",
+     "term": "Behavior / custom",
+     "match": "close",
+     "url": "https://www.umin.ac.jp/ctr/"
+    },
+    {
+     "vocabulary": "IRCT (Iran)",
+     "term": "Behavior",
+     "match": "exact",
+     "url": "https://irct.ir/"
+    },
+    {
+     "vocabulary": "IRCT (Iran)",
+     "term": "Lifestyle",
+     "match": "close",
+     "url": "https://irct.ir/"
+    },
+    {
+     "vocabulary": "LBCTR (Lebanon)",
+     "term": "behavioral treatment",
+     "match": "exact",
+     "url": "https://lbctr.moph.gov.lb/"
+    },
+    {
+     "vocabulary": "LBCTR (Lebanon)",
+     "term": "life style changes",
+     "match": "close",
+     "url": "https://lbctr.moph.gov.lb/"
+    },
+    {
+     "vocabulary": "OMON (Netherlands)",
+     "term": "Psychosocial intervention",
+     "match": "narrow",
+     "url": "https://onderzoekmetmensen.nl/"
+    },
+    {
+     "vocabulary": "OMON (Netherlands)",
+     "term": "Life style intervention",
+     "match": "close",
+     "url": "https://onderzoekmetmensen.nl/"
+    },
+    {
+     "vocabulary": "PACTR (Africa)",
+     "term": "Psychosocial",
+     "match": "narrow",
+     "url": "https://pactr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "SANCTR (South Africa)",
+     "term": "Psychosocial",
+     "match": "narrow",
+     "url": "https://sanctr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Behavioral",
+     "match": "exact",
+     "url": "https://nmrr.gov.my/"
+    },
+    {
+     "vocabulary": "TCTR (Thailand)",
+     "term": "Behavioral",
+     "match": "exact",
+     "url": "https://www.thaiclinicaltrials.org/"
+    },
+    {
+     "vocabulary": "ANZCTR (Australia and New Zealand)",
+     "term": "Behaviour",
+     "match": "close",
+     "url": "https://www.anzctr.org.au/"
+    },
+    {
+     "vocabulary": "ANZCTR (Australia and New Zealand)",
+     "term": "Lifestyle",
+     "match": "close",
+     "url": "https://www.anzctr.org.au/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Behavioral",
+     "match": "exact",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "CRiS (South Korea)",
+     "term": "Behavioral",
+     "match": "exact",
+     "url": "https://cris.nih.go.kr/"
+    },
+    {
+     "vocabulary": "NPCTR (Nepal)",
+     "term": "Behavioral",
+     "match": "exact",
+     "url": "https://npctr.nhrc.gov.np/"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/intervention-types/genetic",
+   "display_name": "Genetic",
+   "description": "A genetic intervention, including gene transfer, stem cells and recombinant DNA.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Genetic",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Genetic",
+     "match": "narrow",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C15238"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "GENETIC",
+     "match": "narrow",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C15238"
+    },
+    {
+     "vocabulary": "ISRCTN",
+     "term": "Genetic",
+     "match": "close",
+     "url": "https://www.isrctn.com/page/definitions"
+    },
+    {
+     "vocabulary": "RENIS (Argentina)",
+     "term": "Terapia génica o celular",
+     "match": "related",
+     "url": "https://datos.salud.gob.ar/"
+    },
+    {
+     "vocabulary": "ReBEC (Brazil)",
+     "term": "Genetics",
+     "match": "exact",
+     "url": "https://ensaiosclinicos.gov.br/"
+    },
+    {
+     "vocabulary": "RPCEC (Cuba)",
+     "term": "Genética (incluye transferencia de genes, células madres, y ADN recombinante)",
+     "match": "exact",
+     "url": "https://rpcec.sld.cu/"
+    },
+    {
+     "vocabulary": "UMIN-CTR (Japan)",
+     "term": "Gene",
+     "match": "narrow",
+     "url": "https://www.umin.ac.jp/ctr/"
+    },
+    {
+     "vocabulary": "LBCTR (Lebanon)",
+     "term": "genetic",
+     "match": "exact",
+     "url": "https://lbctr.moph.gov.lb/"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Genetic",
+     "match": "exact",
+     "url": "https://nmrr.gov.my/"
+    },
+    {
+     "vocabulary": "TCTR (Thailand)",
+     "term": "Genetic",
+     "match": "exact",
+     "url": "https://www.thaiclinicaltrials.org/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Stem Cell Therapy",
+     "match": "narrow",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "CRiS (South Korea)",
+     "term": "Genetic",
+     "match": "exact",
+     "url": "https://cris.nih.go.kr/"
+    },
+    {
+     "vocabulary": "NPCTR (Nepal)",
+     "term": "Stem cell therapy",
+     "match": "narrow",
+     "url": "https://npctr.nhrc.gov.np/"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/intervention-types/dietary-supplement",
+   "display_name": "Dietary Supplement",
+   "description": "A supplement to the diet, such as vitamins or minerals.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Dietary Supplement",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Dietary Supplement",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1505"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "DIETARY SUPPLEMENT",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1505"
+    },
+    {
+     "vocabulary": "ISRCTN",
+     "term": "Supplement",
+     "match": "exact",
+     "url": "https://www.isrctn.com/page/definitions"
+    },
+    {
+     "vocabulary": "RENIS (Argentina)",
+     "term": "Suplemento dietario",
+     "match": "exact",
+     "url": "https://datos.salud.gob.ar/"
+    },
+    {
+     "vocabulary": "ReBEC (Brazil)",
+     "term": "Dietary supplement",
+     "match": "exact",
+     "url": "https://ensaiosclinicos.gov.br/"
+    },
+    {
+     "vocabulary": "RPCEC (Cuba)",
+     "term": "Suplementos nutricionales (vitaminas, minerales)",
+     "match": "exact",
+     "url": "https://rpcec.sld.cu/"
+    },
+    {
+     "vocabulary": "UMIN-CTR (Japan)",
+     "term": "Food",
+     "match": "related",
+     "url": "https://www.umin.ac.jp/ctr/"
+    },
+    {
+     "vocabulary": "OMON (Netherlands)",
+     "term": "Food (substances)",
+     "match": "related",
+     "url": "https://onderzoekmetmensen.nl/"
+    },
+    {
+     "vocabulary": "REPEC (Peru)",
+     "term": "Producto dietético y edulcorante",
+     "match": "related",
+     "url": "https://ensayosclinicos-repec.ins.gob.pe/"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Dietary Supplement",
+     "match": "exact",
+     "url": "https://nmrr.gov.my/"
+    },
+    {
+     "vocabulary": "TCTR (Thailand)",
+     "term": "Dietary Supplement",
+     "match": "exact",
+     "url": "https://www.thaiclinicaltrials.org/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Nutraceutical",
+     "match": "close",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Probiotic",
+     "match": "related",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "CRiS (South Korea)",
+     "term": "Dietary Supplement",
+     "match": "exact",
+     "url": "https://cris.nih.go.kr/"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/intervention-types/combination-product",
+   "display_name": "Combination Product",
+   "description": "A product that combines two or more of: a drug, a device, a biological product.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Combination Product",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Combination Product",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C54696"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "COMBINATION PRODUCT",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C54696"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Combination Product",
+     "match": "exact",
+     "url": "https://nmrr.gov.my/"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/intervention-types/diagnostic-test",
+   "display_name": "Diagnostic Test",
+   "description": "A test used to find or identify a condition, such as imaging or a laboratory test.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Diagnostic Test",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ICH M11 Intervention Type",
+     "term": "Diagnostic",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C18020"
+    },
+    {
+     "vocabulary": "CDISC SDTM Intervention Type",
+     "term": "DIAGNOSTIC TEST",
+     "match": "exact",
+     "url": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C18020"
+    },
+    {
+     "vocabulary": "RENIS (Argentina)",
+     "term": "Diagnóstico",
+     "match": "exact",
+     "url": "https://datos.salud.gob.ar/"
+    },
+    {
+     "vocabulary": "IRCT (Iran)",
+     "term": "Diagnosis",
+     "match": "related",
+     "url": "https://irct.ir/"
+    },
+    {
+     "vocabulary": "LBCTR (Lebanon)",
+     "term": "diagnostic",
+     "match": "close",
+     "url": "https://lbctr.moph.gov.lb/"
+    },
+    {
+     "vocabulary": "OMON (Netherlands)",
+     "term": "In-vitro diagnostic",
+     "match": "narrow",
+     "url": "https://onderzoekmetmensen.nl/"
+    },
+    {
+     "vocabulary": "MyTrial (Israel)",
+     "term": "Genetic",
+     "match": "related",
+     "url": "https://my.health.gov.il/CliniTrials/"
+    },
+    {
+     "vocabulary": "PACTR (Africa)",
+     "term": "Diagnosis / Prognosis",
+     "match": "related",
+     "url": "https://pactr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "SANCTR (South Africa)",
+     "term": "Diagnosis / Prognosis",
+     "match": "related",
+     "url": "https://sanctr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Diagnostic Test",
+     "match": "exact",
+     "url": "https://nmrr.gov.my/"
+    },
+    {
+     "vocabulary": "ANZCTR (Australia and New Zealand)",
+     "term": "Diagnosis / prognosis",
+     "match": "related",
+     "url": "https://www.anzctr.org.au/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Diagnostic",
+     "match": "close",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "NPCTR (Nepal)",
+     "term": "Diagnostic",
+     "match": "close",
+     "url": "https://npctr.nhrc.gov.np/"
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/intervention-types/other",
+   "display_name": "Other",
+   "description": "A treatment the registry itself lists as Other, such as usual care, exercise or physiotherapy. A treatment with no stated type has no type, not Other.",
+   "standard_terms": [
+    {
+     "vocabulary": "ClinicalTrials.gov Intervention Type",
+     "term": "Other",
+     "match": "exact",
+     "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+    },
+    {
+     "vocabulary": "ISRCTN",
+     "term": "Other",
+     "match": "broad",
+     "url": "https://www.isrctn.com/page/definitions"
+    },
+    {
+     "vocabulary": "RENIS (Argentina)",
+     "term": "Otro",
+     "match": "broad",
+     "url": "https://datos.salud.gob.ar/"
+    },
+    {
+     "vocabulary": "ReBEC (Brazil)",
+     "term": "Other",
+     "match": "broad",
+     "url": "https://ensaiosclinicos.gov.br/"
+    },
+    {
+     "vocabulary": "RPCEC (Cuba)",
+     "term": "Otros",
+     "match": "broad",
+     "url": "https://rpcec.sld.cu/"
+    },
+    {
+     "vocabulary": "UMIN-CTR (Japan)",
+     "term": "Other",
+     "match": "related",
+     "url": "https://www.umin.ac.jp/ctr/"
+    },
+    {
+     "vocabulary": "IRCT (Iran)",
+     "term": "Treatment - Other",
+     "match": "related",
+     "url": "https://irct.ir/"
+    },
+    {
+     "vocabulary": "IRCT (Iran)",
+     "term": "Other",
+     "match": "related",
+     "url": "https://irct.ir/"
+    },
+    {
+     "vocabulary": "OMON (Netherlands)",
+     "term": "Other intervention",
+     "match": "related",
+     "url": "https://onderzoekmetmensen.nl/"
+    },
+    {
+     "vocabulary": "REPEC (Peru)",
+     "term": "Otro",
+     "match": "related",
+     "url": "https://ensayosclinicos-repec.ins.gob.pe/"
+    },
+    {
+     "vocabulary": "PACTR (Africa)",
+     "term": "Treatment: Other",
+     "match": "related",
+     "url": "https://pactr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "PACTR (Africa)",
+     "term": "Other Interventions",
+     "match": "related",
+     "url": "https://pactr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "SANCTR (South Africa)",
+     "term": "Treatment: Other",
+     "match": "related",
+     "url": "https://sanctr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "SANCTR (South Africa)",
+     "term": "Other Interventions",
+     "match": "related",
+     "url": "https://sanctr.samrc.ac.za/"
+    },
+    {
+     "vocabulary": "NMRR (Malaysia)",
+     "term": "Others (to specify)",
+     "match": "close",
+     "url": "https://nmrr.gov.my/"
+    },
+    {
+     "vocabulary": "TCTR (Thailand)",
+     "term": "Other",
+     "match": "broad",
+     "url": "https://www.thaiclinicaltrials.org/"
+    },
+    {
+     "vocabulary": "ANZCTR (Australia and New Zealand)",
+     "term": "Treatment: other",
+     "match": "related",
+     "url": "https://www.anzctr.org.au/"
+    },
+    {
+     "vocabulary": "ANZCTR (Australia and New Zealand)",
+     "term": "Other interventions",
+     "match": "related",
+     "url": "https://www.anzctr.org.au/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Physiotherapy (Not Including YOGA)",
+     "match": "related",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "CTRI (India)",
+     "term": "Other (Specify)",
+     "match": "related",
+     "url": "https://ctri.nic.in/"
+    },
+    {
+     "vocabulary": "CRiS (South Korea)",
+     "term": "Others",
+     "match": "broad",
+     "url": "https://cris.nih.go.kr/"
+    },
+    {
+     "vocabulary": "NPCTR (Nepal)",
+     "term": "Physiotherapy",
+     "match": "related",
+     "url": "https://npctr.nhrc.gov.np/"
+    },
+    {
+     "vocabulary": "NPCTR (Nepal)",
+     "term": "Others (Specify)",
+     "match": "related",
+     "url": "https://npctr.nhrc.gov.np/"
+    }
+   ]
+  }
+ ],
+ "standards": {
+  "ICH M11 Intervention Type": [
+   {
+    "term": "Drug",
+    "code": "C1909",
+    "id": "drug",
+    "match": "exact"
+   },
+   {
+    "term": "Medical Device",
+    "code": "C16830",
+    "id": "device",
+    "match": "exact"
+   },
+   {
+    "term": "Biologic",
+    "code": "C307",
+    "id": "biological",
+    "match": "narrow"
+   },
+   {
+    "term": "Vaccine",
+    "code": "C923",
+    "id": "biological",
+    "match": "narrow"
+   },
+   {
+    "term": "Non-Surgical Procedure",
+    "code": "C218507",
+    "id": "procedure",
+    "match": "narrow"
+   },
+   {
+    "term": "Surgery",
+    "code": "C15329",
+    "id": "procedure",
+    "match": "narrow"
+   },
+   {
+    "term": "Radiation",
+    "code": "C15313",
+    "id": "radiation",
+    "match": "exact"
+   },
+   {
+    "term": "Behavioral",
+    "code": "C15184",
+    "id": "behavioral",
+    "match": "exact"
+   },
+   {
+    "term": "Genetic",
+    "code": "C15238",
+    "id": "genetic",
+    "match": "narrow"
+   },
+   {
+    "term": "Dietary Supplement",
+    "code": "C1505",
+    "id": "dietary-supplement",
+    "match": "exact"
+   },
+   {
+    "term": "Combination Product",
+    "code": "C54696",
+    "id": "combination-product",
+    "match": "exact"
+   },
+   {
+    "term": "Diagnostic",
+    "code": "C18020",
+    "id": "diagnostic-test",
+    "match": "exact"
+   }
+  ],
+  "CDISC SDTM Intervention Type": [
+   {
+    "term": "DRUG",
+    "code": "C1909",
+    "id": "drug",
+    "match": "exact"
+   },
+   {
+    "term": "DEVICE",
+    "code": "C16830",
+    "id": "device",
+    "match": "exact"
+   },
+   {
+    "term": "BIOLOGIC",
+    "code": "C307",
+    "id": "biological",
+    "match": "narrow"
+   },
+   {
+    "term": "VACCINE",
+    "code": "C923",
+    "id": "biological",
+    "match": "narrow"
+   },
+   {
+    "term": "PROCEDURE",
+    "code": "C98769",
+    "id": "procedure",
+    "match": "exact"
+   },
+   {
+    "term": "NON-SURGICAL PROCEDURE",
+    "code": "C218507",
+    "id": "procedure",
+    "match": "narrow"
+   },
+   {
+    "term": "SURGERY",
+    "code": "C15329",
+    "id": "procedure",
+    "match": "narrow"
+   },
+   {
+    "term": "RADIATION",
+    "code": "C15313",
+    "id": "radiation",
+    "match": "exact"
+   },
+   {
+    "term": "BEHAVIORAL THERAPY",
+    "code": "C15184",
+    "id": "behavioral",
+    "match": "exact"
+   },
+   {
+    "term": "GENETIC",
+    "code": "C15238",
+    "id": "genetic",
+    "match": "narrow"
+   },
+   {
+    "term": "DIETARY SUPPLEMENT",
+    "code": "C1505",
+    "id": "dietary-supplement",
+    "match": "exact"
+   },
+   {
+    "term": "COMBINATION PRODUCT",
+    "code": "C54696",
+    "id": "combination-product",
+    "match": "exact"
+   },
+   {
+    "term": "DIAGNOSTIC TEST",
+    "code": "C18020",
+    "id": "diagnostic-test",
+    "match": "exact"
+   }
+  ]
+ },
+ "registries": {
+  "clinicaltrials_gov": {
+   "name": "ClinicalTrials.gov",
+   "url": "https://clinicaltrials.gov/api/v2/studies/enums",
+   "field": "protocolSection.armsInterventionsModule.interventions[].type",
+   "loaded_first": true,
+   "states": "one type for each treatment",
+   "note": "The list itself. One type for each treatment.",
+   "words": {
+    "DRUG": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    },
+    "DEVICE": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "BIOLOGICAL": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "exact",
+     "note": ""
+    },
+    "PROCEDURE": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "exact",
+     "note": ""
+    },
+    "RADIATION": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "exact",
+     "note": ""
+    },
+    "BEHAVIORAL": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "GENETIC": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "exact",
+     "note": ""
+    },
+    "DIETARY_SUPPLEMENT": {
+     "type": "dietary-supplement",
+     "nearest": "dietary-supplement",
+     "match": "exact",
+     "note": ""
+    },
+    "COMBINATION_PRODUCT": {
+     "type": "combination-product",
+     "nearest": "combination-product",
+     "match": "exact",
+     "note": ""
+    },
+    "DIAGNOSTIC_TEST": {
+     "type": "diagnostic-test",
+     "nearest": "diagnostic-test",
+     "match": "exact",
+     "note": ""
+    },
+    "OTHER": {
+     "type": "other",
+     "nearest": "other",
+     "match": "exact",
+     "note": ""
+    }
+   }
+  },
+  "isrctn": {
+   "name": "ISRCTN",
+   "url": "https://www.isrctn.com/page/definitions",
+   "field": "interventions/intervention/interventionType",
+   "loaded_first": true,
+   "states": "one type for the whole trial",
+   "note": "One type for the whole trial.",
+   "words": {
+    "Drug": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    },
+    "Device": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Biological/Vaccine": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "exact",
+     "note": ""
+    },
+    "Procedure/Surgery": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "exact",
+     "note": ""
+    },
+    "Behavioural": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "Supplement": {
+     "type": "dietary-supplement",
+     "nearest": "dietary-supplement",
+     "match": "exact",
+     "note": ""
+    },
+    "Genetic": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "close",
+     "note": "ISRCTN also counts finding genes linked to a disease; ClinicalTrials.gov also counts stem cells and recombinant DNA"
+    },
+    "Other": {
+     "type": "other",
+     "nearest": "other",
+     "match": "broad",
+     "note": "ISRCTN has no radiation, diagnostic test or combination product, so its Other holds those too"
+    },
+    "Mixed": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "several kinds, not said which (843 trials)"
+    },
+    "Drug/Device": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "20 trials: a drug, a device or both, rarely one combined product"
+    },
+    "Not Specified": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "77 trials"
+    },
+    "": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "blank, 55 trials"
+    }
+   }
+  },
+  "renis": {
+   "name": "RENIS (Argentina)",
+   "url": "https://datos.salud.gob.ar/",
+   "field": "TIPO_INTERVENCION",
+   "loaded_first": true,
+   "states": "one type for the whole trial",
+   "note": "One type for the whole trial, no treatment names. ClinicalTrials.gov's list in Spanish.",
+   "words": {
+    "Medicamento": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    },
+    "Biológico/Vacunas": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "exact",
+     "note": ""
+    },
+    "Dispositivo": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Comportamiento": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "Procedimiento/Cirugía": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "exact",
+     "note": ""
+    },
+    "Suplemento dietario": {
+     "type": "dietary-supplement",
+     "nearest": "dietary-supplement",
+     "match": "exact",
+     "note": ""
+    },
+    "Radiación": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "exact",
+     "note": ""
+    },
+    "Diagnóstico": {
+     "type": "diagnostic-test",
+     "nearest": "diagnostic-test",
+     "match": "exact",
+     "note": ""
+    },
+    "Otro": {
+     "type": "other",
+     "nearest": "other",
+     "match": "broad",
+     "note": "no combination product in its list"
+    },
+    "Terapia génica o celular": {
+     "type": null,
+     "nearest": "genetic",
+     "match": "related",
+     "note": "5 trials: gene OR cell therapy, not said which. Three are also on ClinicalTrials.gov, typed Genetic (1) and Biological (2)"
+    },
+    "": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "blank, 28 observational studies"
+    }
+   }
+  },
+  "drks": {
+   "name": "DRKS (Germany)",
+   "url": "https://drks.de/",
+   "field": null,
+   "loaded_first": true,
+   "states": "no type",
+   "note": "Arms are free text; no list of treatments and no type.",
+   "words": {}
+  },
+  "eclaire": {
+   "name": "ECLAIRE (France)",
+   "url": "https://eclaire-api.sante.gouv.fr/R4/ResearchStudy",
+   "field": null,
+   "loaded_first": true,
+   "states": "no type",
+   "note": "No treatments and no type. It prints the legal route (medicine, device, in-vitro diagnostic, or the Jardé law), which is not a treatment type.",
+   "words": {}
+  },
+  "humres": {
+   "name": "HumRes (Switzerland)",
+   "url": "https://www.humanforschung-schweiz.ch/",
+   "field": null,
+   "loaded_first": true,
+   "states": "no type",
+   "note": "Treatments are free text. Some texts copied from WHO still carry ClinicalTrials.gov's words ('Device: ...'); those trials get their types from ClinicalTrials.gov's own record.",
+   "words": {}
+  },
+  "healthcanada": {
+   "name": "Health Canada",
+   "url": "https://health-products.canada.ca/ctdb-bdec/",
+   "field": null,
+   "loaded_first": true,
+   "states": "no type",
+   "note": "A register of drug trials where 'drug' includes biologicals; no type printed.",
+   "words": {}
+  },
+  "tfda": {
+   "name": "Taiwan FDA",
+   "url": "https://data.gov.tw/dataset/177198",
+   "field": null,
+   "loaded_first": true,
+   "states": "no type",
+   "note": "A register of drug trials; no type printed.",
+   "words": {}
+  },
+  "rebec": {
+   "name": "ReBEC (Brazil)",
+   "url": "https://ensaiosclinicos.gov.br/",
+   "field": "intervention code (TRDS 13)",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "ClinicalTrials.gov's list as it stood with 9 types; several allowed.",
+   "words": {
+    "Drug": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    },
+    "Device": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Biological/vaccine": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "exact",
+     "note": ""
+    },
+    "Procedure/surgery": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "exact",
+     "note": ""
+    },
+    "Radiation": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "exact",
+     "note": ""
+    },
+    "Behavioural": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "Genetics": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "exact",
+     "note": ""
+    },
+    "Dietary supplement": {
+     "type": "dietary-supplement",
+     "nearest": "dietary-supplement",
+     "match": "exact",
+     "note": ""
+    },
+    "Other": {
+     "type": "other",
+     "nearest": "other",
+     "match": "broad",
+     "note": "no combination product or diagnostic test in its list"
+    }
+   }
+  },
+  "rpcec": {
+   "name": "RPCEC (Cuba)",
+   "url": "https://rpcec.sld.cu/",
+   "field": "tipo de intervención",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "ClinicalTrials.gov's list and its definitions, in Spanish, plus natural and traditional medicine.",
+   "words": {
+    "Fármacos (incluyendo placebo)": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    },
+    "Equipos médicos (incluyendo las simulaciones)": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Biológicos-Vacunas": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "exact",
+     "note": ""
+    },
+    "Procedimientos-Quirúrgicos": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "exact",
+     "note": ""
+    },
+    "Radiación": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "exact",
+     "note": ""
+    },
+    "Conductual (psicoterapia, estilos de vida aconsejables)": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "Genética (incluye transferencia de genes, células madres, y ADN recombinante)": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "exact",
+     "note": ""
+    },
+    "Suplementos nutricionales (vitaminas, minerales)": {
+     "type": "dietary-supplement",
+     "nearest": "dietary-supplement",
+     "match": "exact",
+     "note": ""
+    },
+    "Medicina natural y tradicional": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "can be a drug, a supplement or a procedure"
+    },
+    "Otros": {
+     "type": "other",
+     "nearest": "other",
+     "match": "broad",
+     "note": ""
+    }
+   }
+  },
+  "umin": {
+   "name": "UMIN-CTR (Japan)",
+   "url": "https://www.umin.ac.jp/ctr/",
+   "field": "Type of intervention",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "Its own 8; its XML guide maps them to CDISC's Intervention Type. Several allowed.",
+   "words": {
+    "Medicine": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "close",
+     "note": "includes Kampo herbal medicines"
+    },
+    "Vaccine": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "narrow",
+     "note": ""
+    },
+    "Gene": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "narrow",
+     "note": ""
+    },
+    "Food": {
+     "type": null,
+     "nearest": "dietary-supplement",
+     "match": "related",
+     "note": ""
+    },
+    "Device / equipment": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Behavior / custom": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "close",
+     "note": ""
+    },
+    "Maneuver": {
+     "type": null,
+     "nearest": "procedure",
+     "match": "broad",
+     "note": "also radiotherapy, acupuncture, nursing and rehabilitation"
+    },
+    "Other": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": ""
+    }
+   }
+  },
+  "irct": {
+   "name": "IRCT (Iran)",
+   "url": "https://irct.ir/",
+   "field": "Category",
+   "loaded_first": false,
+   "states": "one type for each treatment",
+   "note": "From ANZCTR's list; one per intervention entry.",
+   "words": {
+    "Treatment - Drugs": {
+     "type": null,
+     "nearest": "drug",
+     "match": "broad",
+     "note": "from ANZCTR's list, where it includes biologicals and vaccines"
+    },
+    "Treatment - Devices": {
+     "type": "device",
+     "nearest": "device",
+     "match": "close",
+     "note": ""
+    },
+    "Treatment - Surgery": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "narrow",
+     "note": ""
+    },
+    "Treatment - Other": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": "as in ANZCTR's list, covers exercise, talking therapies, food, herbal products and stem cells"
+    },
+    "Placebo": {
+     "type": null,
+     "nearest": "drug",
+     "match": "related",
+     "note": "ClinicalTrials.gov puts placebo with Drug, but a sham with Device"
+    },
+    "Behavior": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "Lifestyle": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "close",
+     "note": ""
+    },
+    "Diagnosis": {
+     "type": null,
+     "nearest": "diagnostic-test",
+     "match": "related",
+     "note": ""
+    },
+    "Other": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": ""
+    },
+    "Prevention": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Rehabilitation": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Early detection": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "N/A": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    }
+   }
+  },
+  "lbctr": {
+   "name": "LBCTR (Lebanon)",
+   "url": "https://lbctr.moph.gov.lb/",
+   "field": "type of intervention",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "Its own 16.",
+   "words": {
+    "pharmacological": {
+     "type": null,
+     "nearest": "drug",
+     "match": "broad",
+     "note": "no separate biological type, so its drugs include biologicals"
+    },
+    "surgical": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "narrow",
+     "note": ""
+    },
+    "behavioral treatment": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "devices": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "radiation": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "exact",
+     "note": ""
+    },
+    "genetic": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "exact",
+     "note": ""
+    },
+    "diagnostic": {
+     "type": "diagnostic-test",
+     "nearest": "diagnostic-test",
+     "match": "close",
+     "note": ""
+    },
+    "life style changes": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "close",
+     "note": ""
+    },
+    "educational programs": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "dietary intervention": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "quality improvement": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "process of care changes": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "preventive measures": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "complementary therapies": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "rehabilitation strategies": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "combination": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "several kinds, not a combined product"
+    }
+   }
+  },
+  "omon": {
+   "name": "OMON (Netherlands)",
+   "url": "https://onderzoekmetmensen.nl/",
+   "field": "Intervention Code",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "On about 1 record in 18.",
+   "words": {
+    "Medicine": {
+     "type": null,
+     "nearest": "drug",
+     "match": "broad",
+     "note": "no separate biological type, so its drugs include biologicals"
+    },
+    "Medical device": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Surigical procedure": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "narrow",
+     "note": "[sic]: the registry's own spelling"
+    },
+    "Psychosocial intervention": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "narrow",
+     "note": ""
+    },
+    "Life style intervention": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "close",
+     "note": ""
+    },
+    "In-vitro diagnostic": {
+     "type": "diagnostic-test",
+     "nearest": "diagnostic-test",
+     "match": "narrow",
+     "note": ""
+    },
+    "Intervention with ionizing radiation": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "close",
+     "note": ""
+    },
+    "Food (substances)": {
+     "type": null,
+     "nearest": "dietary-supplement",
+     "match": "related",
+     "note": ""
+    },
+    "Other intervention": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": ""
+    },
+    "Movement therapy": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Cell therapy": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "registrants type it Biological, Procedure or Genetic"
+    },
+    "Product containing living (micro-) organisms or viruses": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Exposure research": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "No intervention": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    }
+   }
+  },
+  "mytrial": {
+   "name": "MyTrial (Israel)",
+   "url": "https://my.health.gov.il/CliniTrials/",
+   "field": "Study Category",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "",
+   "words": {
+    "Drug": {
+     "type": null,
+     "nearest": "drug",
+     "match": "broad",
+     "note": "its definition includes biological substances"
+    },
+    "Medical Device": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Therapies (advanced therapies)": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "cells, genes and tissues"
+    },
+    "Genetic": {
+     "type": null,
+     "nearest": "diagnostic-test",
+     "match": "related",
+     "note": "its definition is a genetic lab test"
+    },
+    "No product": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    }
+   }
+  },
+  "cde": {
+   "name": "Chinese drug trial platform (CDE)",
+   "url": "http://www.chinadrugtrials.org.cn/",
+   "field": "药物类型",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "Drug trials only.",
+   "words": {
+    "化学药物": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "narrow",
+     "note": ""
+    },
+    "生物制品": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "close",
+     "note": ""
+    },
+    "中药/天然药物": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "narrow",
+     "note": ""
+    }
+   }
+  },
+  "repec": {
+   "name": "REPEC (Peru)",
+   "url": "https://ensayosclinicos-repec.ins.gob.pe/",
+   "field": "Tipo de producto en investigación",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "",
+   "words": {
+    "Producto farmacéutico": {
+     "type": null,
+     "nearest": "drug",
+     "match": "broad",
+     "note": "no separate biological type, so its drugs include biologicals"
+    },
+    "Dispositivo médico": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Producto herbario": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Producto galénico": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "narrow",
+     "note": ""
+    },
+    "Producto Complementario": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Producto dietético y edulcorante": {
+     "type": null,
+     "nearest": "dietary-supplement",
+     "match": "related",
+     "note": ""
+    },
+    "Otro": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": ""
+    }
+   }
+  },
+  "pactr": {
+   "name": "PACTR (Africa)",
+   "url": "https://pactr.samrc.ac.za/",
+   "field": "Intervention code",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "ANZCTR's list with changes.",
+   "words": {
+    "Treatment: Drugs": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "close",
+     "note": ""
+    },
+    "Treatment: Devices": {
+     "type": "device",
+     "nearest": "device",
+     "match": "close",
+     "note": ""
+    },
+    "Treatment: Surgery": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "narrow",
+     "note": ""
+    },
+    "Treatment: Other": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": "as in ANZCTR's list, covers exercise, talking therapies, food, herbal products and stem cells"
+    },
+    "Prevention": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Rehabilitation": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Prevention: Vaccines": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "narrow",
+     "note": ""
+    },
+    "Diagnosis / Prognosis": {
+     "type": null,
+     "nearest": "diagnostic-test",
+     "match": "related",
+     "note": ""
+    },
+    "Early detection /Screening": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Education /Training": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Physical activity and nutrition": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Psychosocial": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "narrow",
+     "note": ""
+    },
+    "Supportive care": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Other Interventions": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": ""
+    }
+   }
+  },
+  "sanctr": {
+   "name": "SANCTR (South Africa)",
+   "url": "https://sanctr.samrc.ac.za/",
+   "field": "Intervention code",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "ANZCTR's list with changes.",
+   "words": {
+    "Treatment: Drugs": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "close",
+     "note": ""
+    },
+    "Treatment: Devices": {
+     "type": "device",
+     "nearest": "device",
+     "match": "close",
+     "note": ""
+    },
+    "Treatment: Surgery": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "narrow",
+     "note": ""
+    },
+    "Treatment: Other": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": "as in ANZCTR's list, covers exercise, talking therapies, food, herbal products and stem cells"
+    },
+    "Prevention": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Rehabilitation": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Prevention: Vaccines": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "narrow",
+     "note": ""
+    },
+    "Diagnosis / Prognosis": {
+     "type": null,
+     "nearest": "diagnostic-test",
+     "match": "related",
+     "note": ""
+    },
+    "Early detection /Screening": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Education /Training": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Physical activity and nutrition": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Psychosocial": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "narrow",
+     "note": ""
+    },
+    "Supportive care": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Other Interventions": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": ""
+    }
+   }
+  },
+  "nmrr": {
+   "name": "NMRR (Malaysia)",
+   "url": "https://nmrr.gov.my/",
+   "field": "Product/Process/Intervention Type (16.1)",
+   "loaded_first": false,
+   "states": "one type for each treatment",
+   "note": "ClinicalTrials.gov's 11 with its definitions word for word, plus two for surveys. All medical research, not only trials.",
+   "words": {
+    "Drug": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    },
+    "Device": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Biological/Vaccine": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "exact",
+     "note": ""
+    },
+    "Procedure/Surgery": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "exact",
+     "note": ""
+    },
+    "Radiation": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "exact",
+     "note": ""
+    },
+    "Behavioral": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "Genetic": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "exact",
+     "note": ""
+    },
+    "Dietary Supplement": {
+     "type": "dietary-supplement",
+     "nearest": "dietary-supplement",
+     "match": "exact",
+     "note": ""
+    },
+    "Combination Product": {
+     "type": "combination-product",
+     "nearest": "combination-product",
+     "match": "exact",
+     "note": ""
+    },
+    "Diagnostic Test": {
+     "type": "diagnostic-test",
+     "nearest": "diagnostic-test",
+     "match": "exact",
+     "note": ""
+    },
+    "Others (to specify)": {
+     "type": "other",
+     "nearest": "other",
+     "match": "close",
+     "note": "Questionnaire and Qualitative Method have their own values"
+    },
+    "Questionnaire": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Qualitative Method": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    }
+   }
+  },
+  "tctr": {
+   "name": "TCTR (Thailand)",
+   "url": "https://www.thaiclinicaltrials.org/",
+   "field": "Intervention Classification",
+   "loaded_first": false,
+   "states": "one type for each arm",
+   "note": "ClinicalTrials.gov's list as it stood with 9 types, plus No treatment. Its field named 'Intervention Type' is the arm's role, not this.",
+   "words": {
+    "Drug": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    },
+    "Device": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Biological/Vaccine": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "exact",
+     "note": ""
+    },
+    "Procedure/Surgery": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "exact",
+     "note": ""
+    },
+    "Radiation": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "exact",
+     "note": ""
+    },
+    "Behavioral": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "Genetic": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "exact",
+     "note": ""
+    },
+    "Dietary Supplement": {
+     "type": "dietary-supplement",
+     "nearest": "dietary-supplement",
+     "match": "exact",
+     "note": ""
+    },
+    "No treatment": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Other": {
+     "type": "other",
+     "nearest": "other",
+     "match": "broad",
+     "note": "no combination product or diagnostic test in its list"
+    }
+   }
+  },
+  "anzctr": {
+   "name": "ANZCTR (Australia and New Zealand)",
+   "url": "https://www.anzctr.org.au/",
+   "field": "Intervention code",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "Its own 12, up to 3 a trial; mixes the kind of treatment with the trial's purpose. Copied with changes by IRCT, PACTR and SANCTR.",
+   "words": {
+    "Treatment: drugs": {
+     "type": null,
+     "nearest": "drug",
+     "match": "broad",
+     "note": "defined to include biologicals and vaccines"
+    },
+    "Treatment: surgery": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "narrow",
+     "note": ""
+    },
+    "Treatment: devices": {
+     "type": "device",
+     "nearest": "device",
+     "match": "close",
+     "note": ""
+    },
+    "Treatment: other": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": "covers exercise, talking therapies, food, herbal products and stem cells"
+    },
+    "Behaviour": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "close",
+     "note": ""
+    },
+    "Lifestyle": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "close",
+     "note": "ClinicalTrials.gov: 'lifestyle counseling'"
+    },
+    "Other interventions": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": ""
+    },
+    "Prevention": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Rehabilitation": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Diagnosis / prognosis": {
+     "type": null,
+     "nearest": "diagnostic-test",
+     "match": "related",
+     "note": "covers diagnostic tests and tests that predict outcomes"
+    },
+    "Early detection / screening": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Not applicable": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    }
+   }
+  },
+  "ctri": {
+   "name": "CTRI (India)",
+   "url": "https://ctri.nic.in/",
+   "field": "Type of Study",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "Its own 21 and Other; several allowed, so a word can't be tied to one treatment.",
+   "words": {
+    "Drug": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    },
+    "Biological": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "close",
+     "note": ""
+    },
+    "Vaccine": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "narrow",
+     "note": ""
+    },
+    "Medical Device": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Surgical/Anesthesia": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "narrow",
+     "note": ""
+    },
+    "Radiation Therapy": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "close",
+     "note": ""
+    },
+    "Behavioral": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "Nutraceutical": {
+     "type": "dietary-supplement",
+     "nearest": "dietary-supplement",
+     "match": "close",
+     "note": ""
+    },
+    "Probiotic": {
+     "type": null,
+     "nearest": "dietary-supplement",
+     "match": "related",
+     "note": ""
+    },
+    "Diagnostic": {
+     "type": "diagnostic-test",
+     "nearest": "diagnostic-test",
+     "match": "close",
+     "note": ""
+    },
+    "Stem Cell Therapy": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "narrow",
+     "note": "ClinicalTrials.gov: 'Including gene transfer, stem cell and recombinant DNA'; its registrants mostly type stem cells Procedure or Biological"
+    },
+    "Screening": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Preventive": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Dentistry": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Process of Care Changes": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Physiotherapy (Not Including YOGA)": {
+     "type": null,
+     "nearest": "other",
+     "match": "related",
+     "note": "on ClinicalTrials.gov about 6 in 10 are typed Other, the rest Behavioral, Procedure or Device"
+    },
+    "Yoga & Naturopathy": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Ayurveda": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "a system of medicine, not a kind of treatment"
+    },
+    "Homeopathy": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "same"
+    },
+    "Siddha": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "same"
+    },
+    "Unani": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "same"
+    },
+    "Other (Specify)": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": ""
+    }
+   }
+  },
+  "jrct": {
+   "name": "jRCT (Japan)",
+   "url": "https://jrct.mhlw.go.jp/",
+   "field": "医薬品、医療機器、再生医療等製品の別",
+   "loaded_first": false,
+   "states": "one type for each treatment",
+   "note": "The kind of medical product, once per product.",
+   "words": {
+    "医薬品": {
+     "type": null,
+     "nearest": "drug",
+     "match": "broad",
+     "note": "no separate biological type, so its drugs include biologicals"
+    },
+    "医療機器": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "再生医療等製品": {
+     "type": null,
+     "nearest": "biological",
+     "match": "related",
+     "note": "cell, gene and tissue products: some are Genetic by ClinicalTrials.gov's definition"
+    }
+   }
+  },
+  "cris": {
+   "name": "CRiS (South Korea)",
+   "url": "https://cris.nih.go.kr/",
+   "field": "Intervention type",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "ClinicalTrials.gov's list as it stood with 9 types; more than one a trial is in use.",
+   "words": {
+    "Drug": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    },
+    "Medical Device": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Biological/Vaccine": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "exact",
+     "note": "sub-choice: stem cell or not"
+    },
+    "Procedure/Surgery": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "exact",
+     "note": ""
+    },
+    "Radiation": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "exact",
+     "note": ""
+    },
+    "Behavioral": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "Genetic": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "exact",
+     "note": ""
+    },
+    "Dietary Supplement": {
+     "type": "dietary-supplement",
+     "nearest": "dietary-supplement",
+     "match": "exact",
+     "note": ""
+    },
+    "Others": {
+     "type": "other",
+     "nearest": "other",
+     "match": "broad",
+     "note": "no combination product or diagnostic test in its list"
+    },
+    "혼합": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "mixed"
+    }
+   }
+  },
+  "npctr": {
+   "name": "NPCTR (Nepal)",
+   "url": "https://npctr.nhrc.gov.np/",
+   "field": "Type of study",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "India's list, shortened; several allowed. 15 trials.",
+   "words": {
+    "Drug": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    },
+    "Vaccine": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "narrow",
+     "note": ""
+    },
+    "Medical devices": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Surgical anesthesia": {
+     "type": "procedure",
+     "nearest": "procedure",
+     "match": "narrow",
+     "note": ""
+    },
+    "Radiation therapy": {
+     "type": "radiation",
+     "nearest": "radiation",
+     "match": "close",
+     "note": ""
+    },
+    "Behavioral": {
+     "type": "behavioral",
+     "nearest": "behavioral",
+     "match": "exact",
+     "note": ""
+    },
+    "Diagnostic": {
+     "type": "diagnostic-test",
+     "nearest": "diagnostic-test",
+     "match": "close",
+     "note": ""
+    },
+    "Stem cell therapy": {
+     "type": "genetic",
+     "nearest": "genetic",
+     "match": "narrow",
+     "note": ""
+    },
+    "Physiotherapy": {
+     "type": null,
+     "nearest": "other",
+     "match": "related",
+     "note": "on ClinicalTrials.gov about 6 in 10 are typed Other, the rest Behavioral, Procedure or Device"
+    },
+    "Others (Specify)": {
+     "type": "other",
+     "nearest": "other",
+     "match": "related",
+     "note": ""
+    },
+    "Preventive": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Screening": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": "names a purpose or setting, not a kind of treatment"
+    },
+    "Dentistry": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Traditional/Complementary medicine": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    }
+   }
+  },
+  "eda-egypt": {
+   "name": "EDA (Egypt)",
+   "url": "https://edaegypt.gov.eg/",
+   "field": "Interventions Used IMPs & its type",
+   "loaded_first": false,
+   "states": "one type for each treatment",
+   "note": "Drug authority's register, 84 trials.",
+   "words": {
+    "Pharmaceutical": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "close",
+     "note": ""
+    },
+    "Biological": {
+     "type": "biological",
+     "nearest": "biological",
+     "match": "close",
+     "note": ""
+    },
+    "medical device": {
+     "type": "device",
+     "nearest": "device",
+     "match": "exact",
+     "note": ""
+    },
+    "Herbal": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    },
+    "Innovative": {
+     "type": null,
+     "nearest": null,
+     "match": null,
+     "note": ""
+    }
+   }
+  },
+  "jmacct": {
+   "name": "JMACCT-CTR (Japan, closed)",
+   "url": "https://dbcentre3.jmacct.med.or.jp/",
+   "field": "Intervention type",
+   "loaded_first": false,
+   "states": "one type for the whole trial",
+   "note": "Moved to jRCT in 2023. Only one value could be read.",
+   "words": {
+    "DRUG": {
+     "type": "drug",
+     "nearest": "drug",
+     "match": "exact",
+     "note": ""
+    }
+   }
+  },
+  "japiccti": {
+   "name": "JapicCTI (Japan, closed)",
+   "url": "https://www.clinicaltrials.jp/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "drug trials; a therapeutic category code, no type",
+   "words": {}
+  },
+  "drap": {
+   "name": "DRAP (Pakistan)",
+   "url": "https://www.dra.gov.pk/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "no type field on the form",
+   "words": {}
+  },
+  "tzctr": {
+   "name": "TzCTR (Tanzania)",
+   "url": "https://imis2.tmda.go.tz/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "no type",
+   "words": {}
+  },
+  "nigeria": {
+   "name": "Nigeria's registry",
+   "url": "https://pactr.samrc.ac.za/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "no type; feeds PACTR",
+   "words": {}
+  },
+  "invima": {
+   "name": "INVIMA (Colombia)",
+   "url": "https://www.invima.gov.co/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "no type",
+   "words": {}
+  },
+  "ppb-kenya": {
+   "name": "Pharmacy and Poisons Board (Kenya)",
+   "url": "https://ctr.pharmacyboardkenya.org/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "no type",
+   "words": {}
+  },
+  "slctr": {
+   "name": "SLCTR (Sri Lanka)",
+   "url": "https://slctr.lk/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "free text",
+   "words": {}
+  },
+  "ina-crr": {
+   "name": "INA-CRR (Indonesia)",
+   "url": "https://ina-crr.kemkes.go.id/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "free text",
+   "words": {}
+  },
+  "phrr": {
+   "name": "PHRR (Philippines)",
+   "url": "https://registry.healthresearch.ph/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "free text; some names copy ClinicalTrials.gov's prefix ('Biological: ...')",
+   "words": {}
+  },
+  "hsa": {
+   "name": "HSA (Singapore)",
+   "url": "https://www.hsa.gov.sg/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "free text",
+   "words": {}
+  },
+  "chictr": {
+   "name": "ChiCTR (China)",
+   "url": "https://www.chictr.org.cn/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "free text",
+   "words": {}
+  },
+  "ctis": {
+   "name": "CTIS (EU)",
+   "url": "https://euclinicaltrials.eu/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "medicines only; yes/no flags on each product (recombinant, herbal, gene therapy), no type",
+   "words": {}
+  },
+  "euctr": {
+   "name": "EU Clinical Trials Register",
+   "url": "https://www.clinicaltrialsregister.eu/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "medicines only; yes/no flags on each product, no type",
+   "words": {}
+  },
+  "itmctr": {
+   "name": "ITMCTR (China)",
+   "url": "http://itmctr.ccebtcm.org.cn/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "free text",
+   "words": {}
+  },
+  "ntr": {
+   "name": "Netherlands Trial Register",
+   "url": "https://onderzoekmetmensen.nl/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "free text",
+   "words": {}
+  },
+  "reec": {
+   "name": "REec (Spain)",
+   "url": "https://reec.aemps.es/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "medicines only; no type",
+   "words": {}
+  },
+  "hma-ema": {
+   "name": "HMA-EMA catalogue",
+   "url": "https://catalogues.ema.europa.eu/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "free text",
+   "words": {}
+  },
+  "sctr": {
+   "name": "SCTR (Saudi Arabia)",
+   "url": "https://sctr.sfda.gov.sa/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "list not readable",
+   "words": {}
+  }
+ }
+}

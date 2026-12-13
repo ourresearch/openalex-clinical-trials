@@ -1,0 +1,342 @@
+record,drawn_as,printed_trial,joined_trial,outcome,trials_compared
+drks:DRKS00036275,random,nct:NCT06805006,nct:NCT06805006,joined,1
+eclaire:2020-A00468-31,random,nct:NCT04285476,nct:NCT04285476,joined,1
+eclaire:2022-A01811-42,random,nct:NCT05606809,,new trial,3
+eclaire:2023-503708-10-00,random,nct:NCT05696626,nct:NCT05696626,joined,1
+eclaire:2023-505483-11-00,random,nct:NCT04140903,nct:NCT04140903,joined,1
+eclaire:2023-506948-17-00,twins,nct:NCT06073821,nct:NCT06073821,joined,2
+eclaire:2023-508636-61-00,random,nct:NCT06430801,nct:NCT06430801,joined,1
+eclaire:2023-508842-17-00,random,nct:NCT05070858,nct:NCT05070858,joined,1
+eclaire:2023-510567-35-00,random,nct:NCT04116541,nct:NCT04116541,joined,1
+eclaire:2023-A02418-37,random,nct:NCT07028710,nct:NCT07037082,joined,1
+eclaire:2024-511740-11-00,twins,nct:NCT05511363,nct:NCT05511363,joined,3
+eclaire:2024-516181-11-00,random,nct:NCT04842877,nct:NCT04842877,joined,1
+eclaire:2024-518895-30-00,random,nct:NCT06789913,nct:NCT06789913,joined,1
+eclaire:2024-519871-24-00,random,nct:NCT06926868,nct:NCT06926868,joined,1
+eclaire:2024-A01170-47,random,nct:NCT06948656,nct:NCT06948656,joined,1
+eclaire:2024-A01536-41,random,nct:NCT06708338,nct:NCT06708338,joined,1
+eclaire:2025-521144-38-00,random,nct:NCT07015242,nct:NCT07015242,joined,1
+eclaire:2025-523213-29-00,random,nct:NCT07052929,nct:NCT07052929,joined,1
+eclaire:2025-523590-42-00,twins,nct:NCT07335497,nct:NCT07335497,joined,2
+eclaire:2025-524209-34-00,twins,nct:NCT07286032,nct:NCT07286032,joined,2
+eclaire:2025-524493-42-00,random,nct:NCT07284602,nct:NCT07284602,joined,1
+eclaire:2025-A00051-48,random,nct:NCT07207577,nct:NCT07207577,joined,1
+eclaire:2026-525171-20-00,random,nct:NCT07610564,nct:NCT07610564,joined,1
+eclaire:2026-525959-86-00,random,nct:NCT07697456,nct:NCT07697456,joined,1
+humres:SNCTP000000058,twins,nct:NCT02041533,,waits,6
+humres:SNCTP000000323,random,nct:NCT01895777,,waits,2
+humres:SNCTP000000324,random,nct:NCT02040194,nct:NCT02040194,joined,4
+humres:SNCTP000000359,random,nct:NCT02131233,nct:NCT02131233,joined,1
+humres:SNCTP000000505,random,nct:NCT02007356,,new trial,4
+humres:SNCTP000000511,twins,nct:NCT01802749,,new trial,5
+humres:SNCTP000000608,twins,nct:NCT01953601,,waits,2
+humres:SNCTP000000624,random,nct:NCT01960504,nct:NCT01960504,joined,1
+humres:SNCTP000000644,random,nct:NCT02353949,,waits,1
+humres:SNCTP000000927,twins,nct:NCT01266226,nct:NCT01266226,joined,2
+humres:SNCTP000000971,random,nct:NCT01640951,nct:NCT01640951,joined,5
+humres:SNCTP000000972,twins,nct:NCT01649375,nct:NCT01649375,joined,4
+humres:SNCTP000000985,random,nct:NCT01782131,,waits,1
+humres:SNCTP000001002,random,nct:NCT01728155,,waits,6
+humres:SNCTP000001038,twins,nct:NCT01950819,nct:NCT01950819,joined,6
+humres:SNCTP000001087,random,nct:NCT02029495,nct:NCT02029495,joined,1
+humres:SNCTP000001150,twins,nct:NCT00814073,,waits,2
+humres:SNCTP000001153,random,nct:NCT02258919,,waits,6
+humres:SNCTP000001175,random,nct:NCT02293590,nct:NCT02293590,joined,6
+humres:SNCTP000001195,random,nct:NCT02297113,,waits,2
+humres:SNCTP000001211,random,nct:NCT02005471,,new trial,4
+humres:SNCTP000001216,random,nct:NCT02295904,nct:NCT02295904,joined,1
+humres:SNCTP000001235,random,nct:NCT02356458,nct:NCT02356458,joined,2
+humres:SNCTP000001247,twins,nct:NCT00736320,,new trial,6
+humres:SNCTP000001257,random,nct:NCT01705977,,new trial,2
+humres:SNCTP000001259,random,nct:NCT02358031,,new trial,5
+humres:SNCTP000001271,twins,nct:NCT02106546,nct:NCT02106546,joined,3
+humres:SNCTP000001291,twins,nct:NCT01246986,,waits,3
+humres:SNCTP000001296,random,nct:NCT02365454,nct:NCT02365454,joined,1
+humres:SNCTP000001316,twins,nct:NCT02155647,,waits,6
+humres:SNCTP000001351,twins,nct:NCT02434328,,waits,2
+humres:SNCTP000001382,random,nct:NCT02149511,,waits,1
+humres:SNCTP000001389,random,nct:NCT02170155,,waits,1
+humres:SNCTP000001447,twins,nct:NCT02138916,,new trial,5
+humres:SNCTP000001453,twins,nct:NCT02494583,,new trial,6
+humres:SNCTP000001454,random,nct:NCT02503462,nct:NCT02503462,joined,1
+humres:SNCTP000001468,twins,nct:NCT02152761,nct:NCT02152761,joined,2
+humres:SNCTP000001476,twins,nct:NCT02434029,nct:NCT02434029,joined,3
+humres:SNCTP000001491,random,nct:NCT02393859,nct:NCT02393859,joined,6
+humres:SNCTP000001501,random,nct:NCT02326142,nct:NCT02326142,joined,1
+humres:SNCTP000001678,random,nct:NCT02035605,nct:NCT02035605,joined,1
+humres:SNCTP000001712,random,nct:NCT02673905,nct:NCT02673905,joined,1
+humres:SNCTP000001715,random,nct:NCT02712060,nct:NCT02712060,joined,2
+humres:SNCTP000001751,random,nct:NCT02045004,nct:NCT02045004,joined,1
+humres:SNCTP000001786,random,nct:NCT02801071,nct:NCT02801071,joined,1
+humres:SNCTP000001824,random,nct:NCT02815046,,new trial,1
+humres:SNCTP000001847,random,nct:NCT02677545,nct:NCT02677545,joined,6
+humres:SNCTP000001862,twins,nct:NCT02840188,,waits,6
+humres:SNCTP000001917,twins,nct:NCT02555683,,waits,6
+humres:SNCTP000001971,twins,nct:NCT02513394,nct:NCT02513394,joined,2
+humres:SNCTP000002002,twins,nct:NCT02737501,,new trial,6
+humres:SNCTP000002039,random,nct:NCT02565511,nct:NCT02565511,joined,1
+humres:SNCTP000002047,twins,nct:NCT02468674,,new trial,2
+humres:SNCTP000002056,twins,nct:NCT02254421,nct:NCT02254421,joined,2
+humres:SNCTP000002059,random,nct:NCT02957591,,waits,1
+humres:SNCTP000002062,random,nct:NCT02483858,,waits,2
+humres:SNCTP000002097,random,nct:NCT02903069,,waits,6
+humres:SNCTP000002126,twins,nct:NCT02929329,nct:NCT02929329,joined,4
+humres:SNCTP000002156,twins,nct:NCT02861014,,new trial,5
+humres:SNCTP000002173,random,nct:NCT02683356,,new trial,4
+humres:SNCTP000002187,random,nct:NCT03182179,,new trial,3
+humres:SNCTP000002373,twins,nct:NCT02550002,,new trial,4
+humres:SNCTP000002393,random,nct:NCT02916680,nct:NCT02916680,joined,1
+humres:SNCTP000002459,twins,nct:NCT03086343,,new trial,2
+humres:SNCTP000002638,random,nct:NCT03337945,,waits,1
+humres:SNCTP000002640,random,nct:NCT02964689,nct:NCT02964689,joined,1
+humres:SNCTP000002676,random,nct:NCT02811237,,new trial,1
+humres:SNCTP000002685,random,nct:NCT02624869,nct:NCT02624869,joined,1
+humres:SNCTP000002689,random,nct:NCT03271788,,new trial,1
+humres:SNCTP000002716,random,nct:NCT02684058,,waits,2
+humres:SNCTP000002762,random,nct:NCT03426423,,new trial,4
+humres:SNCTP000002811,random,nct:NCT04637516,nct:NCT04637516,joined,1
+humres:SNCTP000002820,twins,nct:NCT03458117,nct:NCT03458117,joined,5
+humres:SNCTP000002848,twins,nct:NCT02568722,nct:NCT02568722,joined,2
+humres:SNCTP000002871,twins,nct:NCT03339115,,new trial,2
+humres:SNCTP000002888,random,nct:NCT03568227,,waits,2
+humres:SNCTP000003078,random,nct:NCT03735901,nct:NCT03735901,joined,1
+humres:SNCTP000003094,random,nct:NCT03843281,,waits,1
+humres:SNCTP000003118,random,nct:NCT02699645,,new trial,6
+humres:SNCTP000003148,random,nct:NCT03829527,nct:NCT03829527,joined,1
+humres:SNCTP000003178,twins,nct:NCT03487432,,waits,2
+humres:SNCTP000003181,twins,nct:NCT03524092,nct:NCT03524092,joined,3
+humres:SNCTP000003185,twins,nct:NCT03776136,nct:NCT03820986,joined,2
+humres:SNCTP000003253,twins,nct:NCT02963649,,new trial,6
+humres:SNCTP000003262,random,nct:NCT04502043,,waits,6
+humres:SNCTP000003279,random,nct:NCT03825627,nct:NCT03825627,joined,1
+humres:SNCTP000003297,random,nct:NCT03970187,,waits,1
+humres:SNCTP000003305,random,nct:NCT04306796,,new trial,6
+humres:SNCTP000003316,random,nct:NCT03737825,,waits,1
+humres:SNCTP000003386,random,nct:NCT04067843,,waits,3
+humres:SNCTP000003407,twins,nct:NCT03739840,,waits,3
+humres:SNCTP000003480,twins,nct:NCT04194567,nct:NCT04194567,joined,6
+humres:SNCTP000003527,twins,nct:NCT04699149,,new trial,5
+humres:SNCTP000003588,random,nct:NCT03770299,,waits,1
+humres:SNCTP000003663,random,nct:NCT04177108,nct:NCT04177108,joined,2
+humres:SNCTP000003668,random,nct:NCT04295902,,new trial,6
+humres:SNCTP000003699,twins,nct:NCT03822117,nct:NCT03822117,joined,2
+humres:SNCTP000003767,random,nct:NCT04266301,nct:NCT04266301,joined,1
+humres:SNCTP000003770,twins,nct:NCT03336216,nct:NCT03336216,joined,3
+humres:SNCTP000003837,twins,nct:NCT04138238,nct:NCT04138238,joined,3
+humres:SNCTP000003920,random,nct:NCT04078152,nct:NCT04078152,joined,1
+humres:SNCTP000003932,random,nct:NCT04748159,nct:NCT04748159,joined,1
+humres:SNCTP000003942,random,nct:NCT04160130,nct:NCT04160130,joined,1
+humres:SNCTP000003961,twins,nct:NCT04627688,,new trial,4
+humres:SNCTP000003964,random,nct:NCT03721341,nct:NCT03721341,joined,1
+humres:SNCTP000004000,random,nct:NCT04508738,,waits,2
+humres:SNCTP000004013,random,nct:NCT04390646,nct:NCT04390646,joined,1
+humres:SNCTP000004017,twins,nct:NCT03138512,nct:NCT03138512,joined,6
+humres:SNCTP000004066,random,nct:NCT04610216,,waits,2
+humres:SNCTP000004099,random,nct:NCT04413812,,new trial,1
+humres:SNCTP000004116,random,nct:NCT04509973,nct:NCT04509973,joined,1
+humres:SNCTP000004198,twins,nct:NCT04191096,nct:NCT04191096,joined,2
+humres:SNCTP000004271,random,nct:NCT04672408,nct:NCT04672408,joined,1
+humres:SNCTP000004297,random,nct:NCT04590963,nct:NCT04590963,joined,1
+humres:SNCTP000004340,twins,nct:NCT03996369,,waits,6
+humres:SNCTP000004361,twins,nct:NCT04569084,,waits,4
+humres:SNCTP000004378,twins,nct:NCT04576988,nct:NCT04576988,joined,3
+humres:SNCTP000004394,random,nct:NCT04694885,nct:NCT04694885,joined,1
+humres:SNCTP000004395,twins,nct:NCT04086550,nct:NCT04086550,joined,2
+humres:SNCTP000004418,twins,nct:NCT04884698,nct:NCT04884698,joined,3
+humres:SNCTP000004421,random,nct:NCT04451564,nct:NCT04451564,joined,1
+humres:SNCTP000004448,random,nct:NCT04817189,nct:NCT04817189,joined,4
+humres:SNCTP000004451,random,nct:NCT04389632,,new trial,1
+humres:SNCTP000004489,random,nct:NCT04502394,nct:NCT04502394,joined,1
+humres:SNCTP000004493,random,nct:NCT04808401,,new trial,2
+humres:SNCTP000004515,random,nct:NCT04803552,,waits,4
+humres:SNCTP000004517,random,nct:NCT04779684,nct:NCT04779684,joined,1
+humres:SNCTP000004556,random,nct:NCT04450342,,new trial,2
+humres:SNCTP000004595,twins,nct:NCT03587922,nct:NCT03587922,joined,2
+humres:SNCTP000004671,random,nct:NCT05168124,nct:NCT05168124,joined,1
+humres:SNCTP000004706,random,nct:NCT05111093,nct:NCT05111093,joined,1
+humres:SNCTP000004714,random,nct:NCT05245955,,waits,1
+humres:SNCTP000004811,random,nct:NCT04842682,nct:NCT04842682,joined,1
+humres:SNCTP000004841,twins,nct:NCT04527991,nct:NCT04527991,joined,2
+humres:SNCTP000004842,random,nct:NCT05377632,nct:NCT05377632,joined,1
+humres:SNCTP000004921,random,nct:NCT04892173,nct:NCT04892173,joined,1
+humres:SNCTP000004994,random,nct:NCT05499832,nct:NCT05499832,joined,1
+humres:SNCTP000005062,random,nct:NCT05206279,nct:NCT05206279,joined,1
+humres:SNCTP000005116,random,nct:NCT05111613,,new trial,1
+humres:SNCTP000005135,random,nct:NCT05378698,nct:NCT05378698,joined,1
+humres:SNCTP000005331,random,nct:NCT05720832,,waits,2
+humres:SNCTP000005363,twins,nct:NCT05631093,nct:NCT05631093,joined,2
+humres:SNCTP000005375,random,nct:NCT05684523,nct:NCT05684523,joined,1
+humres:SNCTP000005425,random,nct:NCT05625516,,waits,1
+humres:SNCTP000005451,random,nct:NCT04430569,nct:NCT04430569,joined,1
+humres:SNCTP000005515,twins,nct:NCT05665998,nct:NCT05665998,joined,2
+humres:SNCTP000005516,twins,nct:NCT05740566,nct:NCT05740566,joined,2
+humres:SNCTP000005530,random,nct:NCT05885191,,new trial,6
+humres:SNCTP000005732,random,nct:NCT06113328,nct:NCT06113328,joined,1
+humres:SNCTP000005762,random,nct:NCT06179641,nct:NCT06179641,joined,2
+humres:SNCTP000005782,random,nct:NCT06055920,nct:NCT06055920,joined,1
+humres:SNCTP000005789,twins,nct:NCT05126030,nct:NCT05126030,joined,2
+humres:SNCTP000005920,random,nct:NCT04591392,nct:NCT04591392,joined,1
+humres:SNCTP000005955,random,nct:NCT06455917,nct:NCT06455917,joined,1
+humres:SNCTP000005961,random,nct:NCT06489678,nct:NCT06489678,joined,1
+humres:SNCTP000005966,random,nct:NCT06420596,nct:NCT06420596,joined,1
+humres:SNCTP000005976,random,nct:NCT06132893,,waits,3
+humres:SNCTP000006021,random,nct:NCT06459180,nct:NCT06459180,joined,1
+humres:SNCTP000006030,random,nct:NCT06814626,nct:NCT06814626,joined,1
+humres:SNCTP000006050,random,nct:NCT06633588,nct:NCT06633588,joined,1
+humres:SNCTP000006071,random,nct:NCT05294887,nct:NCT05294887,joined,1
+humres:SNCTP000006137,random,nct:NCT06279000,nct:NCT06279000,joined,1
+humres:SNCTP000006174,random,nct:NCT06630585,nct:NCT06630585,joined,1
+humres:SNCTP000006207,random,nct:NCT06465368,nct:NCT06465368,joined,1
+humres:SNCTP000006236,random,nct:NCT06559332,nct:NCT06559332,joined,1
+humres:SNCTP000006292,random,nct:NCT07071779,nct:NCT07071779,joined,1
+humres:SNCTP000006368,random,nct:NCT06307626,,waits,2
+humres:SNCTP000006509,random,nct:NCT06732674,nct:NCT06732674,joined,1
+humres:SNCTP000006525,twins,nct:NCT07044297,nct:NCT07044297,joined,2
+humres:SNCTP000006530,random,nct:NCT06758401,nct:NCT06758401,joined,1
+humres:SNCTP000006651,random,nct:NCT06989112,nct:NCT06989112,joined,1
+humres:SNCTP000006806,random,nct:NCT05508464,nct:NCT05508464,joined,1
+humres:SNCTP000006872,random,nct:NCT07742046,nct:NCT07742046,joined,1
+humres:SNCTP000006885,twins,nct:NCT07023627,nct:NCT07023627,joined,2
+humres:SNCTP000006960,random,nct:NCT07597031,nct:NCT07597031,joined,1
+humres:SNCTP000007113,random,nct:NCT07829081,nct:NCT07829081,joined,1
+renis:IS000066,twins,nct:NCT01668784,nct:NCT01668784,joined,5
+renis:IS000079,random,nct:NCT01575834,,new trial,3
+renis:IS000209,twins,nct:NCT01644643,nct:NCT01644643,joined,2
+renis:IS000253,twins,nct:NCT01756339,nct:NCT01756339,joined,2
+renis:IS000259,twins,nct:NCT01351415,nct:NCT01351415,joined,6
+renis:IS000277,random,nct:NCT01691521,nct:NCT01691521,joined,2
+renis:IS000290,random,nct:NCT01562327,,new trial,1
+renis:IS000313,random,nct:NCT01148225,nct:NCT01148225,joined,2
+renis:IS000324,twins,nct:NCT02251938,,new trial,2
+renis:IS000336,twins,nct:NCT01784068,nct:NCT01784068,joined,4
+renis:IS000346,twins,nct:NCT01543919,nct:NCT01543919,joined,3
+renis:IS000356,twins,nct:NCT01927224,nct:NCT01927224,joined,2
+renis:IS000372,twins,nct:NCT01580293,nct:NCT01775618,joined,2
+renis:IS000374,twins,nct:NCT01344447,nct:NCT01344447,joined,2
+renis:IS000386,random,nct:NCT01763866,,waits,3
+renis:IS000425,twins,nct:NCT01580384,nct:NCT01580384,joined,3
+renis:IS000538,twins,nct:NCT01974440,nct:NCT01974440,joined,2
+renis:IS000544,random,nct:NCT02011334,nct:NCT02011334,joined,1
+renis:IS000603,twins,nct:NCT02265705,nct:NCT02265705,joined,3
+renis:IS000607,random,nct:NCT01721044,nct:NCT01721044,joined,3
+renis:IS000656,random,nct:NCT02008227,,new trial,1
+renis:IS000687,random,nct:NCT02041533,nct:NCT02041533,joined,1
+renis:IS000689,random,nct:NCT01673867,nct:NCT01673867,joined,2
+renis:IS000891,twins,nct:NCT02165345,nct:NCT02165345,joined,2
+renis:IS000906,twins,nct:NCT02264990,nct:NCT02264990,joined,3
+renis:IS000977,twins,nct:NCT02676076,nct:NCT02676076,joined,2
+renis:IS001000,random,nct:NCT02477839,nct:NCT02477839,joined,5
+renis:IS001014,random,nct:NCT02501161,nct:NCT02501161,joined,1
+renis:IS001105,twins,nct:NCT02542293,nct:NCT02542293,joined,2
+renis:IS001152,twins,nct:NCT02579850,,new trial,6
+renis:IS001158,twins,nct:NCT02632409,nct:NCT02632409,joined,4
+renis:IS001179,random,nct:NCT02425891,nct:NCT02425891,joined,5
+renis:IS001181,twins,nct:NCT01940900,,waits,2
+renis:IS001193,random,nct:NCT02747004,nct:NCT02747004,joined,2
+renis:IS001203,random,nct:NCT02462486,,waits,6
+renis:IS001212,random,nct:NCT02446912,nct:NCT02446912,joined,2
+renis:IS001215,twins,nct:NCT02446899,nct:NCT02446899,joined,3
+renis:IS001223,twins,nct:NCT02808819,nct:NCT02808819,joined,3
+renis:IS001234,twins,nct:NCT02065791,nct:NCT02065791,joined,2
+renis:IS001252,twins,nct:NCT02135692,nct:NCT02135692,joined,3
+renis:IS001300,twins,nct:NCT02465515,nct:NCT02465515,joined,3
+renis:IS001390,twins,nct:NCT02999178,nct:NCT02999178,joined,3
+renis:IS001413,twins,nct:NCT02477826,nct:NCT02477826,joined,3
+renis:IS001498,twins,nct:NCT03016533,,new trial,3
+renis:IS001545,twins,nct:NCT02935673,,new trial,2
+renis:IS001577,twins,nct:NCT03214380,nct:NCT03214380,joined,3
+renis:IS001615,twins,nct:NCT03029208,nct:NCT03029208,joined,2
+renis:IS001644,twins,nct:NCT02998528,nct:NCT02998528,joined,2
+renis:IS001795,twins,nct:NCT03114657,,waits,2
+renis:IS001797,twins,nct:NCT03085810,nct:NCT03085810,joined,6
+renis:IS001799,twins,nct:NCT03138512,nct:NCT03138512,joined,6
+renis:IS001819,random,nct:NCT02924688,nct:NCT02924688,joined,2
+renis:IS001827,random,nct:NCT02813694,nct:NCT02813694,joined,2
+renis:IS001829,random,nct:NCT02987543,nct:NCT02987543,joined,1
+renis:IS001840,random,nct:NCT03125902,nct:NCT03125902,joined,3
+renis:IS001884,random,nct:NCT02855164,nct:NCT02855164,joined,1
+renis:IS001892,random,nct:NCT02440685,nct:NCT02440685,joined,1
+renis:IS001932,random,nct:NCT03312634,nct:NCT03312634,joined,2
+renis:IS002001,twins,nct:NCT03338790,nct:NCT03338790,joined,6
+renis:IS002064,twins,nct:NCT03443973,,waits,4
+renis:IS002158,random,nct:NCT03517449,nct:NCT03517449,joined,1
+renis:IS002266,twins,nct:NCT03519256,nct:NCT03519256,joined,2
+renis:IS002296,random,nct:NCT01451450,nct:NCT03437278,joined,1
+renis:IS002302,twins,nct:NCT03104413,nct:NCT03104413,joined,2
+renis:IS002326,random,nct:NCT03178552,nct:NCT03178552,joined,1
+renis:IS002340,random,nct:NCT03668119,nct:NCT03668119,joined,1
+renis:IS002358,twins,nct:NCT03439514,nct:NCT03439514,joined,2
+renis:IS002428,twins,nct:NCT03569293,,waits,3
+renis:IS002437,random,nct:NCT03882970,nct:NCT03882970,joined,1
+renis:IS002446,twins,nct:NCT03899259,nct:NCT03899259,joined,3
+renis:IS002465,twins,nct:NCT03460704,nct:NCT03460704,joined,2
+renis:IS002519,twins,nct:NCT03713632,nct:NCT03713632,joined,2
+renis:IS002584,twins,nct:NCT02680574,nct:NCT02680574,joined,2
+renis:IS002616,twins,nct:NCT03976362,nct:NCT03976362,joined,4
+renis:IS002625,twins,nct:NCT04021290,nct:NCT04021290,joined,6
+renis:IS002626,random,nct:NCT03600805,nct:NCT03600805,joined,1
+renis:IS002680,twins,nct:NCT03525600,,waits,3
+renis:IS002874,random,nct:NCT04149574,nct:NCT04149574,joined,1
+renis:IS002880,twins,nct:NCT04003636,nct:NCT04003636,joined,2
+renis:IS002934,random,nct:NCT04154956,nct:NCT04154956,joined,1
+renis:IS002966,random,nct:NCT04339413,nct:NCT04339413,joined,2
+renis:IS002971,twins,nct:NCT04023552,nct:NCT04023552,joined,2
+renis:IS002983,random,nct:NCT04169373,nct:NCT04169373,joined,1
+renis:IS003010,twins,nct:NCT04505722,nct:NCT04505722,joined,2
+renis:IS003029,random,nct:NCT04489888,nct:NCT04489888,joined,1
+renis:IS003054,random,nct:NCT04318093,nct:NCT04318093,joined,2
+renis:IS003069,random,nct:NCT04740931,nct:NCT04740931,joined,2
+renis:IS003072,random,nct:NCT04523181,nct:NCT04523181,joined,1
+renis:IS003106,twins,nct:NCT04740905,nct:NCT04740905,joined,4
+renis:IS003222,twins,nct:NCT04251533,nct:NCT04251533,joined,2
+renis:IS003269,twins,nct:NCT04857034,,new trial,2
+renis:IS003329,random,nct:NCT04518410,,waits,1
+renis:IS003343,twins,nct:NCT04575597,nct:NCT04575597,joined,2
+renis:IS003354,twins,nct:NCT04889040,nct:NCT04889040,joined,2
+renis:IS003449,twins,nct:NCT04660643,nct:NCT04660643,joined,5
+renis:IS003469,random,nct:NCT05021835,nct:NCT05021835,joined,1
+renis:IS003513,random,nct:NCT04634409,nct:NCT04634409,joined,6
+renis:IS003641,random,nct:NCT04849728,nct:NCT04849728,joined,1
+renis:IS003679,twins,nct:NCT05116787,nct:NCT05116787,joined,2
+renis:IS003806,twins,nct:NCT05151744,nct:NCT05151744,joined,2
+renis:IS003821,random,nct:NCT04006457,nct:NCT04006457,joined,1
+renis:IS003861,random,nct:NCT05328908,nct:NCT05328908,joined,1
+renis:IS003929,twins,nct:NCT05514054,nct:NCT05514054,joined,2
+renis:IS003997,twins,nct:NCT05545319,,waits,3
+renis:IS004146,random,nct:NCT05789082,,new trial,1
+renis:IS004210,random,nct:NCT04161898,nct:NCT04161898,joined,1
+renis:IS004242,twins,nct:NCT05852691,,new trial,6
+renis:IS004248,twins,nct:NCT05774951,nct:NCT05774951,joined,2
+renis:IS004262,twins,nct:NCT05061719,,waits,3
+renis:IS004308,twins,nct:NCT05878717,nct:NCT05878717,joined,2
+renis:IS004319,twins,nct:NCT05534984,nct:NCT05534984,joined,3
+renis:IS004341,random,nct:NCT05678673,nct:NCT05678673,joined,1
+renis:IS004384,random,nct:NCT05946941,nct:NCT05946941,joined,1
+renis:IS004408,twins,nct:NCT05929079,nct:NCT05929079,joined,2
+renis:IS004484,random,nct:NCT05979311,nct:NCT05979311,joined,1
+renis:IS004539,random,nct:NCT05722938,nct:NCT05722938,joined,2
+renis:IS004542,twins,nct:NCT06012240,nct:NCT06012240,joined,3
+renis:IS004547,random,nct:NCT06383390,nct:NCT06383390,joined,1
+renis:IS004642,twins,nct:NCT06132893,,waits,2
+renis:IS004655,twins,nct:NCT04325035,nct:NCT04325035,joined,2
+renis:IS004670,twins,nct:NCT06439277,nct:NCT06439277,joined,2
+renis:IS004674,twins,nct:NCT05748600,nct:NCT05748600,joined,4
+renis:IS004681,random,nct:NCT06291376,nct:NCT06291376,joined,1
+renis:IS004708,random,nct:NCT06152575,nct:NCT06152575,joined,1
+renis:IS004726,twins,nct:NCT05614063,nct:NCT05614063,joined,4
+renis:IS004761,random,nct:NCT06428396,nct:NCT06428396,joined,1
+renis:IS004774,random,nct:NCT06141486,nct:NCT06141486,joined,2
+renis:IS004790,twins,nct:NCT06181435,nct:NCT06407934,joined,2
+renis:IS004812,twins,nct:NCT06632444,nct:NCT06632444,joined,2
+renis:IS004910,twins,nct:NCT06143956,nct:NCT06603571,joined,2
+renis:IS004912,random,nct:NCT05243797,nct:NCT05243797,joined,2
+renis:IS004924,random,nct:NCT06812988,nct:NCT06812988,joined,6
+renis:IS004926,twins,nct:NCT06419374,nct:NCT06419374,joined,2
+renis:IS004936,twins,nct:NCT05727176,nct:NCT05727176,joined,1
+renis:IS004954,twins,nct:NCT06311721,nct:NCT06311721,joined,2
+renis:IS004978,twins,nct:NCT06948422,nct:NCT06948422,joined,3
+renis:IS005079,random,nct:NCT05851443,nct:NCT05851443,joined,1
+renis:IS005100,random,nct:NCT07082738,nct:NCT07082738,joined,1
+renis:IS005286,twins,nct:NCT07419295,nct:NCT07419295,joined,5
+renis:IS005327,twins,nct:NCT07184931,nct:NCT07184931,joined,2
+renis:IS005414,random,nct:NCT07650916,nct:NCT07650916,joined,1
