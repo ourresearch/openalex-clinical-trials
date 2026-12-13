@@ -166,7 +166,7 @@
     {
      "vocabulary": "NPCTR (Nepal)",
      "term": "Drug",
-     "match": "exact",
+     "match": "broad",
      "url": "https://npctr.nhrc.gov.np/"
     },
     {
@@ -178,7 +178,7 @@
     {
      "vocabulary": "JMACCT-CTR (Japan, closed)",
      "term": "DRUG",
-     "match": "exact",
+     "match": "close",
      "url": "https://dbcentre3.jmacct.med.or.jp/"
     }
    ]
@@ -3006,10 +3006,10 @@
    "note": "India's list, shortened; several allowed. 15 trials.",
    "words": {
     "Drug": {
-     "type": "drug",
+     "type": null,
      "nearest": "drug",
-     "match": "exact",
-     "note": ""
+     "match": "broad",
+     "note": "no type of its own for antibodies and other biological medicines except vaccines"
     },
     "Vaccine": {
      "type": "biological",
@@ -3142,8 +3142,8 @@
     "DRUG": {
      "type": "drug",
      "nearest": "drug",
-     "match": "exact",
-     "note": ""
+     "match": "close",
+     "note": "the rest of its list couldn't be read, so this may also cover biological medicines"
     }
    }
   },

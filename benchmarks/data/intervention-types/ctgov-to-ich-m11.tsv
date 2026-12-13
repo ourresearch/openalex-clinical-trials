@@ -3,7 +3,7 @@ DRUG	Drug	same kind
 DEVICE	Medical Device	same kind
 RADIATION	Radiation	same kind
 BEHAVIORAL	Behavioral	same kind
-GENETIC	Genetic	nearest; ICH M11 means gene therapy only, so this is generous to ICH M11
+GENETIC		ICH M11 means gene therapy only: the type alone does not say whether it is that, stem cells or recombinant DNA
 DIETARY_SUPPLEMENT	Dietary Supplement	same kind
 COMBINATION_PRODUCT	Combination Product	same kind
 DIAGNOSTIC_TEST	Diagnostic	same kind

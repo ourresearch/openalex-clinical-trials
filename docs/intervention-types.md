@@ -25,7 +25,7 @@ Types let you find trials of surgery, or compare how many trials test drugs and 
 
 ## Why ClinicalTrials.gov's list
 
-**It covers the most trials.** ClinicalTrials.gov holds about 615,000 trials. That is nearly half of all the registrations we could count, across more than 40 registries.
+**The registries that use it hold the most records.** ClinicalTrials.gov alone holds about 615,000. That is nearly half of all the registrations we could count, across more than 40 registries.
 
 **Other countries have copied it.** [Malaysia's registry](https://nmrr.gov.my/documents) uses all 11 types with the same definitions, and adds two for surveys. The registries of [Britain](https://www.isrctn.com/page/definitions), [Brazil](https://ensaiosclinicos.gov.br/pop_rebec.pdf), [South Korea](https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf), [Argentina](https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis), [Thailand](https://web.archive.org/web/20230321103028/https://www.thaiclinicaltrials.org/public/pages/search.php) and [Cuba](https://web.archive.org/web/20260117033641/https://rpcec.sld.cu/tipo_intervencion) use a shorter or slightly changed version.
 
@@ -54,9 +54,9 @@ It's close to ClinicalTrials.gov's list, with three main changes: it separates v
 
 Those separations are useful, but the type on an existing record can't fill them. When a record says "Biological/Vaccine", it doesn't say which of the two it is. And a treatment such as usual care, the comparison in [this trial](https://clinicaltrials.gov/study/NCT05026775), has no place in the list.
 
-We tested it on the 469,999 interventional trials on ClinicalTrials.gov, using only the type each record states. A quarter of them would have no type at all, because everything they test is typed Other, Biological/Vaccine or Procedure/Surgery. If we added Other ourselves, 11% would still have none, and the list would no longer be the standard. A model that reads treatment names could place many of these, but the type would then be our guess and not the registry's. You can redo the test from [the counts](../benchmarks/data/intervention-types/ctgov-type-sets.tsv) and [how we matched the types](../benchmarks/data/intervention-types/ctgov-to-ich-m11.tsv).
+We tested it on the 469,999 interventional trials on ClinicalTrials.gov, using only the type each record states. A quarter of them would have no type at all, because everything they test is typed Other, Biological/Vaccine, Procedure/Surgery or Genetic. (Genetic is on that list because ICH M11 means only gene therapy by it, while ClinicalTrials.gov adds stem cells and recombinant DNA.) If we added Other ourselves, 11% would still have none, and the list would no longer be the standard. A model that reads treatment names could place many of these, but the type would then be our guess and not the registry's. You can redo the test from [the counts](../benchmarks/data/intervention-types/ctgov-type-sets.tsv) and [how we matched the types](../benchmarks/data/intervention-types/ctgov-to-ich-m11.tsv).
 
-Going the other way loses less. By its definition, each of the 12 matches one of ClinicalTrials.gov's 11 or is a narrower version of it. Genetic, for example, is only gene therapy in ICH M11, while ClinicalTrials.gov adds stem cells and recombinant DNA. So a registry that moves to ICH M11 will still fit OpenAlex. We found no registry that uses it yet.
+Going the other way loses less. By its definition, each of the 12 matches one of ClinicalTrials.gov's 11 or is a narrower version of it. So a registry that moves to ICH M11 will still fit OpenAlex. We found no registry that uses it yet.
 
 ### CDISC's Intervention Type
 
@@ -354,7 +354,7 @@ Stated for the whole trial.
 
 | Their word | Our nearest type | Match | Type given |
 |---|---|---|---|
-| DRUG | Drug | exact | Drug |
+| DRUG | Drug | close | Drug |
 
 ### [LBCTR (Lebanon)](https://lbctr.moph.gov.lb/) (draft)
 
@@ -417,7 +417,7 @@ Stated for the whole trial.
 
 | Their word | Our nearest type | Match | Type given |
 |---|---|---|---|
-| Drug | Drug | exact | Drug |
+| Drug | Drug | broad | none |
 | Vaccine | Biological/Vaccine | narrow | Biological/Vaccine |
 | Medical devices | Device | exact | Device |
 | Surgical anesthesia | Procedure/Surgery | narrow | Procedure/Surgery |

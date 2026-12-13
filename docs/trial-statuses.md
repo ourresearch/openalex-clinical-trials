@@ -73,7 +73,7 @@ So some of its codes overlap. "Active" means open for accrual, which takes in bo
 
 ## How well each list fits
 
-ClinicalTrials.gov's list and FHIR R5's each keep the meaning of about seven in ten of the records we tested. The WHO's covers more records when every registry is counted, and keeps the meaning of fewer.
+ClinicalTrials.gov's list and FHIR R5's each keep the meaning of about seven in ten of the records we tested. The WHO's covers more records when every registry is counted, and keeps the meaning of fewer. How many fewer depends on two choices that we made in scoring, described below, so this test isn't why we chose the list.
 
 We tested the lists like this. We described each registry's word as the set of situations a trial can be in when the registry uses it. There are [18 situations](../benchmarks/data/trial-statuses/states.csv), such as "recruiting, nobody enrolled yet" and "closed to new participants, follow-up only". Then we asked two questions of each list:
 
@@ -81,6 +81,8 @@ We tested the lists like this. We described each registry's word as the set of s
 - **Does it keep the meaning?** Yes, if that value covers the same situations and no others.
 
 We forgave one difference, for every list. Some registries count trials that recruit by invitation as recruiting and some count them apart, so that difference alone never fails a word. On ClinicalTrials.gov, such trials are 7% of those open to participants.
+
+We scored every value that says where a trial stands. That leaves out the WHO's "Other", which has no meaning of its own, and FHIR's "overall-study", which marks the dates of a whole study.
 
 The first table is for the registries other than ClinicalTrials.gov that OpenAlex loads first. Six of them have a count for each status: Britain's, Germany's, France's, Switzerland's, Argentina's and Canada's, with 70,665 records. The seventh, Taiwan's, has none in the file we load.
 
@@ -114,15 +116,35 @@ The second table is for all 18 registries with a count for each status, Clinical
 The test has limits:
 
 - The sets are our own reading of each registry's definitions, and some registries publish none.
-- The exception for invitation matters. Without it, ClinicalTrials.gov's list keeps the meaning of 67% of the first table and 54% of the second, against 10% and 51% for the WHO's. Most of that drop is China's 45,876 recruiting trials. FHIR R5 stays at 71% and 73%, because its "Active" covers both kinds of recruiting.
+- **The exception for invitation helps our list.** Without it, FHIR R5 beats our list on both questions, because its "Active" covers both kinds of recruiting. Most of our list's drop in the second table is China's 45,876 recruiting trials.
+- **Britain's statuses are mostly worked out from dates,** by us, as [described below](#how-often-registries-agree). Its 25,221 Completed trials are half of what our list keeps in the first table. Without the statuses that come from dates, 42,496 records are left there, most of them from Canada and France.
+
+Here is how much those two choices matter. Each cell gives the share that the list can represent, then the share whose meaning it keeps:
+
+| First table | ClinicalTrials.gov | WHO | FHIR R5 |
+|---|---:|---:|---:|
+| As scored above | 71%, 71% | 72%, 16% | 71%, 71% |
+| No exception for invitation | 67%, 67% | 72%, 10% | 71%, 71% |
+| No British statuses from dates | 52%, 52% | 53%, 22% | 52%, 52% |
+| Neither | 45%, 45% | 53%, 16% | 52%, 52% |
+
+| Second table | ClinicalTrials.gov | WHO | FHIR R5 |
+|---|---:|---:|---:|
+| As scored above | 75%, 73% | 87%, 52% | 75%, 73% |
+| No exception for invitation | 56%, 54% | 87%, 51% | 75%, 73% |
+| No British statuses from dates | 72%, 70% | 86%, 57% | 72%, 71% |
+| Neither | 52%, 49% | 86%, 56% | 72%, 71% |
+
+In the last row, the WHO's list keeps the meaning of more records than ours does. There are other limits too:
+
 - China's registry is 42% of the second table. If every registry counts equally, ClinicalTrials.gov's list keeps the meaning of 59% and the WHO's 41%.
 - We found no count for each status for most registries, India's, Iran's and Japan's largest among them, so they aren't in the second table.
 - Two registries count some records more than once. The EU's [older register](https://www.clinicaltrialsregister.eu/ctr-search/search) counts a trial under each status its countries give it, and Kenya's counts stopped trials under their approval too.
 - We left out the WHO's search portal and a Canadian one, because both show other registries' records.
 
-So the test alone doesn't pick a list. It puts ClinicalTrials.gov's and FHIR R5's about level, and we chose between those two on having one word for each meaning, and on how many others already use the list. The WHO's we ruled out for what "Complete" merges.
+So the test doesn't pick our list. On the strictest scoring, FHIR R5 does better on both questions, and so does the WHO's list in the second table. We ruled out the WHO's because of what "Complete" merges, as shown above with the three Alzheimer's trials. We chose ClinicalTrials.gov's over FHIR's because it has one word for each meaning, and because many more registries and projects already use it.
 
-The figures for each registry are in [fit.csv](../benchmarks/data/trial-statuses/fit.csv), and [a short script](../benchmarks/score_fit.py) recomputes both tables, with the exception or without it.
+The figures for each registry are in [fit.csv](../benchmarks/data/trial-statuses/fit.csv), and [a short script](../benchmarks/score_fit.py) recomputes all four tables.
 
 ## What the list can't say
 
@@ -132,7 +154,7 @@ Three kinds of record get no status from us, beyond the ones in the table above 
 
 **"It's over, but we don't know how."** Canada's "Closed" covers trials that ran their course and trials that were stopped early. China's "Completed" does too, because that registry has no word for an early end.
 
-**"Nobody has checked lately."** ClinicalTrials.gov marks a trial [Unknown](https://clinicaltrials.gov/study-basics/glossary) when its end date has passed and nobody has confirmed its status for two years. That is about 99,000 trials, one in six. Nobody can pick Unknown on the form, because the site works it out. So we don't treat it as a status: we leave `status` empty and keep the last one stated in `last_known_status`.
+**"Nobody has checked lately."** ClinicalTrials.gov marks an open trial [Unknown](https://clinicaltrials.gov/study-basics/glossary) when its end date has passed and nobody has confirmed its status for two years. That is about 99,000 trials, one in six. Nobody can pick Unknown on the form, because the site works it out. So we don't treat it as a status: we leave `status` empty and keep the last one stated in `last_known_status`.
 
 These gaps matter when you count. A filter for completed trials misses the ones whose registry doesn't say how they ended, and the trials known only from a registry that speaks for one country (rule 3 below).
 
@@ -156,7 +178,7 @@ We follow six rules, and two more for Argentina:
 2. **We always keep the registry's own words,** in `raw_status` on each registration.
 3. **A status that describes one country stays with that country.** The French, Swiss, Argentine, Canadian and Taiwanese registries describe the part of a trial in their own country. When the trial is also registered as a whole elsewhere, the trial's status comes from there. When it isn't, the trial has no status of its own, unless the record says that it speaks for the whole trial.
 4. **When registrations of one trial disagree, one of them leads.** That is ClinicalTrials.gov's if there is one, and otherwise the earliest in a registry that describes whole trials. Every registration keeps its own status, so the disagreement stays visible.
-5. **Old statuses expire.** We apply ClinicalTrials.gov's two-year rule to every registry: if a trial's end date has passed and its record hasn't been updated for two years, we leave an open status empty.
+5. **Old statuses expire.** We apply an approximation of ClinicalTrials.gov's two-year rule to every other registry: if a trial's end date has passed and its record hasn't been updated for two years, we leave an open status empty. ClinicalTrials.gov goes by the date when the status was last verified. We go by the record's last update.
 6. **An ending that we worked out from dates expires too.** Britain's Completed comes from a planned end date. If the record was never updated after that date, and the date is more than two years past, we leave it empty.
 
 Argentina's file has no update dates, so rule 5 can't work there. Instead we use its open statuses only for trials that began in the last five years. And we don't use "Activo incorporando pacientes" (active and recruiting) for observational studies or ones that the health ministry funds, because the registry's [manual](https://sisa.msal.gov.ar/sisadoc/docs/050104/instructivo_renis_septiembre_2024.pdf) tells those registrants to pick it whatever the study's state.

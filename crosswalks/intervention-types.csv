@@ -246,7 +246,7 @@ registry,CRiS (South Korea),no,Genetic,,,genetic,exact,genetic,,https://cris.nih
 registry,CRiS (South Korea),no,Dietary Supplement,,,dietary-supplement,exact,dietary-supplement,,https://cris.nih.go.kr/
 registry,CRiS (South Korea),no,Others,,,other,broad,other,no combination product or diagnostic test in its list,https://cris.nih.go.kr/
 registry,CRiS (South Korea),no,혼합,mixed,,,,,mixed,https://cris.nih.go.kr/
-registry,NPCTR (Nepal),no,Drug,,,drug,exact,drug,,https://npctr.nhrc.gov.np/
+registry,NPCTR (Nepal),no,Drug,,,drug,broad,,no type of its own for antibodies and other biological medicines except vaccines,https://npctr.nhrc.gov.np/
 registry,NPCTR (Nepal),no,Vaccine,,,biological,narrow,biological,,https://npctr.nhrc.gov.np/
 registry,NPCTR (Nepal),no,Medical devices,,,device,exact,device,,https://npctr.nhrc.gov.np/
 registry,NPCTR (Nepal),no,Surgical anesthesia,,,procedure,narrow,procedure,,https://npctr.nhrc.gov.np/
@@ -265,7 +265,7 @@ registry,EDA (Egypt),no,Biological,,,biological,close,biological,,https://edaegy
 registry,EDA (Egypt),no,medical device,,,device,exact,device,,https://edaegypt.gov.eg/
 registry,EDA (Egypt),no,Herbal,,,,,,can be a drug or a supplement,https://edaegypt.gov.eg/
 registry,EDA (Egypt),no,Innovative,,,,,,,https://edaegypt.gov.eg/
-registry,"JMACCT-CTR (Japan, closed)",no,DRUG,,,drug,exact,drug,,https://dbcentre3.jmacct.med.or.jp/
+registry,"JMACCT-CTR (Japan, closed)",no,DRUG,,,drug,close,drug,"the rest of its list couldn't be read, so this may also cover biological medicines",https://dbcentre3.jmacct.med.or.jp/
 registry,"JapicCTI (Japan, closed)",no,,,,,,,"drug trials; a therapeutic category code, no type",https://www.clinicaltrials.jp/
 registry,DRAP (Pakistan),no,,,,,,,no type field on the form,https://www.dra.gov.pk/
 registry,Russia's register of authorised clinical trials,no,,,,,,,medicines only; no type,https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/

@@ -69,9 +69,10 @@ def statuses():
     print(f"  ClinicalTrials.gov trials with a current status: {total:,}")
     for w, n in ct.items():
         print(f"    {w:26} {100 * n / total:5.1f}%")
-    for strict in (False, True):
-        print(f"  How well each list fits{', with no exception for recruiting by invitation' if strict else ''}:")
-        score_fit.main(CROSS / "trial-statuses.csv", DATA / "trial-statuses/standards.csv", strict)
+    for dated, strict in ((True, False), (True, True), (False, False), (False, True)):
+        how = ["no exception for recruiting by invitation"] * strict + ["no British statuses from dates"] * (not dated)
+        print(f"  How well each list fits{': ' + ', '.join(how) if how else ''}")
+        score_fit.main(CROSS / "trial-statuses.csv", DATA / "trial-statuses/standards.csv", strict, not dated)
     for r in rows(DATA / "trial-statuses/agreement.csv"):
         n = int(r["trials_also_at_clinicaltrials_gov"]) - int(r["unknown"])
         for word, theirs in (("Completed", "completed"), ("No longer recruiting", "active_not_recruiting"), ("No longer recruiting", "recruiting")):

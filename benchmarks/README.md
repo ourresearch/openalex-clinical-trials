@@ -14,7 +14,7 @@ Explained in [trial statuses](../docs/trial-statuses.md).
 | `adoption.csv` | For each registry: how many of each list's values it has |
 | `agreement.csv` | Trials in both ISRCTN and ClinicalTrials.gov: ISRCTN's status, and what ClinicalTrials.gov says |
 
-[score_fit.py](score_fit.py) works out how well each list fits, from the crosswalk and `standards.csv`. `score.py` runs it twice, with the exception for recruiting by invitation and without it.
+[score_fit.py](score_fit.py) works out how well each list fits, from the crosswalk and `standards.csv`. `score.py` runs it four times: with and without the exception for recruiting by invitation, and with and without the British statuses that are worked out from dates.
 
 ## data/intervention-types
 
