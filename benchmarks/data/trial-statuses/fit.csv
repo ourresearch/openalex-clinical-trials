@@ -1,19 +1,19 @@
-registry,launch,list,words_with_a_meaning,words_it_can_say,words_same_meaning,trials_in_registry,trials_with_such_a_word,trials_it_can_say,trials_same_meaning
+registry,loaded_first,list,words_with_a_meaning,words_it_can_say,words_same_meaning,trials_in_registry,trials_with_such_a_word,trials_it_can_say,trials_same_meaning
 clinicaltrials_gov,yes,ClinicalTrials.gov (8),8,8,8,615845,514297,514297,514297
-clinicaltrials_gov,yes,WHO (5),8,7,2,615845,514297,497190,31688
+clinicaltrials_gov,yes,WHO (5),8,7,3,615845,514297,497190,96867
 clinicaltrials_gov,yes,HL7 FHIR R5 (17),8,7,7,615845,514297,512527,512527
 clinicaltrials_gov,yes,EU CTIS (12),8,4,2,615845,514297,412182,39306
-clinicaltrials_gov,yes,HL7 FHIR R4 (11),8,6,4,615845,514297,482609,412182
+clinicaltrials_gov,yes,HL7 FHIR R4 (11),8,6,5,615845,514297,482609,477361
 isrctn,yes,ClinicalTrials.gov (8),7,6,6,29177,29177,28282,28282
-isrctn,yes,WHO (5),7,6,2,29177,29177,28282,241
+isrctn,yes,WHO (5),7,6,3,29177,29177,28282,1979
 isrctn,yes,HL7 FHIR R5 (17),7,5,5,29177,29177,28171,28171
 isrctn,yes,EU CTIS (12),7,2,1,29177,29177,26301,1080
-isrctn,yes,HL7 FHIR R4 (11),7,4,2,29177,29177,28041,26301
+isrctn,yes,HL7 FHIR R4 (11),7,4,3,29177,29177,28041,28039
 drks,yes,ClinicalTrials.gov (8),8,8,8,5533,5533,5533,5533
-drks,yes,WHO (5),8,7,2,5533,5533,5521,1219
+drks,yes,WHO (5),8,7,3,5533,5533,5521,3898
 drks,yes,HL7 FHIR R5 (17),8,7,7,5533,5533,5512,5512
 drks,yes,EU CTIS (12),8,4,2,5533,5533,1584,471
-drks,yes,HL7 FHIR R4 (11),8,6,4,5533,5533,4314,1584
+drks,yes,HL7 FHIR R4 (11),8,6,5,5533,5533,4314,4263
 eclaire,yes,ClinicalTrials.gov (8),24,16,16,21768,21743,12578,12578
 eclaire,yes,WHO (5),24,16,4,21768,21743,12578,3372
 eclaire,yes,HL7 FHIR R5 (17),24,14,14,21768,21743,12487,12487
@@ -65,10 +65,10 @@ ctis,,HL7 FHIR R5 (17),12,8,5,13026,13026,8564,3793
 ctis,,EU CTIS (12),12,12,12,13026,13026,13026,13026
 ctis,,HL7 FHIR R4 (11),12,8,5,13026,13026,8564,3793
 umin,,ClinicalTrials.gov (8),9,8,8,63500,,,
-umin,,WHO (5),9,9,2,63500,,,
+umin,,WHO (5),9,9,4,63500,,,
 umin,,HL7 FHIR R5 (17),9,7,7,63500,,,
 umin,,EU CTIS (12),9,4,2,63500,,,
-umin,,HL7 FHIR R4 (11),9,6,3,63500,,,
+umin,,HL7 FHIR R4 (11),9,6,5,63500,,,
 jrct,,ClinicalTrials.gov (8),5,4,4,15106,,,
 jrct,,WHO (5),5,5,3,15106,,,
 jrct,,HL7 FHIR R5 (17),5,3,3,15106,,,
@@ -89,16 +89,16 @@ cde_china,,WHO (5),11,10,2,37609,,,
 cde_china,,HL7 FHIR R5 (17),11,9,4,37609,,,
 cde_china,,EU CTIS (12),11,8,4,37609,,,
 cde_china,,HL7 FHIR R4 (11),11,8,3,37609,,,
-anzctr,,ClinicalTrials.gov (8),13,12,12,23000,,,
-anzctr,,WHO (5),13,12,3,23000,,,
+anzctr,,ClinicalTrials.gov (8),13,13,12,23000,,,
+anzctr,,WHO (5),13,12,4,23000,,,
 anzctr,,HL7 FHIR R5 (17),13,11,10,23000,,,
 anzctr,,EU CTIS (12),13,7,3,23000,,,
-anzctr,,HL7 FHIR R4 (11),13,10,7,23000,,,
+anzctr,,HL7 FHIR R4 (11),13,10,8,23000,,,
 tctr,,ClinicalTrials.gov (8),8,8,8,,,,
-tctr,,WHO (5),8,7,2,,,,
+tctr,,WHO (5),8,7,3,,,,
 tctr,,HL7 FHIR R5 (17),8,7,7,,,,
 tctr,,EU CTIS (12),8,4,2,,,,
-tctr,,HL7 FHIR R4 (11),8,6,4,,,,
+tctr,,HL7 FHIR R4 (11),8,6,5,,,,
 slctr,,ClinicalTrials.gov (8),4,4,4,,,,
 slctr,,WHO (5),4,4,3,,,,
 slctr,,HL7 FHIR R5 (17),4,3,3,,,,
@@ -110,10 +110,10 @@ ina_crr,,HL7 FHIR R5 (17),4,2,2,2016,2016,823,823
 ina_crr,,EU CTIS (12),4,0,0,2016,2016,0,0
 ina_crr,,HL7 FHIR R4 (11),4,1,1,2016,2016,245,245
 nmrr,,ClinicalTrials.gov (8),12,11,7,,,,
-nmrr,,WHO (5),12,11,3,,,,
+nmrr,,WHO (5),12,11,4,,,,
 nmrr,,HL7 FHIR R5 (17),12,10,6,,,,
 nmrr,,EU CTIS (12),12,6,1,,,,
-nmrr,,HL7 FHIR R4 (11),12,8,2,,,,
+nmrr,,HL7 FHIR R4 (11),12,8,3,,,,
 phrr,,ClinicalTrials.gov (8),4,3,3,974,,,
 phrr,,WHO (5),4,4,3,974,,,
 phrr,,HL7 FHIR R5 (17),4,3,3,974,,,
@@ -190,10 +190,10 @@ hma_ema_rwd,,HL7 FHIR R5 (17),5,3,3,3517,,,
 hma_ema_rwd,,EU CTIS (12),5,3,2,3517,,,
 hma_ema_rwd,,HL7 FHIR R4 (11),5,2,2,3517,,,
 pakistan_drap,,ClinicalTrials.gov (8),8,8,8,106,99,99,99
-pakistan_drap,,WHO (5),8,7,2,106,99,97,8
+pakistan_drap,,WHO (5),8,7,3,106,99,97,36
 pakistan_drap,,HL7 FHIR R5 (17),8,7,7,106,99,96,96
 pakistan_drap,,EU CTIS (12),8,4,2,106,99,63,36
-pakistan_drap,,HL7 FHIR R4 (11),8,6,4,106,99,91,63
+pakistan_drap,,HL7 FHIR R4 (11),8,6,5,106,99,91,91
 nepal_npctr,,ClinicalTrials.gov (8),7,6,6,15,,,
 nepal_npctr,,WHO (5),7,6,4,15,,,
 nepal_npctr,,HL7 FHIR R5 (17),7,5,5,15,,,

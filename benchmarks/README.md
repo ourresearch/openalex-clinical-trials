@@ -8,28 +8,45 @@ Explained in [trial statuses](../docs/trial-statuses.md).
 
 | File | What it holds |
 |---|---|
-| `fit.csv` | For each registry and each candidate list: how many of the registry's words, and of its records, the list can say, and how many keep their meaning |
+| `states.csv` | The 18 situations a trial can be in, with the codes the other files use |
+| `standards.csv` | Each standard's values, as sets of those situations, and how each compares with our list |
+| `fit.csv` | For each registry and each candidate list: how many of the registry's words, and of its records, the list can represent, and how many keep their meaning |
 | `adoption.csv` | For each registry: how many of each list's values it has |
 | `agreement.csv` | Trials in both ISRCTN and ClinicalTrials.gov: ISRCTN's status, and what ClinicalTrials.gov says |
 
+[score_fit.py](score_fit.py) works out how well each list fits, from the crosswalk and `standards.csv`. `score.py` runs it twice, with the exception for recruiting by invitation and without it.
+
 ## data/intervention-types
+
+Explained in [treatment types](../docs/intervention-types.md).
 
 | File | What it holds |
 |---|---|
 | `isrctn-vs-ctgov-same-trial.tsv` | Trials in both registries: ISRCTN's one type for the trial, the types ClinicalTrials.gov gives its treatments (joined with `+`), and how many trials have that pair |
+| `ctgov-type-sets.tsv` | Every set of types that an interventional trial on ClinicalTrials.gov states, and how many trials state it |
+| `ctgov-to-ich-m11.tsv` | How we matched each of those types with ICH M11's list |
 
 ## data/grouping
 
-Explained in [when two registrations are one trial](../docs/grouping-registrations.md). Records are named `registry:number`: `nct` is ClinicalTrials.gov, `humres` Switzerland, `renis` Argentina, `eclaire` France, `drks` Germany, `healthcanada` Canada and `tfda` Taiwan. Verdicts are model outputs: the reviewer is Claude Opus 5.5 and the second reader GPT-6 Astra.
+Explained in [when two registrations are one trial](../docs/grouping-registrations.md). Records are named `registry:number`: `nct` is ClinicalTrials.gov, `humres` Switzerland, `renis` Argentina, `eclaire` France, `drks` Germany, `healthcanada` Canada and `tfda` Taiwan. The verdicts are the models' own. The reviewer is Claude Opus 5.5, the second reader GPT-6 Astra and the screen Claude Haiku 5.5.
 
 | File | What it holds |
 |---|---|
 | `hand_check_isrctn.csv` | 200 joins between ISRCTN and ClinicalTrials.gov that we read by hand: sample 1 under the first rule, sample 2 under the stricter one |
-| `reviewer_known_answers.csv` | The reviewer on pairs whose answer we knew |
+| `shared_code_vs_printed.csv` | 426 British records joined by protocol code and title that also print a number, and whether the two agree |
 | `shared_code_joins.csv` | The reviewer on joins made by protocol code and title |
+| `reviewer_known_answers.csv` | The reviewer on pairs whose answer we knew |
+| `second_reader.csv` | The second reader on pairs the reviewer called the same with medium confidence, and on controls. `drawn_as` says which: `known same` and `known different` have a known answer |
 | `screen.csv` | The small model that reads near titles first, beside the reviewer's verdict on the same pairs |
-| `second_reader.csv` | The second reader on pairs the reviewer called the same with medium confidence, and on controls. `drawn_as` says which: rows starting with `gate` have a known answer |
-| `blind_test.csv` | 341 records with their printed number hidden: the trial they print, the trial they joined, and the outcome |
+| `blind_test.csv` | 343 records with their printed number hidden: how many near titles the search found, whether the printed trial was one of them, the trial the record joined, and the outcome |
+| `no_match_test.csv` | The same test with the record's right trial taken away, for the 258 records that still had a near title |
+| `read_by_hand.csv` | Every record of these tests that we read ourselves because it joined another trial than the one it prints, or none: the right trial, and why |
 | `hidden_trial_search.csv` | The search for duplicates, on records whose trial we knew |
 
-The known answers come from the numbers registrants print, and those are sometimes a related study's. Where a verdict and the printed number disagreed in the blind test, we read both records.
+The known answers come from the numbers registrants print, and those are sometimes a related study's. Where a join and the printed number disagreed, we read both records. Where they agreed, we didn't.
+
+## What you can't recount from here
+
+- **Counts of registries' records**, such as ClinicalTrials.gov's 615,845. They are from the registries' own sites or our copies of their public records, in December 2026. The crosswalk has the count for each word.
+- **Small samples we read by hand**, where the document gives only the result: 106 French trials, 100 treatments typed Other and 47 typed Genetic.
+- **The models' answers.** You can ask the same question again, but a model may answer differently, and a later version surely will.

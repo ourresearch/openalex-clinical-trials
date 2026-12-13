@@ -7,5 +7,5 @@ Dates are when a change reached the [OpenAlex API](https://api.openalex.org/clin
 First public version.
 
 - **Trial statuses:** ClinicalTrials.gov's eight, with a crosswalk from 47 registries and portals.
-- **Treatment types:** ClinicalTrials.gov's eleven, with a crosswalk from the 23 registries that state a type (of 46 we read) and two international standards.
-- **Grouping:** how registrations become one trial, with every verdict behind the accuracy numbers.
+- **Treatment types:** ClinicalTrials.gov's eleven, with a crosswalk from the 23 registries that state a type (of 47 we read) and two international standards.
+- **Grouping:** how registrations become one trial, with the verdicts behind the accuracy numbers.

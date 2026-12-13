@@ -1,0 +1,19 @@
+state,meaning
+R,under review by an ethics committee or regulator
+P,"planned or approved, not recruiting yet"
+X,refused permission
+O0,"recruiting, nobody enrolled yet"
+O1,"recruiting, someone enrolled"
+I,recruiting by invitation only
+A1,"closed to new participants, some still being treated"
+A2,"closed to new participants, follow-up only"
+SR,"recruiting paused, the trial goes on"
+SS,whole trial paused by its sponsor
+SG,whole trial paused by an authority
+C1,ended as planned
+C2,"ended as planned, data analyzed"
+C3,"ended as planned, results out"
+TS,stopped early by its sponsor
+TG,stopped early by an authority
+WS,stopped by its sponsor before the first participant
+WG,stopped by an authority before the first participant

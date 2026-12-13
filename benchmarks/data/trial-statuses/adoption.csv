@@ -1,7 +1,7 @@
 registry,name,trials,ClinicalTrials.gov (8): of 8 distinct meanings,WHO (5): of 4 distinct meanings,HL7 FHIR R5 (17): of 14 distinct meanings,EU CTIS (12): of 12 distinct meanings,HL7 FHIR R4 (11): of 11 distinct meanings
-clinicaltrials_gov,ClinicalTrials.gov,615845,8,2,7,2,4
-isrctn,ISRCTN,29177,6,2,5,1,2
-drks,German Clinical Trials Register (DRKS),5533,8,2,7,2,4
+clinicaltrials_gov,ClinicalTrials.gov,615845,8,3,7,2,5
+isrctn,ISRCTN,29177,6,3,5,1,3
+drks,German Clinical Trials Register (DRKS),5533,8,3,7,2,5
 eclaire,ECLAIRE (France),21768,6,3,5,1,4
 humres,HumRes (Switzerland),6158,3,4,2,0,1
 renis,RENIS (Argentina),3341,4,2,4,1,3
@@ -13,16 +13,16 @@ itmctr,International Traditional Medicine Clinical Trial Registry,6532,3,3,2,1,1
 ctri,Clinical Trials Registry - India,122951,4,3,3,1,2
 euctr,EU Clinical Trials Register (EudraCT),44418,1,0,2,3,2
 ctis,EU Clinical Trials Information System,13026,2,0,5,12,5
-umin,UMIN Clinical Trials Registry (Japan),63500,7,2,6,2,3
+umin,UMIN Clinical Trials Registry (Japan),63500,7,3,6,2,4
 jrct,Japan Registry of Clinical Trials,15106,4,3,3,2,2
 cris,Clinical Research Information Service (Korea),,7,3,6,2,5
 japic_cti,"JapicCTI (Japan, closed 2023)",,3,1,4,0,3
 cde_china,China's drug trial platform (CDE),37609,4,2,4,3,3
-anzctr,Australian New Zealand Clinical Trials Registry,23000,8,2,7,2,4
-tctr,Thai Clinical Trials Registry,,8,2,7,2,4
+anzctr,Australian New Zealand Clinical Trials Registry,23000,8,3,7,2,5
+tctr,Thai Clinical Trials Registry,,8,3,7,2,5
 slctr,Sri Lanka Clinical Trials Registry,,4,3,3,0,2
 ina_crr,Indonesia Clinical Research Registry,2016,3,4,2,0,1
-nmrr,National Medical Research Register (Malaysia),,6,2,5,1,2
+nmrr,National Medical Research Register (Malaysia),,6,3,5,1,3
 phrr,Philippine Health Research Registry,974,3,3,3,0,2
 hsa_singapore,Singapore's Clinical Trials Register (HSA),314,3,1,4,0,3
 irct,Iranian Registry of Clinical Trials,51081,3,4,2,0,1
@@ -39,7 +39,7 @@ omon,Overview of Medical Research in the Netherlands (OMON),36806,6,4,5,2,4
 ntr,"Netherlands Trial Register (closed 2022, now in OMON)",,3,2,3,2,2
 reec,Spanish Clinical Studies Registry (REec),12171,5,3,4,2,3
 hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,3517,3,1,3,2,2
-pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),106,8,2,7,2,4
+pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),106,8,3,7,2,5
 nepal_npctr,Nepal Clinical Trial Registry,15,6,4,5,2,4
 nigeria_nctr,Nigeria Clinical Trials Registry,,5,3,4,1,3
 colombia_invima,Colombia's clinical study finder (INVIMA),1190,3,2,3,2,2

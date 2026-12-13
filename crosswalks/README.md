@@ -2,7 +2,7 @@
 
 How the words of trial registries and of other standards map to the two lists OpenAlex uses. The reasons are in [trial statuses](../docs/trial-statuses.md) and [treatment types](../docs/intervention-types.md). The CSV and JSON files hold the same mappings; the JSON also has each value's definition and its matches in other standards.
 
-**How to read `match`.** It compares the outside word with ours, in the words of the [SKOS](https://www.w3.org/TR/skos-reference/#mapping) standard:
+**How to read `match`.** It starts from our value and says how the outside word compares with it, in the words of the [SKOS](https://www.w3.org/TR/skos-reference/#mapping) standard. So `narrow` means that theirs is the narrower one:
 
 | `match` | Meaning | Example |
 |---|---|---|
@@ -26,10 +26,11 @@ One row for each word of each registry.
 | `match` | See above |
 | `could_be` | Where `status` is empty or uncertain, the statuses the word could stand for |
 | `records` | How many of the registry's records had this word when we counted in December 2026. Empty when the registry gives no count |
+| `trial_states` | The situations a trial can be in when the registry uses this word, as codes from [states.csv](../benchmarks/data/trial-statuses/states.csv) |
 | `note` | What the registry means by it, and any rule we apply |
 | `url` | Where we read it |
 
-Two registries need more than the word. ISRCTN's "Stopped" becomes Terminated only when the record reports participants. Argentina's are the other. These rules are under `rules` in the JSON.
+For two registries, the word isn't enough. ISRCTN's "Stopped" becomes Terminated only when the record reports participants. Argentina's file has no update dates, so we use its open statuses only for trials that began in the last five years. These rules are under `rules` in the JSON.
 
 ## intervention-types.csv
 
@@ -39,7 +40,7 @@ One row for each word of each registry (`kind` = `registry`) and of each standar
 |---|---|
 | `kind`, `list` | Registry or standard, and its name |
 | `loaded_first` | `yes` for the registries OpenAlex loads first |
-| `their_word`, `their_code` | The word, and its code where the standard has one |
+| `their_word`, `english`, `their_code` | The word, our English for it where it needs one, and its code where the standard has one |
 | `nearest` | Our closest type |
 | `match` | See above |
 | `type` | The type a treatment gets from this word. Empty when the word doesn't settle it, even if one of ours is near |

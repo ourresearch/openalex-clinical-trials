@@ -662,7 +662,7 @@
   },
   "isrctn": {
    "name": "ISRCTN",
-   "url": "https://www.isrctn.com/page/definitions",
+   "url": "https://www.isrctn.com/api/query/format/default?q=ISRCTN50189673",
    "field": "recruitment status shown on the record",
    "loaded_first": true,
    "speaks_for": "the whole trial",
@@ -1122,7 +1122,7 @@
      "match": "close",
      "could_be": [],
      "records": 861,
-     "note": "Means recruiting only for experimental studies the ministry doesn't fund: see rules."
+     "note": "Means recruiting only for experimental studies the health ministry doesn't fund: the registry's manual tells the others to pick it whatever the study's state."
     },
     "Activo no incorporando": {
      "status": "active-not-recruiting",
@@ -1997,12 +1997,9 @@
      "note": ""
     },
     "Recruiting": {
-     "status": null,
-     "match": "broad",
-     "could_be": [
-      "recruiting",
-      "enrolling-by-invitation"
-     ],
+     "status": "recruiting",
+     "match": "narrow",
+     "could_be": [],
      "records": null,
      "note": "Someone must be enrolled already."
     },

@@ -1,6 +1,6 @@
 # Treatment types: why OpenAlex uses ClinicalTrials.gov's list
 
-Every treatment in a clinical trial can carry a type, such as Drug or Device. In OpenAlex the types are the 11 values of ClinicalTrials.gov's [Intervention Type](https://clinicaltrials.gov/policy/protocol-definitions), exactly as the US National Library of Medicine defines them. This page explains how we chose that list, what we considered instead, and what the list does badly.
+Every treatment in a clinical trial can carry a type, such as Drug or Device. Registries call these intervention types. In OpenAlex the types are the 11 values of ClinicalTrials.gov's [Intervention Type](https://clinicaltrials.gov/policy/protocol-definitions), exactly as the US National Library of Medicine defines them. This page explains how we chose that list, what we considered instead, and what the list does badly.
 
 The survey behind it was done in December 2026. Counts are from that month unless we say otherwise.
 
@@ -33,30 +33,30 @@ Types let you find trials of surgery, or compare how many trials test drugs and 
 |---|---|---|
 | ClinicalTrials.gov's, as is or lightly changed | US, Malaysia, Britain, Brazil, Argentina, South Korea, Thailand, Cuba | about 700,000 |
 | Australia's | Australia and New Zealand, Iran, South Africa, the Pan African registry | about 86,000 |
-| One of their own | India, Japan (two), China's drug regulator, the Netherlands, Israel, Peru, Lebanon | about 280,000 |
+| One of their own | India, Japan (two), China's drug regulator, the Netherlands, Israel, Peru, Lebanon and others | about 280,000 |
 | No list of types | China's main registry, the EU (two), Germany, France, Switzerland, Canada, Spain, Taiwan and others | about 290,000 |
 
-A trial in two registries counts twice here. Malaysia's 40,000 includes other medical research. We found no current size for South Korea or Thailand, so the totals leave them out.
+These are all of each registry's registrations, including those that state no type. A trial in two registries counts twice. Malaysia's 40,000 includes other medical research. We found no current size for South Korea or Thailand, so the totals leave them out.
 
 **It is stable.** It had [6 types in 2001](https://web.archive.org/web/20011103064329/http://prsinfo.clinicaltrials.gov/definitions.html), [9 by 2007](https://web.archive.org/web/20071218112052/http://prsinfo.clinicaltrials.gov/definitions.html) and [11 since January 2017](https://web.archive.org/web/20170228030819/https://prsinfo.clinicaltrials.gov/definitions.html).
 
 **The field is required by law.** US rules require many trials of drugs and devices to [state an intervention type](https://www.ecfr.gov/current/title-42/part-11) when they register. The rules don't fix the 11 values themselves.
 
-**It is free to copy.** It's the work of a US government agency.
+**It is free to copy.** The list and its definitions are the work of a US government agency, so they have no copyright in the US.
 
 ## What we considered instead
 
 ### ICH M11, the new international standard
 
-In November 2025 the drug regulators of the US, Europe, Japan and other countries adopted [ICH M11](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/ich-m11-clinical-electronic-structured-harmonised-protocol-cesharp-technical-specification-step-5_en.pdf), a template for trial protocols. It has [its own list of 12 types](https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C217284), and it was the one serious rival.
+In November 2025 the drug regulators of the US, Europe, Japan and other countries adopted [ICH M11](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/ich-m11-clinical-electronic-structured-harmonised-protocol-cesharp-technical-specification-step-5_en.pdf), a template for trial protocols. It has [its own list of 12 types](https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C217284), and it came closest to what we wanted.
 
-It's close to ClinicalTrials.gov's list, with three changes: it separates vaccines from other biological products, it separates surgery from other procedures, and it has no Other.
+It's close to ClinicalTrials.gov's list, with three main changes: it separates vaccines from other biological products, it separates surgery from other procedures, and it has no Other.
 
-Those separations are useful, but existing records can't fill them. When a record says "Biological/Vaccine", it doesn't say which of the two it is. And a treatment such as usual care, the comparison in [this trial](https://clinicaltrials.gov/study/NCT05026775), has no place in the list.
+Those separations are useful, but the type on an existing record can't fill them. When a record says "Biological/Vaccine", it doesn't say which of the two it is. And a treatment such as usual care, the comparison in [this trial](https://clinicaltrials.gov/study/NCT05026775), has no place in the list.
 
-We tested it on the 469,999 interventional trials on ClinicalTrials.gov. A quarter of them would have no type at all, because everything they test is typed Other, Biological/Vaccine or Procedure/Surgery. If we added Other ourselves, 11% would still have none, and the list would no longer be the standard.
+We tested it on the 469,999 interventional trials on ClinicalTrials.gov, using only the type each record states. A quarter of them would have no type at all, because everything they test is typed Other, Biological/Vaccine or Procedure/Surgery. If we added Other ourselves, 11% would still have none, and the list would no longer be the standard. A model that reads treatment names could place many of these, but the type would then be our guess and not the registry's. You can redo the test from [the counts](../benchmarks/data/intervention-types/ctgov-type-sets.tsv) and [how we matched the types](../benchmarks/data/intervention-types/ctgov-to-ich-m11.tsv).
 
-Going the other way loses less. Each of the 12 fits inside one of ClinicalTrials.gov's 11, so a registry that moves to ICH M11 will still fit OpenAlex. We found no registry that uses it yet.
+Going the other way loses less. By its definition, each of the 12 matches one of ClinicalTrials.gov's 11 or is a narrower version of it. Genetic, for example, is only gene therapy in ICH M11, while ClinicalTrials.gov adds stem cells and recombinant DNA. So a registry that moves to ICH M11 will still fit OpenAlex. We found no registry that uses it yet.
 
 ### CDISC's Intervention Type
 
@@ -70,7 +70,7 @@ Going the other way loses less. Each of the 12 fits inside one of ClinicalTrials
 
 British health funders sort research grants with the [Health Research Classification System](https://hrcsonline.net/research-activities/6-evaluation-of-treatments-and-therapeutic-interventions/) (HRCS). [Cochrane](https://web.archive.org/web/20250216114929/https://linkeddata.cochrane.org/interventions-and-comparisons) sorts its reviews with a list of 15 that [was built from it](https://pmc.ncbi.nlm.nih.gov/articles/PMC3247075/).
 
-Both are better cut than ClinicalTrials.gov's list. They have a place for physiotherapy, and Cochrane's has one for education. But no registry uses them, so a model would have to guess the type of every treatment. HRCS's [terms](https://hrcsonline.net/getting-started/purpose-of-the-hrcs/conditions-of-use/) also rule out changing it or using it commercially, which CC0 data can't promise.
+Both make distinctions that ClinicalTrials.gov's list doesn't. They have a place for physiotherapy, and Cochrane's has one for education. But no registry uses them, so a model would have to guess the type of every treatment. HRCS's [terms](https://hrcsonline.net/getting-started/purpose-of-the-hrcs/conditions-of-use/) also rule out changing it or using it commercially, which CC0 data can't promise.
 
 ### WHO, MeSH, SNOMED CT and others
 
@@ -89,7 +89,7 @@ We could have added types such as Exercise or Vaccine. But the registries we loa
 
 **People choose differently for the same thing.** Of the treatments named just "exercise", about 1,000 are typed Other and about 750 Behavioral. Antibody drugs are typed Drug about four times out of five, and mostly Biological/Vaccine otherwise.
 
-**Genetic is often misused.** The definition covers gene transfer, stem cells and recombinant DNA. In a small sample (47 treatments), about two in three were laboratory tests. [This cancer trial](https://clinicaltrials.gov/study/NCT00567229) lists microarray analysis as Genetic.
+**Many Genetic entries are laboratory tests.** The definition covers gene transfer, stem cells and recombinant DNA. We read 47 treatments typed Genetic, picked at random, and about two in three were laboratory tests. [This cancer trial](https://clinicaltrials.gov/study/NCT00567229) lists microarray analysis as Genetic.
 
 **Vaccines can't be picked out alone.** They share a type with antibodies and blood products.
 
@@ -102,14 +102,22 @@ Each type in the API has a `standard_terms` list: the nearest words in other reg
 A nearest word isn't always good enough to give a treatment a type. We follow three rules:
 
 1. An exact, close or narrow word gives the type. Argentina's "Medicamento" gives Drug.
-2. A broad or related word gives no type. Argentina's "Terapia génica o celular" means gene or cell therapy, and doesn't say which.
+2. A broad or related word gives no type. Argentina's "Terapia génica o celular" means gene or cell therapy, and doesn't say which. Australia's "Treatment: drugs" includes vaccines.
 3. The exception is a registry's own "Other", which gives Other.
 
-Appendix 3 lists every registry's words. The same table is available [as a CSV file](../crosswalks/intervention-types.csv).
+Rule 2 is costly for some registries we don't load yet, because "drug" on their lists also covers biological medicines. We'll settle those words before we load each registry.
 
-Some registries state one type for a whole trial. RECOVERY, the British COVID-19 trial, tested about 20 treatments. [ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT04381936) types each one, and [the British registry](https://www.isrctn.com/ISRCTN50189673) says Drug for the trial as a whole.
+Appendix 3 lists the words of the 47 registries we looked at. (Our list for trial statuses also has 47, but not quite the same ones: it adds two search portals that copy other registries, and leaves out Tanzania's registry and a closed Japanese one.) The same table is available [as a CSV file](../crosswalks/intervention-types.csv).
 
-We checked the match on 1,791 trials that are in both of those registries. Where the British registry names a specific kind, ClinicalTrials.gov lists a treatment of the same type 86% of the time ([the counts](../benchmarks/data/intervention-types/isrctn-vs-ctgov-same-trial.tsv)).
+### When a registry gives one type to the whole trial
+
+Britain's registry and Argentina's state one type for a whole trial, not one for each treatment. OpenAlex doesn't copy that type onto every treatment. Such a trial has a single treatment entry that holds the type, along with the names if the registry lists any. [This British trial](https://www.isrctn.com/ISRCTN10008907) of exercise has one entry, with no name, typed Behavioral.
+
+If the trial is also on ClinicalTrials.gov, OpenAlex shows the treatments listed there. RECOVERY, the British COVID-19 trial, is Drug as a whole in [the British registry](https://www.isrctn.com/ISRCTN50189673). [ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT04381936) lists about 20 treatments and types each one, so OpenAlex shows those: aspirin is a Drug, and convalescent plasma is Biological/Vaccine.
+
+Thailand's registry gives a type to each arm of a trial. We don't load it yet, and we'll decide how to show those types when we do.
+
+We checked how well the two levels agree on 1,791 trials that are in both the British registry and ClinicalTrials.gov. In 1,243 of them the British registry names a specific kind of treatment. In 1,056 of those (85%), at least one treatment on ClinicalTrials.gov has the same type. It varies by kind: 91% for drugs, 63% for procedures and 42% for supplements ([the counts](../benchmarks/data/intervention-types/isrctn-vs-ctgov-same-trial.tsv)).
 
 ## Which trials have no type
 
@@ -176,7 +184,7 @@ If ClinicalTrials.gov adds a type, we plan to add it too, and to keep the existi
 
 ## Appendix 3. Each registry's words
 
-"Type given" is what a treatment with that word gets in OpenAlex. Mappings for registries OpenAlex doesn't load yet are drafts.
+"Type given" is what a treatment with that word gets in OpenAlex. A blank nearest type means nothing on our list fits. Mappings for registries OpenAlex doesn't load yet are drafts.
 
 ### [ClinicalTrials.gov](https://clinicaltrials.gov/api/v2/studies/enums)
 
@@ -267,7 +275,7 @@ Stated for the whole trial.
 | Genetic | Genetic | exact | Genetic |
 | Dietary Supplement | Dietary Supplement | exact | Dietary Supplement |
 | Others | Other | broad | Other |
-| 혼합 |  |  | none |
+| 혼합 (mixed) |  |  | none |
 
 ### [CTRI (India)](https://ctri.nic.in/) (draft)
 
@@ -276,7 +284,7 @@ Stated for the whole trial.
 | Their word | Our nearest type | Match | Type given |
 |---|---|---|---|
 | Drug | Drug | exact | Drug |
-| Biological | Biological/Vaccine | close | Biological/Vaccine |
+| Biological | Biological/Vaccine | narrow | Biological/Vaccine |
 | Vaccine | Biological/Vaccine | narrow | Biological/Vaccine |
 | Medical Device | Device | exact | Device |
 | Surgical/Anesthesia | Procedure/Surgery | narrow | Procedure/Surgery |
@@ -304,9 +312,9 @@ Stated for the whole trial.
 
 | Their word | Our nearest type | Match | Type given |
 |---|---|---|---|
-| 化学药物 | Drug | narrow | Drug |
-| 生物制品 | Biological/Vaccine | close | Biological/Vaccine |
-| 中药/天然药物 | Drug | narrow | Drug |
+| 化学药物 (chemical drug) | Drug | narrow | Drug |
+| 生物制品 (biological product) | Biological/Vaccine | close | Biological/Vaccine |
+| 中药/天然药物 (traditional Chinese or natural medicine) | Drug | narrow | Drug |
 
 ### [EDA (Egypt)](https://edaegypt.gov.eg/) (draft)
 
@@ -432,7 +440,7 @@ Stated for the whole trial.
 |---|---|---|---|
 | Medicine | Drug | broad | none |
 | Medical device | Device | exact | Device |
-| Surigical procedure | Procedure/Surgery | narrow | Procedure/Surgery |
+| Surigical procedure [sic] | Procedure/Surgery | narrow | Procedure/Surgery |
 | Psychosocial intervention | Behavioral | narrow | Behavioral |
 | Life style intervention | Behavioral | close | Behavioral |
 | In-vitro diagnostic | Diagnostic Test | narrow | Diagnostic Test |
@@ -451,7 +459,7 @@ Stated for the whole trial.
 
 | Their word | Our nearest type | Match | Type given |
 |---|---|---|---|
-| Treatment: Drugs | Drug | close | Drug |
+| Treatment: Drugs | Drug | broad | none |
 | Treatment: Devices | Device | close | Device |
 | Treatment: Surgery | Procedure/Surgery | narrow | Procedure/Surgery |
 | Treatment: Other | Other | related | Other |
@@ -519,7 +527,7 @@ Stated for the whole trial.
 
 | Their word | Our nearest type | Match | Type given |
 |---|---|---|---|
-| Treatment: Drugs | Drug | close | Drug |
+| Treatment: Drugs | Drug | broad | none |
 | Treatment: Devices | Device | close | Device |
 | Treatment: Surgery | Procedure/Surgery | narrow | Procedure/Surgery |
 | Treatment: Other | Other | related | Other |
@@ -557,7 +565,7 @@ Stated for the whole trial.
 
 | Their word | Our nearest type | Match | Type given |
 |---|---|---|---|
-| Medicine | Drug | close | Drug |
+| Medicine | Drug | broad | none |
 | Vaccine | Biological/Vaccine | narrow | Biological/Vaccine |
 | Gene | Genetic | narrow | Genetic |
 | Food | Dietary Supplement | related | none |
@@ -572,10 +580,10 @@ Stated one for each treatment.
 
 | Their word | Our nearest type | Match | Type given |
 |---|---|---|---|
-| 医薬品 | Drug | broad | none |
-| 医療機器 | Device | exact | Device |
-| 再生医療等製品 | Biological/Vaccine | related | none |
+| 医薬品 (medicines) | Drug | broad | none |
+| 医療機器 (medical devices) | Device | exact | Device |
+| 再生医療等製品 (regenerative medicine products) | Biological/Vaccine | related | none |
 
 ### Registries that state no treatment type
 
-[DRKS (Germany)](https://drks.de/), [ECLAIRE (France)](https://eclaire-api.sante.gouv.fr/R4/ResearchStudy), [Health Canada](https://health-products.canada.ca/ctdb-bdec/), [HumRes (Switzerland)](https://www.humanforschung-schweiz.ch/), [Taiwan FDA](https://data.gov.tw/dataset/177198), [CTIS (EU)](https://euclinicaltrials.eu/), [ChiCTR (China)](https://www.chictr.org.cn/), [DRAP (Pakistan)](https://www.dra.gov.pk/), [EU Clinical Trials Register](https://www.clinicaltrialsregister.eu/), [HMA-EMA catalogue](https://catalogues.ema.europa.eu/), [HSA (Singapore)](https://www.hsa.gov.sg/), [INA-CRR (Indonesia)](https://ina-crr.kemkes.go.id/), [INVIMA (Colombia)](https://www.invima.gov.co/), [ITMCTR (China)](http://itmctr.ccebtcm.org.cn/), [JapicCTI (Japan, closed)](https://www.clinicaltrials.jp/), [Netherlands Trial Register](https://onderzoekmetmensen.nl/), [Nigeria's registry](https://pactr.samrc.ac.za/), [PHRR (Philippines)](https://registry.healthresearch.ph/), [Pharmacy and Poisons Board (Kenya)](https://ctr.pharmacyboardkenya.org/), [REec (Spain)](https://reec.aemps.es/), [SLCTR (Sri Lanka)](https://slctr.lk/), [TzCTR (Tanzania)](https://imis2.tmda.go.tz/).
+[DRKS (Germany)](https://drks.de/), [ECLAIRE (France)](https://eclaire-api.sante.gouv.fr/R4/ResearchStudy), [Health Canada](https://health-products.canada.ca/ctdb-bdec/), [HumRes (Switzerland)](https://www.humanforschung-schweiz.ch/), [Taiwan FDA](https://data.gov.tw/dataset/177198), [CTIS (EU)](https://euclinicaltrials.eu/), [ChiCTR (China)](https://www.chictr.org.cn/), [DRAP (Pakistan)](https://www.dra.gov.pk/), [EU Clinical Trials Register](https://www.clinicaltrialsregister.eu/), [HMA-EMA catalogue](https://catalogues.ema.europa.eu/), [HSA (Singapore)](https://www.hsa.gov.sg/), [INA-CRR (Indonesia)](https://ina-crr.kemkes.go.id/), [INVIMA (Colombia)](https://www.invima.gov.co/), [ITMCTR (China)](http://itmctr.ccebtcm.org.cn/), [JapicCTI (Japan, closed)](https://www.clinicaltrials.jp/), [Netherlands Trial Register (closed 2022, now in OMON)](http://web.archive.org/web/20211027084455/https://www.trialregister.nl/), [Nigeria Clinical Trials Registry](https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php), [PHRR (Philippines)](https://registry.healthresearch.ph/), [Pharmacy and Poisons Board (Kenya)](https://ctr.pharmacyboardkenya.org/), [REec (Spain)](https://reec.aemps.es/), [Russia's register of authorised clinical trials](https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/), [SCTR (Saudi Arabia)](https://sctr.sfda.gov.sa/), [SLCTR (Sri Lanka)](https://slctr.lk/), [TzCTR (Tanzania)](https://imis2.tmda.go.tz/).

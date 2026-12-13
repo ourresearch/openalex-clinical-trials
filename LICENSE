@@ -22,7 +22,21 @@ SOFTWARE.
 
 ---
 
-The MIT License above covers the code. The documents and data in this
-repository (docs/, crosswalks/, benchmarks/data/) are dedicated to the public
-domain under CC0 1.0, like all OpenAlex data:
+The MIT License above covers the code: benchmarks/*.py.
+
+Everything else in this repository that is ours to give (the documents, the
+README files, the mappings and our verdicts) is dedicated to the public domain
+under CC0 1.0, like all OpenAlex data:
 https://creativecommons.org/publicdomain/zero/1.0/
+
+The words that the crosswalks map are not ours. They are short terms and codes,
+named so that a reader can find them in their source, and they stay under their
+owners' terms:
+
+- ClinicalTrials.gov's values and definitions are a work of the US government.
+- NCI Thesaurus codes and terms are from the US National Cancer Institute, under
+  CC BY 4.0. We took CDISC's and ICH M11's lists from there.
+- ICH M11 is copyright ICH, which allows reuse with this acknowledgment. The
+  comparison with our list is ours.
+- HL7 FHIR codes are from HL7 International. The FHIR specification is CC0.
+- Each registry's words are from that registry. The crosswalks give the link.

@@ -1,0 +1,50 @@
+standard,term,code,trial_states,our_id,match,could_be,url
+ClinicalTrials.gov,Not yet recruiting,NOT_YET_RECRUITING,P R,not-yet-recruiting,exact,,https://clinicaltrials.gov/policy/protocol-definitions
+ClinicalTrials.gov,Recruiting,RECRUITING,O0 O1,recruiting,exact,,https://clinicaltrials.gov/policy/protocol-definitions
+ClinicalTrials.gov,Enrolling by invitation,ENROLLING_BY_INVITATION,I,enrolling-by-invitation,exact,,https://clinicaltrials.gov/policy/protocol-definitions
+ClinicalTrials.gov,"Active, not recruiting",ACTIVE_NOT_RECRUITING,A1 A2,active-not-recruiting,exact,,https://clinicaltrials.gov/policy/protocol-definitions
+ClinicalTrials.gov,Completed,COMPLETED,C1 C2 C3,completed,exact,,https://clinicaltrials.gov/policy/protocol-definitions
+ClinicalTrials.gov,Suspended,SUSPENDED,SG SR SS,suspended,exact,,https://clinicaltrials.gov/policy/protocol-definitions
+ClinicalTrials.gov,Terminated,TERMINATED,TG TS,terminated,exact,,https://clinicaltrials.gov/policy/protocol-definitions
+ClinicalTrials.gov,Withdrawn,WITHDRAWN,WG WS,withdrawn,exact,,https://clinicaltrials.gov/policy/protocol-definitions
+WHO Trial Registration Data Set,Pending,,P R,not-yet-recruiting,exact,,https://www.who.int/tools/clinical-trials-registry-platform/network/who-data-set
+WHO Trial Registration Data Set,Recruiting,,I O0 O1,recruiting,close,,https://www.who.int/tools/clinical-trials-registry-platform/network/who-data-set
+WHO Trial Registration Data Set,Suspended,,SG SR SS,suspended,close,,https://www.who.int/tools/clinical-trials-registry-platform/network/who-data-set
+WHO Trial Registration Data Set,Complete,,A1 A2 C1 C2 C3 TG TS,,broad,active-not-recruiting | completed | terminated,https://www.who.int/tools/clinical-trials-registry-platform/network/who-data-set
+HL7 FHIR ResearchStudy status,In Review,in-review,R,not-yet-recruiting,narrow,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Approved,approved,P,not-yet-recruiting,narrow,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Disapproved,disapproved,X,,none,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Not yet recruiting,not-yet-recruiting,P R,not-yet-recruiting,exact,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Recruiting,recruiting,O0 O1,recruiting,exact,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Active,active,I O0 O1,recruiting,close,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Enrolling by invitation,enrolling-by-invitation,I,enrolling-by-invitation,exact,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,"Active, not recruiting",active-but-not-recruiting,A1 A2,active-not-recruiting,exact,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Closed to Accrual,closed-to-accrual,A1 A2,active-not-recruiting,close,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Closed to Accrual and Intervention,closed-to-accrual-and-intervention,A2,active-not-recruiting,narrow,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Temporarily Closed to Accrual,temporarily-closed-to-accrual,SR,suspended,close,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Temporarily Closed to Accrual and Intervention,temporarily-closed-to-accrual-and-intervention,SG SS,suspended,narrow,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Completed,completed,C1 C2 C3,completed,exact,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Administratively Completed,administratively-completed,TG TS,terminated,exact,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Terminated,terminated,TG TS,terminated,exact,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+HL7 FHIR ResearchStudy status,Withdrawn,withdrawn,WG WS,withdrawn,close,,https://hl7.org/fhir/R5/codesystem-research-study-status.html
+EU Clinical Trials Information System,Under evaluation,1,R,not-yet-recruiting,narrow,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,"Authorised, recruitment pending",2,P,not-yet-recruiting,narrow,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,"Authorised, recruiting",3,O0,recruiting,narrow,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,"Ongoing, recruiting",4,O1,recruiting,narrow,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,"Ongoing, recruitment ended",5,A1 A2,active-not-recruiting,exact,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,Temporarily halted,6,SR SS,suspended,narrow,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,Suspended,7,SG,suspended,narrow,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,Ended,8,C1 C2 C3 TG TS,,broad,completed | terminated,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,Expired,9,WG WS,withdrawn,narrow,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,Revoked,10,TG WG,,related,terminated | withdrawn,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,Not authorised,11,X,,none,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+EU Clinical Trials Information System,Cancelled,12,WS X,,related,withdrawn,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+NCI Thesaurus,Not Yet Enrolling,C211610,P R,not-yet-recruiting,exact,,https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C211610
+NCI Thesaurus,Study is Recruiting,C221713,O0 O1,recruiting,exact,,https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C221713
+NCI Thesaurus,Enrolling by Invitation,C211611,I,enrolling-by-invitation,exact,,https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C211611
+NCI Thesaurus,Study Closed to Accrual,C70751,A1 A2,active-not-recruiting,close,,https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C70751
+NCI Thesaurus,Study Closed to Accrual and Treatment,C70752,A2,active-not-recruiting,narrow,,https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C70752
+NCI Thesaurus,Study on Hold,C70755,SG SR SS,suspended,close,,https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C70755
+NCI Thesaurus,Completed Clinical Study,C70756,C1 C2 C3,completed,exact,,https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C70756
+NCI Thesaurus,Study Terminated,C70757,TG TS,terminated,exact,,https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C70757
+NCI Thesaurus,Study Withdrawn,C70758,WG WS,withdrawn,close,,https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C70758

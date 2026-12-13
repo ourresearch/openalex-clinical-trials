@@ -58,7 +58,7 @@
     {
      "vocabulary": "UMIN-CTR (Japan)",
      "term": "Medicine",
-     "match": "close",
+     "match": "broad",
      "url": "https://www.umin.ac.jp/ctr/"
     },
     {
@@ -118,13 +118,13 @@
     {
      "vocabulary": "PACTR (Africa)",
      "term": "Treatment: Drugs",
-     "match": "close",
+     "match": "broad",
      "url": "https://pactr.samrc.ac.za/"
     },
     {
      "vocabulary": "SANCTR (South Africa)",
      "term": "Treatment: Drugs",
-     "match": "close",
+     "match": "broad",
      "url": "https://sanctr.samrc.ac.za/"
     },
     {
@@ -426,7 +426,7 @@
     {
      "vocabulary": "CTRI (India)",
      "term": "Biological",
-     "match": "close",
+     "match": "narrow",
      "url": "https://ctri.nic.in/"
     },
     {
@@ -1865,10 +1865,10 @@
    "note": "Its own 8; its XML guide maps them to CDISC's Intervention Type. Several allowed.",
    "words": {
     "Medicine": {
-     "type": "drug",
+     "type": null,
      "nearest": "drug",
-     "match": "close",
-     "note": "includes Kampo herbal medicines"
+     "match": "broad",
+     "note": "includes Kampo herbal medicines, and has no type of its own for antibodies and other biological medicines except vaccines"
     },
     "Vaccine": {
      "type": "biological",
@@ -2180,7 +2180,7 @@
      "type": null,
      "nearest": null,
      "match": null,
-     "note": "registrants type it Biological, Procedure or Genetic"
+     "note": "wider than stem cells; on ClinicalTrials.gov registrants type it Biological, Procedure or Genetic"
     },
     "Product containing living (micro-) organisms or viruses": {
      "type": null,
@@ -2251,22 +2251,25 @@
    "note": "Drug trials only.",
    "words": {
     "化学药物": {
+     "english": "chemical drug",
      "type": "drug",
      "nearest": "drug",
      "match": "narrow",
      "note": ""
     },
     "生物制品": {
+     "english": "biological product",
      "type": "biological",
      "nearest": "biological",
      "match": "close",
      "note": ""
     },
     "中药/天然药物": {
+     "english": "traditional Chinese or natural medicine",
      "type": "drug",
      "nearest": "drug",
      "match": "narrow",
-     "note": ""
+     "note": "this register holds only products tested as medicines; elsewhere a herbal product can be a supplement"
     }
    }
   },
@@ -2294,7 +2297,7 @@
      "type": null,
      "nearest": null,
      "match": null,
-     "note": ""
+     "note": "can be a drug or a supplement"
     },
     "Producto galénico": {
      "type": "drug",
@@ -2331,10 +2334,10 @@
    "note": "ANZCTR's list with changes.",
    "words": {
     "Treatment: Drugs": {
-     "type": "drug",
+     "type": null,
      "nearest": "drug",
-     "match": "close",
-     "note": ""
+     "match": "broad",
+     "note": "ANZCTR's word, where it includes biologicals; only vaccines have a type of their own"
     },
     "Treatment: Devices": {
      "type": "device",
@@ -2425,10 +2428,10 @@
    "note": "ANZCTR's list with changes.",
    "words": {
     "Treatment: Drugs": {
-     "type": "drug",
+     "type": null,
      "nearest": "drug",
-     "match": "close",
-     "note": ""
+     "match": "broad",
+     "note": "ANZCTR's word, where it includes biologicals; only vaccines have a type of their own"
     },
     "Treatment: Devices": {
      "type": "device",
@@ -2767,8 +2770,8 @@
     "Biological": {
      "type": "biological",
      "nearest": "biological",
-     "match": "close",
-     "note": ""
+     "match": "narrow",
+     "note": "vaccines are a separate type"
     },
     "Vaccine": {
      "type": "biological",
@@ -2864,7 +2867,7 @@
      "type": null,
      "nearest": null,
      "match": null,
-     "note": "a system of medicine, not a kind of treatment"
+     "note": "a system of medicine: can be a drug, a supplement, a diet or a procedure"
     },
     "Homeopathy": {
      "type": null,
@@ -2901,18 +2904,21 @@
    "note": "The kind of medical product, once per product.",
    "words": {
     "医薬品": {
+     "english": "medicines",
      "type": null,
      "nearest": "drug",
      "match": "broad",
      "note": "no separate biological type, so its drugs include biologicals"
     },
     "医療機器": {
+     "english": "medical devices",
      "type": "device",
      "nearest": "device",
      "match": "exact",
      "note": ""
     },
     "再生医療等製品": {
+     "english": "regenerative medicine products",
      "type": null,
      "nearest": "biological",
      "match": "related",
@@ -2983,6 +2989,7 @@
      "note": "no combination product or diagnostic test in its list"
     },
     "혼합": {
+     "english": "mixed",
      "type": null,
      "nearest": null,
      "match": null,
@@ -3114,7 +3121,7 @@
      "type": null,
      "nearest": null,
      "match": null,
-     "note": ""
+     "note": "can be a drug or a supplement"
     },
     "Innovative": {
      "type": null,
@@ -3158,6 +3165,15 @@
    "note": "no type field on the form",
    "words": {}
   },
+  "russia": {
+   "name": "Russia's register of authorised clinical trials",
+   "url": "https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/",
+   "field": null,
+   "loaded_first": false,
+   "states": "no type",
+   "note": "medicines only; no type",
+   "words": {}
+  },
   "tzctr": {
    "name": "TzCTR (Tanzania)",
    "url": "https://imis2.tmda.go.tz/",
@@ -3168,12 +3184,12 @@
    "words": {}
   },
   "nigeria": {
-   "name": "Nigeria's registry",
-   "url": "https://pactr.samrc.ac.za/",
+   "name": "Nigeria Clinical Trials Registry",
+   "url": "https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php",
    "field": null,
    "loaded_first": false,
    "states": "no type",
-   "note": "no type; feeds PACTR",
+   "note": "no type",
    "words": {}
   },
   "invima": {
@@ -3267,8 +3283,8 @@
    "words": {}
   },
   "ntr": {
-   "name": "Netherlands Trial Register",
-   "url": "https://onderzoekmetmensen.nl/",
+   "name": "Netherlands Trial Register (closed 2022, now in OMON)",
+   "url": "http://web.archive.org/web/20211027084455/https://www.trialregister.nl/",
    "field": null,
    "loaded_first": false,
    "states": "no type",
@@ -3299,7 +3315,7 @@
    "field": null,
    "loaded_first": false,
    "states": "no type",
-   "note": "list not readable",
+   "note": "drug trials; no type",
    "words": {}
   }
  }

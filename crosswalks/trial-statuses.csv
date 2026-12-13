@@ -1,342 +1,342 @@
-registry,registry_name,loaded_first,their_word,status,match,could_be,records,note,url
-clinicaltrials_gov,ClinicalTrials.gov,yes,NOT_YET_RECRUITING,not-yet-recruiting,exact,,29918,,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,RECRUITING,recruiting,exact,,65179,,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,ENROLLING_BY_INVITATION,enrolling-by-invitation,exact,,5248,,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,ACTIVE_NOT_RECRUITING,active-not-recruiting,exact,,22199,,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,COMPLETED,completed,exact,,337923,,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,SUSPENDED,suspended,exact,,1770,,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,TERMINATED,terminated,exact,,34953,,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,WITHDRAWN,withdrawn,exact,,17107,,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,UNKNOWN,,none,,99472,"Worked out by the registry, not entered: an open trial past its end date and unconfirmed for two years. Its last known status goes to last_known_status.",https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,WITHHELD,,none,,994,The record is withheld; no status is given.,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,AVAILABLE,,none,,253,"Expanded access to a treatment, not a trial: not in OpenAlex.",https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,NO_LONGER_AVAILABLE,,none,,546,Expanded access: not in OpenAlex.,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,TEMPORARILY_NOT_AVAILABLE,,none,,37,Expanded access: not in OpenAlex.,https://clinicaltrials.gov/api/v2/studies/enums
-clinicaltrials_gov,ClinicalTrials.gov,yes,APPROVED_FOR_MARKETING,,none,,246,Expanded access: not in OpenAlex.,https://clinicaltrials.gov/api/v2/studies/enums
-isrctn,ISRCTN,yes,Completed,completed,close,,25221,"Worked out from the trial's end date. Of 1,190 also at ClinicalTrials.gov with a current status, 91% are completed there, 5% terminated. 2,273 were last edited before that date, now two years past: nobody confirmed the end.",https://www.isrctn.com/page/definitions
-isrctn,ISRCTN,yes,Recruiting,recruiting,exact,,1738,,https://www.isrctn.com/page/definitions
-isrctn,ISRCTN,yes,No longer recruiting,active-not-recruiting,close,,1080,"Worked out: recruitment's end date has passed, the trial's hasn't. Of 111 also at ClinicalTrials.gov with a current status, 60% are active there and 30% still recruiting.",https://www.isrctn.com/page/definitions
-isrctn,ISRCTN,yes,Stopped,,broad,terminated withdrawn,895,"Doesn't say whether anyone had enrolled: terminated when the final enrollment is above zero (123 trials), else null.",https://www.isrctn.com/page/definitions
-isrctn,ISRCTN,yes,Not yet recruiting,not-yet-recruiting,exact,,130,,https://www.isrctn.com/page/definitions
-isrctn,ISRCTN,yes,Suspended,suspended,exact,,111,,https://www.isrctn.com/page/definitions
-isrctn,ISRCTN,yes,Enrolling by Invitation,enrolling-by-invitation,exact,,2,,https://www.isrctn.com/page/definitions
-drks,German Clinical Trials Register (DRKS),yes,Recruiting planned,not-yet-recruiting,exact,,1198,PENDING,https://drks.de/search/en
-drks,German Clinical Trials Register (DRKS),yes,Recruiting ongoing,recruiting,exact,,2679,RECRUITING,https://drks.de/search/en
-drks,German Clinical Trials Register (DRKS),yes,Enrolling by invitation,enrolling-by-invitation,exact,,51,INVITE_ONLY,https://drks.de/search/en
-drks,German Clinical Trials Register (DRKS),yes,Recruiting suspended on temporary hold,suspended,close,,21,SUSPENDED,https://drks.de/search/en
-drks,German Clinical Trials Register (DRKS),yes,"Recruiting complete, study continuing",active-not-recruiting,exact,,459,COMPLETE_FOLLOW_UP_CONTINUING,https://drks.de/search/en
-drks,German Clinical Trials Register (DRKS),yes,"Recruiting complete, study complete",completed,exact,,1095,COMPLETE_FOLLOW_UP_COMPLETE,https://drks.de/search/en
-drks,German Clinical Trials Register (DRKS),yes,Recruiting stopped (after recruiting started),terminated,close,,18,DISCONTINUED,https://drks.de/search/en
-drks,German Clinical Trials Register (DRKS),yes,Recruiting withdrawn (before recruiting started),withdrawn,narrow,,12,WITHDRAWN,https://drks.de/search/en
-eclaire,ECLAIRE (France),yes,"À démarrer, Recrutement en attente",not-yet-recruiting,exact,,1517,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"À démarrer, Recrutement fermé",,none,,15,The two fields disagree.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"À démarrer, Recrutement ouvert",,none,,10,The two fields disagree.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Prorogée, Recrutement en attente",,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,66,The authorisation was extended; says nothing of recruiting.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Prorogée, Recrutement ouvert",,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,1,The authorisation was extended; says nothing of recruiting.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"En cours, Recrutement ouvert",recruiting,close,,1764,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"En cours, Recrutement fermé",active-not-recruiting,exact,,885,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"En cours, Recrutement en attente",,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,6813,"Under way, with no recruitment dates filed: ""en attente"" is what the register prints when the dates are blank.",https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Suspendue, Recrutement fermé",suspended,exact,,54,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Suspendue, Recrutement en attente",suspended,exact,,37,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée, Recrutement en attente",completed,close,,3019,"The register has its own word for an early end, so this says the trial ran its course. In a small sample also at ClinicalTrials.gov about 84% were completed there and 12% terminated.",https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée, Recrutement fermé",completed,close,,935,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée, Recrutement ouvert",completed,close,,100,The trial's own state wins: the recruiting field is worked out from dates.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée (Fin anticipée), Recrutement en attente",terminated,exact,,532,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée (Fin anticipée), Recrutement fermé",terminated,exact,,219,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée (Fin anticipée), Recrutement ouvert",terminated,exact,,57,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée, Archivée, Recrutement en attente",completed,close,,3034,Archived; its history says how it ended.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée, Archivée, Recrutement fermé",completed,close,,26,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée, Archivée, Recrutement ouvert",completed,close,,6,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée (Fin anticipée), Archivée, Recrutement en attente",terminated,exact,,391,Archived; its history says how it ended.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Terminée (Fin anticipée), Archivée, Recrutement ouvert",terminated,exact,,2,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Archivée, Recrutement en attente",,broad,completed terminated withdrawn,1177,"Archived, with no end in its history.",https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Archivée, Recrutement fermé",,broad,completed terminated withdrawn,2,"Archived, with no end in its history.",https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Expirée, Recrutement en attente",,broad,terminated withdrawn,1096,The authorisation lapsed; the register doesn't say whether the study ever began.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Expirée, Recrutement ouvert",,broad,terminated withdrawn,2,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-eclaire,ECLAIRE (France),yes,"Abandonnée, Recrutement en attente",,broad,terminated withdrawn,8,Abandoned; doesn't say whether it had begun.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
-humres,HumRes (Switzerland),yes,recruitment not started yet,not-yet-recruiting,exact,,389,not_started,https://www.humanforschung-schweiz.ch/en/trial-search/
-humres,HumRes (Switzerland),yes,recruitment ongoing,recruiting,close,,369,ongoing,https://www.humanforschung-schweiz.ch/en/trial-search/
-humres,HumRes (Switzerland),yes,recruitment temporarily on hold,suspended,close,,11,on_hold,https://www.humanforschung-schweiz.ch/en/trial-search/
-humres,HumRes (Switzerland),yes,recruitment completed,,broad,active-not-recruiting completed terminated,242,complete. Recruiting is over; doesn't say whether the trial is.,https://www.humanforschung-schweiz.ch/en/trial-search/
-humres,HumRes (Switzerland),yes,Unknown,,none,,812,unknown,https://www.humanforschung-schweiz.ch/en/trial-search/
-renis,RENIS (Argentina),yes,Finalizado,completed,close,,1576,"Of those also at ClinicalTrials.gov, 84% are completed there, 13% terminated.",https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis
-renis,RENIS (Argentina),yes,Activo incorporando pacientes,recruiting,close,,861,Means recruiting only for experimental studies the ministry doesn't fund: see rules.,https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis
-renis,RENIS (Argentina),yes,Activo no incorporando,active-not-recruiting,exact,,648,,https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis
-renis,RENIS (Argentina),yes,Suspendido,,broad,suspended terminated,137,"Used for trials stopped for good too: of those also at ClinicalTrials.gov, 43% are terminated there, 33% completed and none suspended.",https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis
-renis,RENIS (Argentina),yes,No iniciado aún,not-yet-recruiting,exact,,119,,https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis
-health_canada,Health Canada's clinical trials database,yes,ONGOING,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting completed terminated,4547,Health Canada was told a start date; sponsors needn't tell it when a trial ends.,https://health-products.canada.ca/api/documentation/cta-documentation-en.html
-health_canada,Health Canada's clinical trials database,yes,CLOSED,,broad,completed terminated withdrawn,3596,"Ended, without saying how.",https://health-products.canada.ca/api/documentation/cta-documentation-en.html
-health_canada,Health Canada's clinical trials database,yes,PENDING,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting completed terminated withdrawn,1717,Health Canada is waiting to hear that the trial started.,https://health-products.canada.ca/api/documentation/cta-documentation-en.html
-taiwan_fda,Taiwan FDA,yes,尚未開始召募,not-yet-recruiting,exact,,,recruiting not yet started,https://data.gov.tw/
-taiwan_fda,Taiwan FDA,yes,試驗執行中,,broad,recruiting enrolling-by-invitation active-not-recruiting,,trial under way,https://data.gov.tw/
-taiwan_fda,Taiwan FDA,yes,試驗已結束,,broad,completed terminated,,trial has ended,https://data.gov.tw/
-ictrp,WHO's search portal (ICTRP),no,Recruiting,recruiting,close,,,,https://trialsearch.who.int/AdvSearch.aspx
-ictrp,WHO's search portal (ICTRP),no,Not recruiting,,broad,not-yet-recruiting active-not-recruiting completed suspended terminated withdrawn,,Everything that isn't recruiting.,https://trialsearch.who.int/AdvSearch.aspx
-ictrp,WHO's search portal (ICTRP),no,Authorised,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,,,https://trialsearch.who.int/AdvSearch.aspx
-ictrp,WHO's search portal (ICTRP),no,Not Available,,none,,,,https://trialsearch.who.int/AdvSearch.aspx
-chictr,Chinese Clinical Trial Registry,no,Pending,not-yet-recruiting,exact,,69196,尚未开始,https://www.chictr.org.cn/recruitmentstatusprojEN.html
-chictr,Chinese Clinical Trial Registry,no,Recruiting,recruiting,close,,45876,"正在进行, ""in progress""; the register prints Recruiting.",https://www.chictr.org.cn/recruitmentstatusprojEN.html
-chictr,Chinese Clinical Trial Registry,no,Completed,,broad,completed terminated,17255,"结束, ""ended"": the register has no word for an early end.",https://www.chictr.org.cn/recruitmentstatusprojEN.html
-chictr,Chinese Clinical Trial Registry,no,Temporary halt,suspended,close,,276,暂停或中断,https://www.chictr.org.cn/recruitmentstatusprojEN.html
-itmctr,International Traditional Medicine Clinical Trial Registry,no,Not yet recruiting,not-yet-recruiting,exact,,,尚未开始,http://itmctr.ccebtcm.org.cn/
-itmctr,International Traditional Medicine Clinical Trial Registry,no,Recruiting,recruiting,close,,,"正在进行, ""in progress""; the register prints Recruiting.",http://itmctr.ccebtcm.org.cn/
-itmctr,International Traditional Medicine Clinical Trial Registry,no,Suspending,suspended,close,,,暂停或中断,http://itmctr.ccebtcm.org.cn/
-itmctr,International Traditional Medicine Clinical Trial Registry,no,Completed,,broad,completed terminated,,"结束, ""ended""",http://itmctr.ccebtcm.org.cn/
-ctri,Clinical Trials Registry - India,no,Not Yet Recruiting,not-yet-recruiting,exact,,,,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
-ctri,Clinical Trials Registry - India,no,Open to Recruitment,recruiting,close,,,,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
-ctri,Clinical Trials Registry - India,no,Suspended,suspended,close,,,,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
-ctri,Clinical Trials Registry - India,no,Completed,completed,narrow,,,Data analysis is done too.,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
-ctri,Clinical Trials Registry - India,no,Closed to Recruitment of Participants,active-not-recruiting,exact,,,Follow-up continuing.,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
-ctri,Clinical Trials Registry - India,no,Other (Terminated),,broad,terminated withdrawn,,"Trials never begun are put here too, by the registry's own instruction.",https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
-ctri,Clinical Trials Registry - India,no,Not Applicable,,none,,,India-only trials: read the Indian field.,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
-euctr,EU Clinical Trials Register (EudraCT),no,Completed,completed,exact,,29250,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
-euctr,EU Clinical Trials Register (EudraCT),no,Ongoing,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,8911,Authorised and not ended.,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
-euctr,EU Clinical Trials Register (EudraCT),no,Prematurely Ended,,broad,terminated withdrawn,8635,Trials never begun are put here too.,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
-euctr,EU Clinical Trials Register (EudraCT),no,Trial now transitioned,,none,,3673,Moved to CTIS.,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
-euctr,EU Clinical Trials Register (EudraCT),no,Temporarily Halted,suspended,narrow,,229,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
-euctr,EU Clinical Trials Register (EudraCT),no,Restarted,,broad,recruiting enrolling-by-invitation active-not-recruiting,121,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
-euctr,EU Clinical Trials Register (EudraCT),no,Not Authorised,,none,,67,"A refusal, not a status.",https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
-euctr,EU Clinical Trials Register (EudraCT),no,Prohibited by CA,,related,terminated withdrawn,40,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
-euctr,EU Clinical Trials Register (EudraCT),no,Suspended by CA,suspended,narrow,,18,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
-euctr,EU Clinical Trials Register (EudraCT),no,GB - no longer in EU/EEA,,none,,,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
-ctis,EU Clinical Trials Information System,no,Under evaluation,not-yet-recruiting,narrow,,3,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,"Authorised, recruitment pending",not-yet-recruiting,narrow,,1327,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,"Authorised, recruiting",recruiting,narrow,,809,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,"Ongoing, recruiting",recruiting,narrow,,3960,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,"Ongoing, recruitment ended",active-not-recruiting,exact,,2224,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,Temporarily halted,suspended,narrow,,120,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,Suspended,suspended,narrow,,2,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,Ended,,broad,completed terminated,4341,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,Expired,withdrawn,narrow,,12,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,Revoked,,related,terminated withdrawn,1,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,Not authorised,,none,,227,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-ctis,EU Clinical Trials Information System,no,Cancelled,,related,withdrawn,0,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
-umin,UMIN Clinical Trials Registry (Japan),no,Preinitiation,not-yet-recruiting,exact,,,,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
-umin,UMIN Clinical Trials Registry (Japan),no,Open public recruiting,recruiting,exact,,,,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
-umin,UMIN Clinical Trials Registry (Japan),no,Enrolling by invitation,enrolling-by-invitation,close,,,Patients already seen at a participating clinic.,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
-umin,UMIN Clinical Trials Registry (Japan),no,Suspended,suspended,close,,,,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
-umin,UMIN Clinical Trials Registry (Japan),no,No longer recruiting,active-not-recruiting,exact,,,"参加者募集終了‐試験継続中, the trial goes on.",https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
-umin,UMIN Clinical Trials Registry (Japan),no,Main results already published,,broad,completed terminated,,"Says results are out, not how the trial ended.",https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
-umin,UMIN Clinical Trials Registry (Japan),no,Terminated,terminated,exact,,,,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
-umin,UMIN Clinical Trials Registry (Japan),no,Completed,completed,exact,,,,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
-umin,UMIN Clinical Trials Registry (Japan),no,Recruiting,recruiting,exact,,,Retired word on old records.,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
-jrct,Japan Registry of Clinical Trials,no,Pending,not-yet-recruiting,exact,,,,https://www.mhlw.go.jp/content/10800000/000659474.pdf
-jrct,Japan Registry of Clinical Trials,no,Recruiting,recruiting,close,,,,https://www.mhlw.go.jp/content/10800000/000659474.pdf
-jrct,Japan Registry of Clinical Trials,no,Suspended,suspended,close,,,,https://www.mhlw.go.jp/content/10800000/000659474.pdf
-jrct,Japan Registry of Clinical Trials,no,Not Recruiting,active-not-recruiting,exact,,,募集終了: the study is still running.,https://www.mhlw.go.jp/content/10800000/000659474.pdf
-jrct,Japan Registry of Clinical Trials,no,Complete,,broad,completed terminated,,"研究終了, ""study ended"": an early stop is a separate notice.",https://www.mhlw.go.jp/content/10800000/000659474.pdf
-cris,Clinical Research Information Service (Korea),no,Not yet recruiting,not-yet-recruiting,exact,,,대상자 모집 전,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
-cris,Clinical Research Information Service (Korea),no,Recruiting,recruiting,close,,,모집 중,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
-cris,Clinical Research Information Service (Korea),no,"Active, not recruiting",active-not-recruiting,exact,,,모집추가없이 진행중,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
-cris,Clinical Research Information Service (Korea),no,Suspended,suspended,close,,,일시중지,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
-cris,Clinical Research Information Service (Korea),no,Terminated,terminated,exact,,,모집중단,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
-cris,Clinical Research Information Service (Korea),no,Completed,completed,exact,,,연구종결,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
-cris,Clinical Research Information Service (Korea),no,Withdrawn,withdrawn,exact,,,연구철회,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
-japic_cti,"JapicCTI (Japan, closed 2023)",no,preparing,not-yet-recruiting,exact,,,,http://web.archive.org/web/20190303213905/http://clinicaltrials.jp:80/cti-user/trial/Search.jsp
-japic_cti,"JapicCTI (Japan, closed 2023)",no,progressing,,broad,recruiting enrolling-by-invitation active-not-recruiting,,,http://web.archive.org/web/20190303213905/http://clinicaltrials.jp:80/cti-user/trial/Search.jsp
-japic_cti,"JapicCTI (Japan, closed 2023)",no,suspended,suspended,narrow,,,,http://web.archive.org/web/20190303213905/http://clinicaltrials.jp:80/cti-user/trial/Search.jsp
-japic_cti,"JapicCTI (Japan, closed 2023)",no,terminated,terminated,exact,,,,http://web.archive.org/web/20190303213905/http://clinicaltrials.jp:80/cti-user/trial/Search.jsp
-japic_cti,"JapicCTI (Japan, closed 2023)",no,completed,completed,exact,,,,http://web.archive.org/web/20190303213905/http://clinicaltrials.jp:80/cti-user/trial/Search.jsp
-cde_china,China's drug trial platform (CDE),no,进行中,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,,Ongoing: the parent of the next three.,http://www.chinadrugtrials.org.cn/
-cde_china,China's drug trial platform (CDE),no,尚未招募,not-yet-recruiting,exact,,,not yet recruiting,http://www.chinadrugtrials.org.cn/
-cde_china,China's drug trial platform (CDE),no,招募中,recruiting,close,,,recruiting,http://www.chinadrugtrials.org.cn/
-cde_china,China's drug trial platform (CDE),no,招募完成,active-not-recruiting,exact,,,"recruiting complete, trial running",http://www.chinadrugtrials.org.cn/
-cde_china,China's drug trial platform (CDE),no,已完成,completed,exact,,,completed,http://www.chinadrugtrials.org.cn/
-cde_china,China's drug trial platform (CDE),no,主动暂停,suspended,narrow,,,paused by its sponsor,http://www.chinadrugtrials.org.cn/
-cde_china,China's drug trial platform (CDE),no,主动终止,terminated,narrow,,,stopped by its sponsor,http://www.chinadrugtrials.org.cn/
-cde_china,China's drug trial platform (CDE),no,IEC/IRB暂停,suspended,narrow,,,paused by the ethics committee,http://www.chinadrugtrials.org.cn/
-cde_china,China's drug trial platform (CDE),no,IEC/IRB终止,terminated,narrow,,,stopped by the ethics committee,http://www.chinadrugtrials.org.cn/
-cde_china,China's drug trial platform (CDE),no,责令暂停,suspended,narrow,,,ordered paused,http://www.chinadrugtrials.org.cn/
-cde_china,China's drug trial platform (CDE),no,责令终止,terminated,narrow,,,ordered stopped,http://www.chinadrugtrials.org.cn/
-anzctr,Australian New Zealand Clinical Trials Registry,no,Not yet recruiting,not-yet-recruiting,exact,,,,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Recruiting,,broad,recruiting enrolling-by-invitation,,Someone must be enrolled already.,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,"Active, not recruiting",active-not-recruiting,exact,,,,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Completed,completed,exact,,,Before about 2015 it meant the data analysis was done too.,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Withdrawn,withdrawn,exact,,,,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Suspended,suspended,close,,,,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Stopped early,terminated,exact,,,,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Open to recruitment,recruiting,exact,,,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Temporary halt or suspended,suspended,close,,,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Closed: follow-up continuing,active-not-recruiting,exact,,,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Closed: follow-up complete,completed,close,,,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Terminated,terminated,exact,,,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-anzctr,Australian New Zealand Clinical Trials Registry,no,Enrolling by invitation,enrolling-by-invitation,exact,,,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
-tctr,Thai Clinical Trials Registry,no,Pending (Not yet recruiting),not-yet-recruiting,exact,,,,https://www.thaiclinicaltrials.org/
-tctr,Thai Clinical Trials Registry,no,Recruiting,recruiting,exact,,,,https://www.thaiclinicaltrials.org/
-tctr,Thai Clinical Trials Registry,no,"Active, not recruiting",active-not-recruiting,exact,,,,https://www.thaiclinicaltrials.org/
-tctr,Thai Clinical Trials Registry,no,Enrolling by invitation,enrolling-by-invitation,exact,,,,https://www.thaiclinicaltrials.org/
-tctr,Thai Clinical Trials Registry,no,Completed,completed,exact,,,,https://www.thaiclinicaltrials.org/
-tctr,Thai Clinical Trials Registry,no,Suspended,suspended,exact,,,,https://www.thaiclinicaltrials.org/
-tctr,Thai Clinical Trials Registry,no,Terminated (Halted Prematurely),terminated,exact,,,,https://www.thaiclinicaltrials.org/
-tctr,Thai Clinical Trials Registry,no,Withdrawn,withdrawn,exact,,,,https://www.thaiclinicaltrials.org/
-tctr,Thai Clinical Trials Registry,no,Unknown,,none,,,Worked out by the registry.,https://www.thaiclinicaltrials.org/
-slctr,Sri Lanka Clinical Trials Registry,no,Pending,not-yet-recruiting,exact,,,,https://slctr.lk
-slctr,Sri Lanka Clinical Trials Registry,no,Recruiting,recruiting,close,,,,https://slctr.lk
-slctr,Sri Lanka Clinical Trials Registry,no,Suspended,suspended,exact,,,,https://slctr.lk
-slctr,Sri Lanka Clinical Trials Registry,no,Complete: follow up complete,completed,exact,,,,https://slctr.lk
-ina_crr,Indonesia Clinical Research Registry,no,Initial,not-yet-recruiting,exact,,578,,https://ina-crr.kemkes.go.id/en/studi
-ina_crr,Indonesia Clinical Research Registry,no,Recruit,recruiting,close,,245,,https://ina-crr.kemkes.go.id/en/studi
-ina_crr,Indonesia Clinical Research Registry,no,Complete,,broad,active-not-recruiting completed terminated,1190,WHO's meaning: recruiting is over.,https://ina-crr.kemkes.go.id/en/studi
-ina_crr,Indonesia Clinical Research Registry,no,Suspended,suspended,close,,3,,https://ina-crr.kemkes.go.id/en/studi
-nmrr,National Medical Research Register (Malaysia),no,Not Yet Recruiting,not-yet-recruiting,exact,,,,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,Recruiting /Active Enrolment,recruiting,exact,,,,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,Enrolling by Invitation,enrolling-by-invitation,exact,,,,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,"Active, not recruiting /Closed Enrolment",active-not-recruiting,exact,,,,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,Completed follow up,completed,narrow,,,,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,Study Complete,completed,narrow,,,,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,Suspended,suspended,exact,,,,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,Terminated,terminated,exact,,,,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,Not yet Started,not-yet-recruiting,exact,,,Observational list,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,Ongoing Data Collection/Sampling,,broad,recruiting enrolling-by-invitation active-not-recruiting,,Observational list,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,Completed Data Collection/Sampling,completed,narrow,,,Observational list,https://nmrr.gov.my/documents
-nmrr,National Medical Research Register (Malaysia),no,Study Completed,completed,narrow,,,Observational list,https://nmrr.gov.my/documents
-phrr,Philippine Health Research Registry,no,Pending,not-yet-recruiting,exact,,,,https://registry.healthresearch.ph/
-phrr,Philippine Health Research Registry,no,Recruiting,recruiting,close,,,,https://registry.healthresearch.ph/
-phrr,Philippine Health Research Registry,no,Completed,,broad,active-not-recruiting completed terminated,,"Seen on a project still ""Ongoing"": recruiting is over.",https://registry.healthresearch.ph/
-phrr,Philippine Health Research Registry,no,Terminated,terminated,exact,,,,https://registry.healthresearch.ph/
-hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Ongoing,,broad,recruiting enrolling-by-invitation active-not-recruiting suspended,,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
-hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Not Started Yet,not-yet-recruiting,exact,,,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
-hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Completed (i.e. Last Patient Last Visit completed),completed,exact,,,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
-hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Suspension,suspended,narrow,,,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
-hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Clinical Trial Terminated,terminated,exact,,,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
-hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Premature Site Closure,,broad,terminated withdrawn,,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
-irct,Iranian Registry of Clinical Trials,no,Not yet recruiting,not-yet-recruiting,exact,,,,https://irct.ir/search/advanced
-irct,Iranian Registry of Clinical Trials,no,recruiting,recruiting,close,,,,https://irct.ir/search/advanced
-irct,Iranian Registry of Clinical Trials,no,Recruitment complete,,broad,active-not-recruiting completed terminated,,"Worked out from dates, it seems.",https://irct.ir/search/advanced
-irct,Iranian Registry of Clinical Trials,no,Suspended,suspended,close,,,,https://irct.ir/search/advanced
-irct,Iranian Registry of Clinical Trials,no,Not enough for processing,,none,,,,https://irct.ir/search/advanced
-pactr,Pan African Clinical Trials Registry,no,"Active, not recruiting",active-not-recruiting,exact,,364,,https://pactr.samrc.ac.za/Search_v2.aspx
-pactr,Pan African Clinical Trials Registry,no,"Closed to recruitment,follow-up continuing",active-not-recruiting,narrow,,455,,https://pactr.samrc.ac.za/Search_v2.aspx
-pactr,Pan African Clinical Trials Registry,no,Completed,completed,exact,,2789,,https://pactr.samrc.ac.za/Search_v2.aspx
-pactr,Pan African Clinical Trials Registry,no,Not yet recruiting,not-yet-recruiting,exact,,1991,,https://pactr.samrc.ac.za/Search_v2.aspx
-pactr,Pan African Clinical Trials Registry,no,Recruiting,recruiting,close,,1567,,https://pactr.samrc.ac.za/Search_v2.aspx
-pactr,Pan African Clinical Trials Registry,no,Stopped early/ terminated,terminated,exact,,105,,https://pactr.samrc.ac.za/Search_v2.aspx
-pactr,Pan African Clinical Trials Registry,no,Suspended,suspended,exact,,9,,https://pactr.samrc.ac.za/Search_v2.aspx
-pactr,Pan African Clinical Trials Registry,no,Withdrawn,withdrawn,exact,,7,,https://pactr.samrc.ac.za/Search_v2.aspx
-sanctr,South African National Clinical Trials Registry,no,"Active, not recruiting",active-not-recruiting,exact,,301,,https://sanctr.samrc.ac.za/Search_v2.aspx
-sanctr,South African National Clinical Trials Registry,no,"Closed to recruitment,follow-up continuing",active-not-recruiting,narrow,,192,,https://sanctr.samrc.ac.za/Search_v2.aspx
-sanctr,South African National Clinical Trials Registry,no,Completed,completed,exact,,1514,,https://sanctr.samrc.ac.za/Search_v2.aspx
-sanctr,South African National Clinical Trials Registry,no,Not yet recruiting,not-yet-recruiting,exact,,1787,,https://sanctr.samrc.ac.za/Search_v2.aspx
-sanctr,South African National Clinical Trials Registry,no,Recruiting,recruiting,close,,749,,https://sanctr.samrc.ac.za/Search_v2.aspx
-sanctr,South African National Clinical Trials Registry,no,Stopped early/ terminated,terminated,exact,,290,,https://sanctr.samrc.ac.za/Search_v2.aspx
-sanctr,South African National Clinical Trials Registry,no,Suspended,suspended,exact,,47,,https://sanctr.samrc.ac.za/Search_v2.aspx
-sanctr,South African National Clinical Trials Registry,no,Withdrawn,withdrawn,exact,,25,,https://sanctr.samrc.ac.za/Search_v2.aspx
-rebec,Brazilian Registry of Clinical Trials (ReBEC),no,not yet recruiting,not-yet-recruiting,exact,,,Ainda não recrutando,https://ensaiosclinicos.gov.br/pop_rebec.pdf
-rebec,Brazilian Registry of Clinical Trials (ReBEC),no,recruiting,recruiting,close,,5337,Recrutando,https://ensaiosclinicos.gov.br/pop_rebec.pdf
-rebec,Brazilian Registry of Clinical Trials (ReBEC),no,suspended,suspended,close,,,Suspenso,https://ensaiosclinicos.gov.br/pop_rebec.pdf
-rebec,Brazilian Registry of Clinical Trials (ReBEC),no,recruitment completed,,broad,active-not-recruiting completed,,Recrutamento concluído: the registry says participants may still be in follow-up.,https://ensaiosclinicos.gov.br/pop_rebec.pdf
-rebec,Brazilian Registry of Clinical Trials (ReBEC),no,terminated,terminated,exact,,,Término prematuro,https://ensaiosclinicos.gov.br/pop_rebec.pdf
-rebec,Brazilian Registry of Clinical Trials (ReBEC),no,withdrawn,withdrawn,exact,,,Cancelado,https://ensaiosclinicos.gov.br/pop_rebec.pdf
-rebec,Brazilian Registry of Clinical Trials (ReBEC),no,data analysis completed,completed,narrow,,,Análise de dados completa,https://ensaiosclinicos.gov.br/pop_rebec.pdf
-rebec,Brazilian Registry of Clinical Trials (ReBEC),no,other,,none,,,Outros,https://ensaiosclinicos.gov.br/pop_rebec.pdf
-rpcec,Cuban Public Registry of Clinical Trials,no,Pending,not-yet-recruiting,exact,,184,Sin iniciar reclutamiento,https://rpcec.sld.cu/ensayos-reclutamiento
-rpcec,Cuban Public Registry of Clinical Trials,no,Recruiting,recruiting,close,,74,En reclutamiento,https://rpcec.sld.cu/ensayos-reclutamiento
-rpcec,Cuban Public Registry of Clinical Trials,no,Suspended,suspended,close,,3,Reclutamiento detenido,https://rpcec.sld.cu/ensayos-reclutamiento
-rpcec,Cuban Public Registry of Clinical Trials,no,Complete,,broad,active-not-recruiting completed terminated,208,Reclutamiento cerrado: recruiting is over.,https://rpcec.sld.cu/ensayos-reclutamiento
-repec,Peruvian Clinical Trials Registry (REPEC),no,Activo,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,,,https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2017/DS_021-2017.pdf
-repec,Peruvian Clinical Trials Registry (REPEC),no,Finalizado,completed,close,,,,https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2017/DS_021-2017.pdf
-repec,Peruvian Clinical Trials Registry (REPEC),no,Cancelado,,broad,terminated withdrawn,,,https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2017/DS_021-2017.pdf
-repec,Peruvian Clinical Trials Registry (REPEC),no,Suspendido,suspended,exact,,,,https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2017/DS_021-2017.pdf
-repec,Peruvian Clinical Trials Registry (REPEC),no,Terminación anticipada,terminated,exact,,,,https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2017/DS_021-2017.pdf
-health_canada_portal,Health Canada's search portal,no,Not yet recruiting,not-yet-recruiting,exact,,572,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
-health_canada_portal,Health Canada's search portal,no,Recruiting,recruiting,close,,1468,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
-health_canada_portal,Health Canada's search portal,no,"Active, not recruiting",active-not-recruiting,exact,,1335,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
-health_canada_portal,Health Canada's search portal,no,On hold,suspended,exact,,24,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
-health_canada_portal,Health Canada's search portal,no,Closed,,broad,completed terminated,5797,Ended normally or early.,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
-health_canada_portal,Health Canada's search portal,no,Unknown,,none,,237,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
-health_canada_portal,Health Canada's search portal,no,"No match, ongoing",,none,,332,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
-health_canada_portal,Health Canada's search portal,no,Other,,none,,88,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
-lbctr,Lebanon Clinical Trials Registry,no,Pending,not-yet-recruiting,exact,,,,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
-lbctr,Lebanon Clinical Trials Registry,no,Recruiting,recruiting,close,,,,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
-lbctr,Lebanon Clinical Trials Registry,no,Suspended,suspended,close,,,,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
-lbctr,Lebanon Clinical Trials Registry,no,Not recruiting,,broad,not-yet-recruiting active-not-recruiting completed suspended terminated withdrawn,,,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
-lbctr,Lebanon Clinical Trials Registry,no,Complete,,broad,active-not-recruiting completed terminated,,WHO's meaning: recruiting is over.,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
-lbctr,Lebanon Clinical Trials Registry,no,Other,,none,,,,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
-sctr,Saudi Clinical Trials Registry,no,Under review,not-yet-recruiting,narrow,,42,,https://doi.org/10.1159/000531696
-sctr,Saudi Clinical Trials Registry,no,Rejected,,none,,41,"A refusal, not a status.",https://doi.org/10.1159/000531696
-sctr,Saudi Clinical Trials Registry,no,Canceled,,broad,terminated withdrawn,13,Doesn't say whether it had begun.,https://doi.org/10.1159/000531696
-sctr,Saudi Clinical Trials Registry,no,Ongoing,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,214,,https://doi.org/10.1159/000531696
-sctr,Saudi Clinical Trials Registry,no,On hold,suspended,exact,,1,,https://doi.org/10.1159/000531696
-sctr,Saudi Clinical Trials Registry,no,Termination,terminated,exact,,15,,https://doi.org/10.1159/000531696
-sctr,Saudi Clinical Trials Registry,no,Completed,completed,exact,,151,,https://doi.org/10.1159/000531696
-mytrial_israel,MyTrial (Israel),no,Recruitment not begun,,none,,2174,,https://ijhpr.biomedcentral.com/articles/10.1186/s13584-024-00643-7
-mytrial_israel,MyTrial (Israel),no,Recruit,,none,,998,,https://ijhpr.biomedcentral.com/articles/10.1186/s13584-024-00643-7
-mytrial_israel,MyTrial (Israel),no,End Study,,none,,398,,https://ijhpr.biomedcentral.com/articles/10.1186/s13584-024-00643-7
-mytrial_israel,MyTrial (Israel),no,End Recruit,,none,,324,,https://ijhpr.biomedcentral.com/articles/10.1186/s13584-024-00643-7
-omon,Overview of Medical Research in the Netherlands (OMON),no,Recruitment stopped,,broad,active-not-recruiting completed terminated,16371,Werving gestopt: recruiting is over.,https://onderzoekmetmensen.nl/en/search
-omon,Overview of Medical Research in the Netherlands (OMON),no,Recruiting,recruiting,close,,8562,"With ""Recruitment started"".",https://onderzoekmetmensen.nl/en/search
-omon,Overview of Medical Research in the Netherlands (OMON),no,Pending,not-yet-recruiting,exact,,5401,,https://onderzoekmetmensen.nl/en/search
-omon,Overview of Medical Research in the Netherlands (OMON),no,Completed,completed,close,,3814,Beëindigd,https://onderzoekmetmensen.nl/en/search
-omon,Overview of Medical Research in the Netherlands (OMON),no,Will not start,withdrawn,exact,,2008,,https://onderzoekmetmensen.nl/en/search
-omon,Overview of Medical Research in the Netherlands (OMON),no,Suspended,suspended,exact,,184,,https://onderzoekmetmensen.nl/en/search
-omon,Overview of Medical Research in the Netherlands (OMON),no,Other,,none,,177,,https://onderzoekmetmensen.nl/en/search
-omon,Overview of Medical Research in the Netherlands (OMON),no,Prematurely terminated,terminated,exact,,158,,https://onderzoekmetmensen.nl/en/search
-omon,Overview of Medical Research in the Netherlands (OMON),no,Recruiting will start,not-yet-recruiting,exact,,126,,https://onderzoekmetmensen.nl/en/search
-omon,Overview of Medical Research in the Netherlands (OMON),no,Ended with results,,broad,completed terminated,3,"Says results are out, not how the trial ended.",https://onderzoekmetmensen.nl/en/search
-ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,Planned,not-yet-recruiting,exact,,,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
-ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,Open for patient inclusion,recruiting,close,,,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
-ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,Stopped,,broad,terminated withdrawn,,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
-ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,"Inclusion stopped, follow up",active-not-recruiting,exact,,,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
-ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,"Stopped, trial finished",,broad,completed terminated,,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
-ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,Recruitment status not public,,none,,,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
-ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,Unknown,,none,,,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
-reec,Spanish Clinical Studies Registry (REec),no,No iniciado,not-yet-recruiting,exact,,,,https://reec.aemps.es/
-reec,Spanish Clinical Studies Registry (REec),no,Reclutando,recruiting,close,,,,https://reec.aemps.es/
-reec,Spanish Clinical Studies Registry (REec),no,Fin Reclutamiento,active-not-recruiting,close,,,,https://reec.aemps.es/
-reec,Spanish Clinical Studies Registry (REec),no,Activo,,broad,recruiting enrolling-by-invitation active-not-recruiting,,,https://reec.aemps.es/
-reec,Spanish Clinical Studies Registry (REec),no,EC Finalizado,,broad,completed terminated,,An early end is a separate date.,https://reec.aemps.es/
-reec,Spanish Clinical Studies Registry (REec),no,Interrumpido,suspended,exact,,,,https://reec.aemps.es/
-reec,Spanish Clinical Studies Registry (REec),no,Prematuro,terminated,exact,,,"In the site's dictionary, not offered.",https://reec.aemps.es/
-hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,no,Planned,not-yet-recruiting,exact,,,,https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/user-guide-hma-ema-catalogues-real-world-data-sources-studies_en.pdf
-hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,no,Ongoing,,broad,recruiting enrolling-by-invitation active-not-recruiting completed,,,https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/user-guide-hma-ema-catalogues-real-world-data-sources-studies_en.pdf
-hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,no,Finalised,,broad,completed terminated,,The final report exists; doesn't say how the study ended.,https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/user-guide-hma-ema-catalogues-real-world-data-sources-studies_en.pdf
-hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,no,Cancelled,withdrawn,exact,,,,https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/user-guide-hma-ema-catalogues-real-world-data-sources-studies_en.pdf
-hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,no,Discontinued,terminated,exact,,,,https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/user-guide-hma-ema-catalogues-real-world-data-sources-studies_en.pdf
-pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Not yet recruiting,not-yet-recruiting,exact,,5,,https://ctr.dra.gov.pk/ctr?advance=true
-pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Recruiting,recruiting,exact,,28,,https://ctr.dra.gov.pk/ctr?advance=true
-pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Enrolling by invitation,enrolling-by-invitation,exact,,0,,https://ctr.dra.gov.pk/ctr?advance=true
-pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,"Active, not recruiting",active-not-recruiting,exact,,34,,https://ctr.dra.gov.pk/ctr?advance=true
-pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Suspended,suspended,exact,,3,,https://ctr.dra.gov.pk/ctr?advance=true
-pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Terminated,terminated,exact,,2,,https://ctr.dra.gov.pk/ctr?advance=true
-pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Completed,completed,exact,,25,,https://ctr.dra.gov.pk/ctr?advance=true
-pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Withdrawn,withdrawn,exact,,2,,https://ctr.dra.gov.pk/ctr?advance=true
-pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Unknown status,,none,,7,,https://ctr.dra.gov.pk/ctr?advance=true
-nepal_npctr,Nepal Clinical Trial Registry,no,Pending,not-yet-recruiting,exact,,,,https://npctr.nhrc.gov.np/
-nepal_npctr,Nepal Clinical Trial Registry,no,Recruiting,recruiting,close,,,,https://npctr.nhrc.gov.np/
-nepal_npctr,Nepal Clinical Trial Registry,no,Suspended,suspended,close,,,,https://npctr.nhrc.gov.np/
-nepal_npctr,Nepal Clinical Trial Registry,no,Withdrawn,withdrawn,exact,,,,https://npctr.nhrc.gov.np/
-nepal_npctr,Nepal Clinical Trial Registry,no,Complete,,broad,active-not-recruiting completed terminated,,About enrollment.,https://npctr.nhrc.gov.np/
-nepal_npctr,Nepal Clinical Trial Registry,no,Complete: follow-up continuing,active-not-recruiting,exact,,,,https://npctr.nhrc.gov.np/
-nepal_npctr,Nepal Clinical Trial Registry,no,Complete: follow-up complete,completed,exact,,,,https://npctr.nhrc.gov.np/
-nepal_npctr,Nepal Clinical Trial Registry,no,Other (Specify),,none,,,,https://npctr.nhrc.gov.np/
-nigeria_nctr,Nigeria Clinical Trials Registry,no,Not yet recruiting,not-yet-recruiting,exact,,,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
-nigeria_nctr,Nigeria Clinical Trials Registry,no,Open to recruitment: actively recruiting participants,recruiting,close,,,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
-nigeria_nctr,Nigeria Clinical Trials Registry,no,Closed to recruitment: follow up continuing,active-not-recruiting,exact,,,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
-nigeria_nctr,Nigeria Clinical Trials Registry,no,Closed to recruitment: follow up complete,completed,narrow,,,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
-nigeria_nctr,Nigeria Clinical Trials Registry,no,Completed: recruitment & data analysis complete,completed,narrow,,,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
-nigeria_nctr,Nigeria Clinical Trials Registry,no,Temporary halt or suspension,suspended,exact,,,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
-nigeria_nctr,Nigeria Clinical Trials Registry,no,Terminated,terminated,exact,,,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
-colombia_invima,Colombia's clinical study finder (INVIMA),no,Activo,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,452,,https://www.invima.gov.co/estudios
-colombia_invima,Colombia's clinical study finder (INVIMA),no,Cerrado,,broad,completed terminated,463,"Closed, without saying how.",https://www.invima.gov.co/estudios
-colombia_invima,Colombia's clinical study finder (INVIMA),no,No Activo,,broad,not-yet-recruiting active-not-recruiting completed suspended terminated withdrawn,29,,https://www.invima.gov.co/estudios
-colombia_invima,Colombia's clinical study finder (INVIMA),no,Cerrado en Colombia,,broad,completed terminated,1,,https://www.invima.gov.co/estudios
-colombia_invima,Colombia's clinical study finder (INVIMA),no,Activo no iniciado en Colombia,not-yet-recruiting,exact,,0,,https://www.invima.gov.co/estudios
-colombia_invima,Colombia's clinical study finder (INVIMA),no,Completado,completed,exact,,0,,https://www.invima.gov.co/estudios
-colombia_invima,Colombia's clinical study finder (INVIMA),no,Terminado,,broad,completed terminated,0,,https://www.invima.gov.co/estudios
-colombia_invima,Colombia's clinical study finder (INVIMA),no,Suspendido,suspended,exact,,0,,https://www.invima.gov.co/estudios
-colombia_invima,Colombia's clinical study finder (INVIMA),no,En Trámite,not-yet-recruiting,narrow,,0,,https://www.invima.gov.co/estudios
-russia,Russia's register of authorised clinical trials,no,проводится,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,,under way,https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/
-russia,Russia's register of authorised clinical trials,no,завершено,completed,close,,,completed,https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/
-russia,Russia's register of authorised clinical trials,no,приостановлено,suspended,close,,,suspended,https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/
-russia,Russia's register of authorised clinical trials,no,прекращено,terminated,close,,,stopped,https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/
-kenya_ppb,Kenya's Clinical Trials Registry,no,Approved,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,588,A regulator's decision; says nothing of recruiting.,https://ctr.pharmacyboardkenya.org/applications
-kenya_ppb,Kenya's Clinical Trials Registry,no,Rejected,,none,,4,"A refusal, not a status.",https://ctr.pharmacyboardkenya.org/applications
-kenya_ppb,Kenya's Clinical Trials Registry,no,Stopped,,broad,completed terminated withdrawn,75,,https://ctr.pharmacyboardkenya.org/applications
-kenya_ppb,Kenya's Clinical Trials Registry,no,Suspended,suspended,narrow,,11,,https://ctr.pharmacyboardkenya.org/applications
-egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Approved,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,,No status update yet.,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
-egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Recruiting,recruiting,close,,,,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
-egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Recruitment completion,,broad,active-not-recruiting completed terminated,,Enrollment closed.,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
-egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Completed,completed,exact,,,Full study completion,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
-egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Withdrawn,,broad,terminated withdrawn,,By sponsor or regulator.,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
-egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Suspended,suspended,exact,,,,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
-egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Terminated,terminated,exact,,,,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
+registry,registry_name,loaded_first,their_word,status,match,could_be,records,trial_states,note,url
+clinicaltrials_gov,ClinicalTrials.gov,yes,NOT_YET_RECRUITING,not-yet-recruiting,exact,,29918,P R,,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,RECRUITING,recruiting,exact,,65179,O0 O1,,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,ENROLLING_BY_INVITATION,enrolling-by-invitation,exact,,5248,I,,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,ACTIVE_NOT_RECRUITING,active-not-recruiting,exact,,22199,A1 A2,,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,COMPLETED,completed,exact,,337923,C1 C2 C3,,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,SUSPENDED,suspended,exact,,1770,SG SR SS,,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,TERMINATED,terminated,exact,,34953,TG TS,,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,WITHDRAWN,withdrawn,exact,,17107,WG WS,,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,UNKNOWN,,none,,99472,,"Worked out by the registry, not entered: an open trial past its end date and unconfirmed for two years. Its last known status goes to last_known_status.",https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,WITHHELD,,none,,994,,The record is withheld; no status is given.,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,AVAILABLE,,none,,253,,"Expanded access to a treatment, not a trial: not in OpenAlex.",https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,NO_LONGER_AVAILABLE,,none,,546,,Expanded access: not in OpenAlex.,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,TEMPORARILY_NOT_AVAILABLE,,none,,37,,Expanded access: not in OpenAlex.,https://clinicaltrials.gov/api/v2/studies/enums
+clinicaltrials_gov,ClinicalTrials.gov,yes,APPROVED_FOR_MARKETING,,none,,246,,Expanded access: not in OpenAlex.,https://clinicaltrials.gov/api/v2/studies/enums
+isrctn,ISRCTN,yes,Completed,completed,close,,25221,C1 C2 C3,"Worked out from the trial's end date. Of 1,190 also at ClinicalTrials.gov with a current status, 91% are completed there, 5% terminated. 2,273 were last edited before that date, now two years past: nobody confirmed the end.",https://www.isrctn.com/api/query/format/default?q=ISRCTN50189673
+isrctn,ISRCTN,yes,Recruiting,recruiting,exact,,1738,O0 O1,,https://www.isrctn.com/api/query/format/default?q=ISRCTN50189673
+isrctn,ISRCTN,yes,No longer recruiting,active-not-recruiting,close,,1080,A1 A2,"Worked out: recruitment's end date has passed, the trial's hasn't. Of 111 also at ClinicalTrials.gov with a current status, 60% are active there and 30% still recruiting.",https://www.isrctn.com/api/query/format/default?q=ISRCTN50189673
+isrctn,ISRCTN,yes,Stopped,,broad,terminated withdrawn,895,TG TS WG WS,"Doesn't say whether anyone had enrolled: terminated when the final enrollment is above zero (123 trials), else null.",https://www.isrctn.com/api/query/format/default?q=ISRCTN50189673
+isrctn,ISRCTN,yes,Not yet recruiting,not-yet-recruiting,exact,,130,P R,,https://www.isrctn.com/api/query/format/default?q=ISRCTN50189673
+isrctn,ISRCTN,yes,Suspended,suspended,exact,,111,SG SR SS,,https://www.isrctn.com/api/query/format/default?q=ISRCTN50189673
+isrctn,ISRCTN,yes,Enrolling by Invitation,enrolling-by-invitation,exact,,2,I,,https://www.isrctn.com/api/query/format/default?q=ISRCTN50189673
+drks,German Clinical Trials Register (DRKS),yes,Recruiting planned,not-yet-recruiting,exact,,1198,P R,PENDING,https://drks.de/search/en
+drks,German Clinical Trials Register (DRKS),yes,Recruiting ongoing,recruiting,exact,,2679,O0 O1,RECRUITING,https://drks.de/search/en
+drks,German Clinical Trials Register (DRKS),yes,Enrolling by invitation,enrolling-by-invitation,exact,,51,I,INVITE_ONLY,https://drks.de/search/en
+drks,German Clinical Trials Register (DRKS),yes,Recruiting suspended on temporary hold,suspended,close,,21,SG SR SS,SUSPENDED,https://drks.de/search/en
+drks,German Clinical Trials Register (DRKS),yes,"Recruiting complete, study continuing",active-not-recruiting,exact,,459,A1 A2,COMPLETE_FOLLOW_UP_CONTINUING,https://drks.de/search/en
+drks,German Clinical Trials Register (DRKS),yes,"Recruiting complete, study complete",completed,exact,,1095,C1 C2 C3,COMPLETE_FOLLOW_UP_COMPLETE,https://drks.de/search/en
+drks,German Clinical Trials Register (DRKS),yes,Recruiting stopped (after recruiting started),terminated,close,,18,TG TS,DISCONTINUED,https://drks.de/search/en
+drks,German Clinical Trials Register (DRKS),yes,Recruiting withdrawn (before recruiting started),withdrawn,narrow,,12,WG WS,WITHDRAWN,https://drks.de/search/en
+eclaire,ECLAIRE (France),yes,"À démarrer, Recrutement en attente",not-yet-recruiting,exact,,1517,P R,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"À démarrer, Recrutement fermé",,none,,15,,The two fields disagree.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"À démarrer, Recrutement ouvert",,none,,10,,The two fields disagree.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Prorogée, Recrutement en attente",,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,66,A1 A2 I O0 O1 P R,The authorisation was extended; says nothing of recruiting.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Prorogée, Recrutement ouvert",,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,1,A1 A2 I O0 O1 P R,The authorisation was extended; says nothing of recruiting.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"En cours, Recrutement ouvert",recruiting,close,,1764,I O0 O1,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"En cours, Recrutement fermé",active-not-recruiting,exact,,885,A1 A2,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"En cours, Recrutement en attente",,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,6813,A1 A2 I O0 O1 P R,"Under way, with no recruitment dates filed: ""en attente"" is what the register prints when the dates are blank.",https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Suspendue, Recrutement fermé",suspended,exact,,54,SG SR SS,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Suspendue, Recrutement en attente",suspended,exact,,37,SG SR SS,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée, Recrutement en attente",completed,close,,3019,C1 C2 C3,"The register has its own word for an early end, so this says the trial ran its course. In a small sample also at ClinicalTrials.gov about 84% were completed there and 12% terminated.",https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée, Recrutement fermé",completed,close,,935,C1 C2 C3,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée, Recrutement ouvert",completed,close,,100,C1 C2 C3,The trial's own state wins: the recruiting field is worked out from dates.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée (Fin anticipée), Recrutement en attente",terminated,exact,,532,TG TS,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée (Fin anticipée), Recrutement fermé",terminated,exact,,219,TG TS,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée (Fin anticipée), Recrutement ouvert",terminated,exact,,57,TG TS,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée, Archivée, Recrutement en attente",completed,close,,3034,C1 C2 C3,Archived; its history says how it ended.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée, Archivée, Recrutement fermé",completed,close,,26,C1 C2 C3,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée, Archivée, Recrutement ouvert",completed,close,,6,C1 C2 C3,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée (Fin anticipée), Archivée, Recrutement en attente",terminated,exact,,391,TG TS,Archived; its history says how it ended.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Terminée (Fin anticipée), Archivée, Recrutement ouvert",terminated,exact,,2,TG TS,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Archivée, Recrutement en attente",,broad,completed terminated withdrawn,1177,C1 C2 C3 TG TS WG WS,"Archived, with no end in its history.",https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Archivée, Recrutement fermé",,broad,completed terminated withdrawn,2,C1 C2 C3 TG TS WG WS,"Archived, with no end in its history.",https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Expirée, Recrutement en attente",,broad,terminated withdrawn,1096,TG TS WG WS,The authorisation lapsed; the register doesn't say whether the study ever began.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Expirée, Recrutement ouvert",,broad,terminated withdrawn,2,TG TS WG WS,,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+eclaire,ECLAIRE (France),yes,"Abandonnée, Recrutement en attente",,broad,terminated withdrawn,8,TG TS WG WS,Abandoned; doesn't say whether it had begun.,https://eclaire-api.sante.gouv.fr/documentation?filename=doc_technique.pdf
+humres,HumRes (Switzerland),yes,recruitment not started yet,not-yet-recruiting,exact,,389,P R,not_started,https://www.humanforschung-schweiz.ch/en/trial-search/
+humres,HumRes (Switzerland),yes,recruitment ongoing,recruiting,close,,369,I O0 O1,ongoing,https://www.humanforschung-schweiz.ch/en/trial-search/
+humres,HumRes (Switzerland),yes,recruitment temporarily on hold,suspended,close,,11,SG SR SS,on_hold,https://www.humanforschung-schweiz.ch/en/trial-search/
+humres,HumRes (Switzerland),yes,recruitment completed,,broad,active-not-recruiting completed terminated,242,A1 A2 C1 C2 C3 TG TS,complete. Recruiting is over; doesn't say whether the trial is.,https://www.humanforschung-schweiz.ch/en/trial-search/
+humres,HumRes (Switzerland),yes,Unknown,,none,,812,,unknown,https://www.humanforschung-schweiz.ch/en/trial-search/
+renis,RENIS (Argentina),yes,Finalizado,completed,close,,1576,C1 C2 C3,"Of those also at ClinicalTrials.gov, 84% are completed there, 13% terminated.",https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis
+renis,RENIS (Argentina),yes,Activo incorporando pacientes,recruiting,close,,861,I O0 O1,Means recruiting only for experimental studies the health ministry doesn't fund: the registry's manual tells the others to pick it whatever the study's state.,https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis
+renis,RENIS (Argentina),yes,Activo no incorporando,active-not-recruiting,exact,,648,A1 A2,,https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis
+renis,RENIS (Argentina),yes,Suspendido,,broad,suspended terminated,137,SG SR SS TG TS,"Used for trials stopped for good too: of those also at ClinicalTrials.gov, 43% are terminated there, 33% completed and none suspended.",https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis
+renis,RENIS (Argentina),yes,No iniciado aún,not-yet-recruiting,exact,,119,P R,,https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis
+health_canada,Health Canada's clinical trials database,yes,ONGOING,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting completed terminated,4547,A1 A2 C1 C2 C3 I O0 O1 P R TG TS,Health Canada was told a start date; sponsors needn't tell it when a trial ends.,https://health-products.canada.ca/api/documentation/cta-documentation-en.html
+health_canada,Health Canada's clinical trials database,yes,CLOSED,,broad,completed terminated withdrawn,3596,C1 C2 C3 TG TS WG WS,"Ended, without saying how.",https://health-products.canada.ca/api/documentation/cta-documentation-en.html
+health_canada,Health Canada's clinical trials database,yes,PENDING,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting completed terminated withdrawn,1717,A1 A2 C1 C2 C3 I O0 O1 P R TG TS WG WS,Health Canada is waiting to hear that the trial started.,https://health-products.canada.ca/api/documentation/cta-documentation-en.html
+taiwan_fda,Taiwan FDA,yes,尚未開始召募,not-yet-recruiting,exact,,,P R,recruiting not yet started,https://data.gov.tw/
+taiwan_fda,Taiwan FDA,yes,試驗執行中,,broad,recruiting enrolling-by-invitation active-not-recruiting,,A1 A2 I O0 O1,trial under way,https://data.gov.tw/
+taiwan_fda,Taiwan FDA,yes,試驗已結束,,broad,completed terminated,,C1 C2 C3 TG TS,trial has ended,https://data.gov.tw/
+ictrp,WHO's search portal (ICTRP),no,Recruiting,recruiting,close,,,I O0 O1,,https://trialsearch.who.int/AdvSearch.aspx
+ictrp,WHO's search portal (ICTRP),no,Not recruiting,,broad,not-yet-recruiting active-not-recruiting completed suspended terminated withdrawn,,A1 A2 C1 C2 C3 P R SG SR SS TG TS WG WS,Everything that isn't recruiting.,https://trialsearch.who.int/AdvSearch.aspx
+ictrp,WHO's search portal (ICTRP),no,Authorised,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,,A1 A2 I O0 O1 P,,https://trialsearch.who.int/AdvSearch.aspx
+ictrp,WHO's search portal (ICTRP),no,Not Available,,none,,,,,https://trialsearch.who.int/AdvSearch.aspx
+chictr,Chinese Clinical Trial Registry,no,Pending,not-yet-recruiting,exact,,69196,P R,尚未开始,https://www.chictr.org.cn/recruitmentstatusprojEN.html
+chictr,Chinese Clinical Trial Registry,no,Recruiting,recruiting,close,,45876,I O0 O1,"正在进行, ""in progress""; the register prints Recruiting.",https://www.chictr.org.cn/recruitmentstatusprojEN.html
+chictr,Chinese Clinical Trial Registry,no,Completed,,broad,completed terminated,17255,C1 C2 C3 TG TS,"结束, ""ended"": the register has no word for an early end.",https://www.chictr.org.cn/recruitmentstatusprojEN.html
+chictr,Chinese Clinical Trial Registry,no,Temporary halt,suspended,close,,276,SG SR SS,暂停或中断,https://www.chictr.org.cn/recruitmentstatusprojEN.html
+itmctr,International Traditional Medicine Clinical Trial Registry,no,Not yet recruiting,not-yet-recruiting,exact,,,P R,尚未开始,http://itmctr.ccebtcm.org.cn/
+itmctr,International Traditional Medicine Clinical Trial Registry,no,Recruiting,recruiting,close,,,I O0 O1,"正在进行, ""in progress""; the register prints Recruiting.",http://itmctr.ccebtcm.org.cn/
+itmctr,International Traditional Medicine Clinical Trial Registry,no,Suspending,suspended,close,,,SG SR SS,暂停或中断,http://itmctr.ccebtcm.org.cn/
+itmctr,International Traditional Medicine Clinical Trial Registry,no,Completed,,broad,completed terminated,,C1 C2 C3 TG TS,"结束, ""ended""",http://itmctr.ccebtcm.org.cn/
+ctri,Clinical Trials Registry - India,no,Not Yet Recruiting,not-yet-recruiting,exact,,,P R,,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
+ctri,Clinical Trials Registry - India,no,Open to Recruitment,recruiting,close,,,I O0 O1,,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
+ctri,Clinical Trials Registry - India,no,Suspended,suspended,close,,,SG SR SS,,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
+ctri,Clinical Trials Registry - India,no,Completed,completed,narrow,,,C2 C3,Data analysis is done too.,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
+ctri,Clinical Trials Registry - India,no,Closed to Recruitment of Participants,active-not-recruiting,exact,,,A1 A2,Follow-up continuing.,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
+ctri,Clinical Trials Registry - India,no,Other (Terminated),,broad,terminated withdrawn,,TG TS WG WS,"Trials never begun are put here too, by the registry's own instruction.",https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
+ctri,Clinical Trials Registry - India,no,Not Applicable,,none,,,,India-only trials: read the Indian field.,https://ctri.nic.in/Clinicaltrials/CTRI_Dataset_and_Description.pdf
+euctr,EU Clinical Trials Register (EudraCT),no,Completed,completed,exact,,29250,C1 C2 C3,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+euctr,EU Clinical Trials Register (EudraCT),no,Ongoing,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,8911,A1 A2 I O0 O1 P R,Authorised and not ended.,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+euctr,EU Clinical Trials Register (EudraCT),no,Prematurely Ended,,broad,terminated withdrawn,8635,TG TS WG WS,Trials never begun are put here too.,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+euctr,EU Clinical Trials Register (EudraCT),no,Trial now transitioned,,none,,3673,,Moved to CTIS.,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+euctr,EU Clinical Trials Register (EudraCT),no,Temporarily Halted,suspended,narrow,,229,SR SS,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+euctr,EU Clinical Trials Register (EudraCT),no,Restarted,,broad,recruiting enrolling-by-invitation active-not-recruiting,121,A1 A2 I O0 O1,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+euctr,EU Clinical Trials Register (EudraCT),no,Not Authorised,,none,,67,X,"A refusal, not a status.",https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+euctr,EU Clinical Trials Register (EudraCT),no,Prohibited by CA,,related,terminated withdrawn,40,TG WG X,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+euctr,EU Clinical Trials Register (EudraCT),no,Suspended by CA,suspended,narrow,,18,SG,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+euctr,EU Clinical Trials Register (EudraCT),no,GB - no longer in EU/EEA,,none,,,,,https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+ctis,EU Clinical Trials Information System,no,Under evaluation,not-yet-recruiting,narrow,,3,R,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,"Authorised, recruitment pending",not-yet-recruiting,narrow,,1327,P,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,"Authorised, recruiting",recruiting,narrow,,809,O0,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,"Ongoing, recruiting",recruiting,narrow,,3960,O1,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,"Ongoing, recruitment ended",active-not-recruiting,exact,,2224,A1 A2,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,Temporarily halted,suspended,narrow,,120,SR SS,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,Suspended,suspended,narrow,,2,SG,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,Ended,,broad,completed terminated,4341,C1 C2 C3 TG TS,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,Expired,withdrawn,narrow,,12,WG WS,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,Revoked,,related,terminated withdrawn,1,TG WG,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,Not authorised,,none,,227,X,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+ctis,EU Clinical Trials Information System,no,Cancelled,,related,withdrawn,0,WS X,,https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+umin,UMIN Clinical Trials Registry (Japan),no,Preinitiation,not-yet-recruiting,exact,,,P R,,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
+umin,UMIN Clinical Trials Registry (Japan),no,Open public recruiting,recruiting,exact,,,O0 O1,,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
+umin,UMIN Clinical Trials Registry (Japan),no,Enrolling by invitation,enrolling-by-invitation,close,,,I,Patients already seen at a participating clinic.,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
+umin,UMIN Clinical Trials Registry (Japan),no,Suspended,suspended,close,,,SG SR SS,,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
+umin,UMIN Clinical Trials Registry (Japan),no,No longer recruiting,active-not-recruiting,exact,,,A1 A2,"参加者募集終了‐試験継続中, the trial goes on.",https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
+umin,UMIN Clinical Trials Registry (Japan),no,Main results already published,,broad,completed terminated,,C1 C2 C3 TG TS,"Says results are out, not how the trial ended.",https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
+umin,UMIN Clinical Trials Registry (Japan),no,Terminated,terminated,exact,,,TG TS,,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
+umin,UMIN Clinical Trials Registry (Japan),no,Completed,completed,exact,,,C1 C2 C3,,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
+umin,UMIN Clinical Trials Registry (Japan),no,Recruiting,recruiting,exact,,,O0 O1,Retired word on old records.,https://www.umin.ac.jp/ctr/UMIN-CTR_Yougo.htm
+jrct,Japan Registry of Clinical Trials,no,Pending,not-yet-recruiting,exact,,,P R,,https://www.mhlw.go.jp/content/10800000/000659474.pdf
+jrct,Japan Registry of Clinical Trials,no,Recruiting,recruiting,close,,,I O0 O1,,https://www.mhlw.go.jp/content/10800000/000659474.pdf
+jrct,Japan Registry of Clinical Trials,no,Suspended,suspended,close,,,SG SR SS,,https://www.mhlw.go.jp/content/10800000/000659474.pdf
+jrct,Japan Registry of Clinical Trials,no,Not Recruiting,active-not-recruiting,exact,,,A1 A2,募集終了: the study is still running.,https://www.mhlw.go.jp/content/10800000/000659474.pdf
+jrct,Japan Registry of Clinical Trials,no,Complete,,broad,completed terminated,,C1 C2 C3 TG TS,"研究終了, ""study ended"": an early stop is a separate notice.",https://www.mhlw.go.jp/content/10800000/000659474.pdf
+cris,Clinical Research Information Service (Korea),no,Not yet recruiting,not-yet-recruiting,exact,,,P R,대상자 모집 전,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
+cris,Clinical Research Information Service (Korea),no,Recruiting,recruiting,close,,,I O0 O1,모집 중,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
+cris,Clinical Research Information Service (Korea),no,"Active, not recruiting",active-not-recruiting,exact,,,A1 A2,모집추가없이 진행중,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
+cris,Clinical Research Information Service (Korea),no,Suspended,suspended,close,,,SG SR SS,일시중지,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
+cris,Clinical Research Information Service (Korea),no,Terminated,terminated,exact,,,TG TS,모집중단,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
+cris,Clinical Research Information Service (Korea),no,Completed,completed,exact,,,C1 C2 C3,연구종결,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
+cris,Clinical Research Information Service (Korea),no,Withdrawn,withdrawn,exact,,,WG WS,연구철회,https://web.archive.org/web/20240713031335/https://cris.nih.go.kr/cris/resources/file/explain_en.pdf
+japic_cti,"JapicCTI (Japan, closed 2023)",no,preparing,not-yet-recruiting,exact,,,P R,,http://web.archive.org/web/20190303213905/http://clinicaltrials.jp:80/cti-user/trial/Search.jsp
+japic_cti,"JapicCTI (Japan, closed 2023)",no,progressing,,broad,recruiting enrolling-by-invitation active-not-recruiting,,A1 A2 I O0 O1,,http://web.archive.org/web/20190303213905/http://clinicaltrials.jp:80/cti-user/trial/Search.jsp
+japic_cti,"JapicCTI (Japan, closed 2023)",no,suspended,suspended,narrow,,,SG SS,,http://web.archive.org/web/20190303213905/http://clinicaltrials.jp:80/cti-user/trial/Search.jsp
+japic_cti,"JapicCTI (Japan, closed 2023)",no,terminated,terminated,exact,,,TG TS,,http://web.archive.org/web/20190303213905/http://clinicaltrials.jp:80/cti-user/trial/Search.jsp
+japic_cti,"JapicCTI (Japan, closed 2023)",no,completed,completed,exact,,,C1 C2 C3,,http://web.archive.org/web/20190303213905/http://clinicaltrials.jp:80/cti-user/trial/Search.jsp
+cde_china,China's drug trial platform (CDE),no,进行中,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,,A1 A2 I O0 O1 P R,Ongoing: the parent of the next three.,http://www.chinadrugtrials.org.cn/
+cde_china,China's drug trial platform (CDE),no,尚未招募,not-yet-recruiting,exact,,,P R,not yet recruiting,http://www.chinadrugtrials.org.cn/
+cde_china,China's drug trial platform (CDE),no,招募中,recruiting,close,,,I O0 O1,recruiting,http://www.chinadrugtrials.org.cn/
+cde_china,China's drug trial platform (CDE),no,招募完成,active-not-recruiting,exact,,,A1 A2,"recruiting complete, trial running",http://www.chinadrugtrials.org.cn/
+cde_china,China's drug trial platform (CDE),no,已完成,completed,exact,,,C1 C2 C3,completed,http://www.chinadrugtrials.org.cn/
+cde_china,China's drug trial platform (CDE),no,主动暂停,suspended,narrow,,,SR SS,paused by its sponsor,http://www.chinadrugtrials.org.cn/
+cde_china,China's drug trial platform (CDE),no,主动终止,terminated,narrow,,,TS,stopped by its sponsor,http://www.chinadrugtrials.org.cn/
+cde_china,China's drug trial platform (CDE),no,IEC/IRB暂停,suspended,narrow,,,SG,paused by the ethics committee,http://www.chinadrugtrials.org.cn/
+cde_china,China's drug trial platform (CDE),no,IEC/IRB终止,terminated,narrow,,,TG,stopped by the ethics committee,http://www.chinadrugtrials.org.cn/
+cde_china,China's drug trial platform (CDE),no,责令暂停,suspended,narrow,,,SG,ordered paused,http://www.chinadrugtrials.org.cn/
+cde_china,China's drug trial platform (CDE),no,责令终止,terminated,narrow,,,TG,ordered stopped,http://www.chinadrugtrials.org.cn/
+anzctr,Australian New Zealand Clinical Trials Registry,no,Not yet recruiting,not-yet-recruiting,exact,,,P R,,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Recruiting,recruiting,narrow,,,I O1,Someone must be enrolled already.,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,"Active, not recruiting",active-not-recruiting,exact,,,A1 A2,,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Completed,completed,exact,,,C1 C2 C3,Before about 2015 it meant the data analysis was done too.,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Withdrawn,withdrawn,exact,,,WG WS,,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Suspended,suspended,close,,,SG SR SS,,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Stopped early,terminated,exact,,,TG TS,,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Open to recruitment,recruiting,exact,,,O0 O1,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Temporary halt or suspended,suspended,close,,,SG SR SS,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Closed: follow-up continuing,active-not-recruiting,exact,,,A1 A2,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Closed: follow-up complete,completed,close,,,C1 C2 C3,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Terminated,terminated,exact,,,TG TS,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+anzctr,Australian New Zealand Clinical Trials Registry,no,Enrolling by invitation,enrolling-by-invitation,exact,,,I,Older list,https://www.anzctr.org.au/docs/ANZCTR%20Data%20field%20explanation.pdf
+tctr,Thai Clinical Trials Registry,no,Pending (Not yet recruiting),not-yet-recruiting,exact,,,P R,,https://www.thaiclinicaltrials.org/
+tctr,Thai Clinical Trials Registry,no,Recruiting,recruiting,exact,,,O0 O1,,https://www.thaiclinicaltrials.org/
+tctr,Thai Clinical Trials Registry,no,"Active, not recruiting",active-not-recruiting,exact,,,A1 A2,,https://www.thaiclinicaltrials.org/
+tctr,Thai Clinical Trials Registry,no,Enrolling by invitation,enrolling-by-invitation,exact,,,I,,https://www.thaiclinicaltrials.org/
+tctr,Thai Clinical Trials Registry,no,Completed,completed,exact,,,C1 C2 C3,,https://www.thaiclinicaltrials.org/
+tctr,Thai Clinical Trials Registry,no,Suspended,suspended,exact,,,SG SR SS,,https://www.thaiclinicaltrials.org/
+tctr,Thai Clinical Trials Registry,no,Terminated (Halted Prematurely),terminated,exact,,,TG TS,,https://www.thaiclinicaltrials.org/
+tctr,Thai Clinical Trials Registry,no,Withdrawn,withdrawn,exact,,,WG WS,,https://www.thaiclinicaltrials.org/
+tctr,Thai Clinical Trials Registry,no,Unknown,,none,,,,Worked out by the registry.,https://www.thaiclinicaltrials.org/
+slctr,Sri Lanka Clinical Trials Registry,no,Pending,not-yet-recruiting,exact,,,P R,,https://slctr.lk
+slctr,Sri Lanka Clinical Trials Registry,no,Recruiting,recruiting,close,,,I O0 O1,,https://slctr.lk
+slctr,Sri Lanka Clinical Trials Registry,no,Suspended,suspended,exact,,,SG SR SS,,https://slctr.lk
+slctr,Sri Lanka Clinical Trials Registry,no,Complete: follow up complete,completed,exact,,,C1 C2 C3,,https://slctr.lk
+ina_crr,Indonesia Clinical Research Registry,no,Initial,not-yet-recruiting,exact,,578,P R,,https://ina-crr.kemkes.go.id/en/studi
+ina_crr,Indonesia Clinical Research Registry,no,Recruit,recruiting,close,,245,I O0 O1,,https://ina-crr.kemkes.go.id/en/studi
+ina_crr,Indonesia Clinical Research Registry,no,Complete,,broad,active-not-recruiting completed terminated,1190,A1 A2 C1 C2 C3 TG TS,WHO's meaning: recruiting is over.,https://ina-crr.kemkes.go.id/en/studi
+ina_crr,Indonesia Clinical Research Registry,no,Suspended,suspended,close,,3,SG SR SS,,https://ina-crr.kemkes.go.id/en/studi
+nmrr,National Medical Research Register (Malaysia),no,Not Yet Recruiting,not-yet-recruiting,exact,,,P R,,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,Recruiting /Active Enrolment,recruiting,exact,,,O0 O1,,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,Enrolling by Invitation,enrolling-by-invitation,exact,,,I,,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,"Active, not recruiting /Closed Enrolment",active-not-recruiting,exact,,,A1 A2,,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,Completed follow up,completed,narrow,,,C1,,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,Study Complete,completed,narrow,,,C2 C3,,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,Suspended,suspended,exact,,,SG SR SS,,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,Terminated,terminated,exact,,,TG TS,,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,Not yet Started,not-yet-recruiting,exact,,,P R,Observational list,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,Ongoing Data Collection/Sampling,,broad,recruiting enrolling-by-invitation active-not-recruiting,,A1 I O0 O1,Observational list,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,Completed Data Collection/Sampling,completed,narrow,,,C1,Observational list,https://nmrr.gov.my/documents
+nmrr,National Medical Research Register (Malaysia),no,Study Completed,completed,narrow,,,C2 C3,Observational list,https://nmrr.gov.my/documents
+phrr,Philippine Health Research Registry,no,Pending,not-yet-recruiting,exact,,,P R,,https://registry.healthresearch.ph/
+phrr,Philippine Health Research Registry,no,Recruiting,recruiting,close,,,I O0 O1,,https://registry.healthresearch.ph/
+phrr,Philippine Health Research Registry,no,Completed,,broad,active-not-recruiting completed terminated,,A1 A2 C1 C2 C3 TG TS,"Seen on a project still ""Ongoing"": recruiting is over.",https://registry.healthresearch.ph/
+phrr,Philippine Health Research Registry,no,Terminated,terminated,exact,,,TG TS,,https://registry.healthresearch.ph/
+hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Ongoing,,broad,recruiting enrolling-by-invitation active-not-recruiting suspended,,A1 A2 I O0 O1 SR,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
+hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Not Started Yet,not-yet-recruiting,exact,,,P R,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
+hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Completed (i.e. Last Patient Last Visit completed),completed,exact,,,C1 C2 C3,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
+hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Suspension,suspended,narrow,,,SG SS,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
+hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Clinical Trial Terminated,terminated,exact,,,TG TS,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
+hsa_singapore,Singapore's Clinical Trials Register (HSA),no,Premature Site Closure,,broad,terminated withdrawn,,TG TS WG WS,,https://www.hsa.gov.sg/other-regulations/clinical-trials/clinical-trials-register/
+irct,Iranian Registry of Clinical Trials,no,Not yet recruiting,not-yet-recruiting,exact,,,P R,,https://irct.ir/search/advanced
+irct,Iranian Registry of Clinical Trials,no,recruiting,recruiting,close,,,I O0 O1,,https://irct.ir/search/advanced
+irct,Iranian Registry of Clinical Trials,no,Recruitment complete,,broad,active-not-recruiting completed terminated,,A1 A2 C1 C2 C3 TG TS,"Worked out from dates, it seems.",https://irct.ir/search/advanced
+irct,Iranian Registry of Clinical Trials,no,Suspended,suspended,close,,,SG SR SS,,https://irct.ir/search/advanced
+irct,Iranian Registry of Clinical Trials,no,Not enough for processing,,none,,,,,https://irct.ir/search/advanced
+pactr,Pan African Clinical Trials Registry,no,"Active, not recruiting",active-not-recruiting,exact,,364,A1 A2,,https://pactr.samrc.ac.za/Search_v2.aspx
+pactr,Pan African Clinical Trials Registry,no,"Closed to recruitment,follow-up continuing",active-not-recruiting,narrow,,455,A2,,https://pactr.samrc.ac.za/Search_v2.aspx
+pactr,Pan African Clinical Trials Registry,no,Completed,completed,exact,,2789,C1 C2 C3,,https://pactr.samrc.ac.za/Search_v2.aspx
+pactr,Pan African Clinical Trials Registry,no,Not yet recruiting,not-yet-recruiting,exact,,1991,P R,,https://pactr.samrc.ac.za/Search_v2.aspx
+pactr,Pan African Clinical Trials Registry,no,Recruiting,recruiting,close,,1567,I O0 O1,,https://pactr.samrc.ac.za/Search_v2.aspx
+pactr,Pan African Clinical Trials Registry,no,Stopped early/ terminated,terminated,exact,,105,TG TS,,https://pactr.samrc.ac.za/Search_v2.aspx
+pactr,Pan African Clinical Trials Registry,no,Suspended,suspended,exact,,9,SG SR SS,,https://pactr.samrc.ac.za/Search_v2.aspx
+pactr,Pan African Clinical Trials Registry,no,Withdrawn,withdrawn,exact,,7,WG WS,,https://pactr.samrc.ac.za/Search_v2.aspx
+sanctr,South African National Clinical Trials Registry,no,"Active, not recruiting",active-not-recruiting,exact,,301,A1 A2,,https://sanctr.samrc.ac.za/Search_v2.aspx
+sanctr,South African National Clinical Trials Registry,no,"Closed to recruitment,follow-up continuing",active-not-recruiting,narrow,,192,A2,,https://sanctr.samrc.ac.za/Search_v2.aspx
+sanctr,South African National Clinical Trials Registry,no,Completed,completed,exact,,1514,C1 C2 C3,,https://sanctr.samrc.ac.za/Search_v2.aspx
+sanctr,South African National Clinical Trials Registry,no,Not yet recruiting,not-yet-recruiting,exact,,1787,P R,,https://sanctr.samrc.ac.za/Search_v2.aspx
+sanctr,South African National Clinical Trials Registry,no,Recruiting,recruiting,close,,749,I O0 O1,,https://sanctr.samrc.ac.za/Search_v2.aspx
+sanctr,South African National Clinical Trials Registry,no,Stopped early/ terminated,terminated,exact,,290,TG TS,,https://sanctr.samrc.ac.za/Search_v2.aspx
+sanctr,South African National Clinical Trials Registry,no,Suspended,suspended,exact,,47,SG SR SS,,https://sanctr.samrc.ac.za/Search_v2.aspx
+sanctr,South African National Clinical Trials Registry,no,Withdrawn,withdrawn,exact,,25,WG WS,,https://sanctr.samrc.ac.za/Search_v2.aspx
+rebec,Brazilian Registry of Clinical Trials (ReBEC),no,not yet recruiting,not-yet-recruiting,exact,,,P R,Ainda não recrutando,https://ensaiosclinicos.gov.br/pop_rebec.pdf
+rebec,Brazilian Registry of Clinical Trials (ReBEC),no,recruiting,recruiting,close,,5337,I O0 O1,Recrutando,https://ensaiosclinicos.gov.br/pop_rebec.pdf
+rebec,Brazilian Registry of Clinical Trials (ReBEC),no,suspended,suspended,close,,,SG SR SS,Suspenso,https://ensaiosclinicos.gov.br/pop_rebec.pdf
+rebec,Brazilian Registry of Clinical Trials (ReBEC),no,recruitment completed,,broad,active-not-recruiting completed,,A1 A2 C1 C2 C3,Recrutamento concluído: the registry says participants may still be in follow-up.,https://ensaiosclinicos.gov.br/pop_rebec.pdf
+rebec,Brazilian Registry of Clinical Trials (ReBEC),no,terminated,terminated,exact,,,TG TS,Término prematuro,https://ensaiosclinicos.gov.br/pop_rebec.pdf
+rebec,Brazilian Registry of Clinical Trials (ReBEC),no,withdrawn,withdrawn,exact,,,WG WS,Cancelado,https://ensaiosclinicos.gov.br/pop_rebec.pdf
+rebec,Brazilian Registry of Clinical Trials (ReBEC),no,data analysis completed,completed,narrow,,,C2 C3,Análise de dados completa,https://ensaiosclinicos.gov.br/pop_rebec.pdf
+rebec,Brazilian Registry of Clinical Trials (ReBEC),no,other,,none,,,,Outros,https://ensaiosclinicos.gov.br/pop_rebec.pdf
+rpcec,Cuban Public Registry of Clinical Trials,no,Pending,not-yet-recruiting,exact,,184,P R,Sin iniciar reclutamiento,https://rpcec.sld.cu/ensayos-reclutamiento
+rpcec,Cuban Public Registry of Clinical Trials,no,Recruiting,recruiting,close,,74,I O0 O1,En reclutamiento,https://rpcec.sld.cu/ensayos-reclutamiento
+rpcec,Cuban Public Registry of Clinical Trials,no,Suspended,suspended,close,,3,SG SR SS,Reclutamiento detenido,https://rpcec.sld.cu/ensayos-reclutamiento
+rpcec,Cuban Public Registry of Clinical Trials,no,Complete,,broad,active-not-recruiting completed terminated,208,A1 A2 C1 C2 C3 TG TS,Reclutamiento cerrado: recruiting is over.,https://rpcec.sld.cu/ensayos-reclutamiento
+repec,Peruvian Clinical Trials Registry (REPEC),no,Activo,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,,A1 A2 I O0 O1 P R,,https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2017/DS_021-2017.pdf
+repec,Peruvian Clinical Trials Registry (REPEC),no,Finalizado,completed,close,,,C1 C2 C3,,https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2017/DS_021-2017.pdf
+repec,Peruvian Clinical Trials Registry (REPEC),no,Cancelado,,broad,terminated withdrawn,,TG TS WG WS,,https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2017/DS_021-2017.pdf
+repec,Peruvian Clinical Trials Registry (REPEC),no,Suspendido,suspended,exact,,,SG SR SS,,https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2017/DS_021-2017.pdf
+repec,Peruvian Clinical Trials Registry (REPEC),no,Terminación anticipada,terminated,exact,,,TG TS,,https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2017/DS_021-2017.pdf
+health_canada_portal,Health Canada's search portal,no,Not yet recruiting,not-yet-recruiting,exact,,572,P R,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
+health_canada_portal,Health Canada's search portal,no,Recruiting,recruiting,close,,1468,I O0 O1,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
+health_canada_portal,Health Canada's search portal,no,"Active, not recruiting",active-not-recruiting,exact,,1335,A1 A2,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
+health_canada_portal,Health Canada's search portal,no,On hold,suspended,exact,,24,SG SR SS,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
+health_canada_portal,Health Canada's search portal,no,Closed,,broad,completed terminated,5797,C1 C2 C3 TG TS,Ended normally or early.,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
+health_canada_portal,Health Canada's search portal,no,Unknown,,none,,237,,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
+health_canada_portal,Health Canada's search portal,no,"No match, ongoing",,none,,332,,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
+health_canada_portal,Health Canada's search portal,no,Other,,none,,88,,,https://www.canada.ca/en/health-canada/services/drugs-health-products/clinical-trials/search-portal/definitions.html
+lbctr,Lebanon Clinical Trials Registry,no,Pending,not-yet-recruiting,exact,,,P R,,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
+lbctr,Lebanon Clinical Trials Registry,no,Recruiting,recruiting,close,,,I O0 O1,,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
+lbctr,Lebanon Clinical Trials Registry,no,Suspended,suspended,close,,,SG SR SS,,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
+lbctr,Lebanon Clinical Trials Registry,no,Not recruiting,,broad,not-yet-recruiting active-not-recruiting completed suspended terminated withdrawn,,A1 A2 C1 C2 C3 P R SG SR SS TG TS WG WS,,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
+lbctr,Lebanon Clinical Trials Registry,no,Complete,,broad,active-not-recruiting completed terminated,,A1 A2 C1 C2 C3 TG TS,WHO's meaning: recruiting is over.,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
+lbctr,Lebanon Clinical Trials Registry,no,Other,,none,,,,,https://lbctr.moph.gov.lb/Files/User%20Guide.pdf
+sctr,Saudi Clinical Trials Registry,no,Under review,not-yet-recruiting,narrow,,42,R,,https://doi.org/10.1159/000531696
+sctr,Saudi Clinical Trials Registry,no,Rejected,,none,,41,X,"A refusal, not a status.",https://doi.org/10.1159/000531696
+sctr,Saudi Clinical Trials Registry,no,Canceled,,broad,terminated withdrawn,13,TG TS WG WS,Doesn't say whether it had begun.,https://doi.org/10.1159/000531696
+sctr,Saudi Clinical Trials Registry,no,Ongoing,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,214,A1 A2 I O0 O1 P R,,https://doi.org/10.1159/000531696
+sctr,Saudi Clinical Trials Registry,no,On hold,suspended,exact,,1,SG SR SS,,https://doi.org/10.1159/000531696
+sctr,Saudi Clinical Trials Registry,no,Termination,terminated,exact,,15,TG TS,,https://doi.org/10.1159/000531696
+sctr,Saudi Clinical Trials Registry,no,Completed,completed,exact,,151,C1 C2 C3,,https://doi.org/10.1159/000531696
+mytrial_israel,MyTrial (Israel),no,Recruitment not begun,,none,,2174,,,https://ijhpr.biomedcentral.com/articles/10.1186/s13584-024-00643-7
+mytrial_israel,MyTrial (Israel),no,Recruit,,none,,998,,,https://ijhpr.biomedcentral.com/articles/10.1186/s13584-024-00643-7
+mytrial_israel,MyTrial (Israel),no,End Study,,none,,398,,,https://ijhpr.biomedcentral.com/articles/10.1186/s13584-024-00643-7
+mytrial_israel,MyTrial (Israel),no,End Recruit,,none,,324,,,https://ijhpr.biomedcentral.com/articles/10.1186/s13584-024-00643-7
+omon,Overview of Medical Research in the Netherlands (OMON),no,Recruitment stopped,,broad,active-not-recruiting completed terminated,16371,A1 A2 C1 C2 C3 TG TS,Werving gestopt: recruiting is over.,https://onderzoekmetmensen.nl/en/search
+omon,Overview of Medical Research in the Netherlands (OMON),no,Recruiting,recruiting,close,,8562,I O0 O1,"With ""Recruitment started"".",https://onderzoekmetmensen.nl/en/search
+omon,Overview of Medical Research in the Netherlands (OMON),no,Pending,not-yet-recruiting,exact,,5401,P R,,https://onderzoekmetmensen.nl/en/search
+omon,Overview of Medical Research in the Netherlands (OMON),no,Completed,completed,close,,3814,C1 C2 C3,Beëindigd,https://onderzoekmetmensen.nl/en/search
+omon,Overview of Medical Research in the Netherlands (OMON),no,Will not start,withdrawn,exact,,2008,WG WS,,https://onderzoekmetmensen.nl/en/search
+omon,Overview of Medical Research in the Netherlands (OMON),no,Suspended,suspended,exact,,184,SG SR SS,,https://onderzoekmetmensen.nl/en/search
+omon,Overview of Medical Research in the Netherlands (OMON),no,Other,,none,,177,,,https://onderzoekmetmensen.nl/en/search
+omon,Overview of Medical Research in the Netherlands (OMON),no,Prematurely terminated,terminated,exact,,158,TG TS,,https://onderzoekmetmensen.nl/en/search
+omon,Overview of Medical Research in the Netherlands (OMON),no,Recruiting will start,not-yet-recruiting,exact,,126,P R,,https://onderzoekmetmensen.nl/en/search
+omon,Overview of Medical Research in the Netherlands (OMON),no,Ended with results,,broad,completed terminated,3,C1 C2 C3 TG TS,"Says results are out, not how the trial ended.",https://onderzoekmetmensen.nl/en/search
+ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,Planned,not-yet-recruiting,exact,,,P R,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
+ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,Open for patient inclusion,recruiting,close,,,I O0 O1,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
+ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,Stopped,,broad,terminated withdrawn,,TG TS WG WS,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
+ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,"Inclusion stopped, follow up",active-not-recruiting,exact,,,A1 A2,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
+ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,"Stopped, trial finished",,broad,completed terminated,,C1 C2 C3 TG TS,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
+ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,Recruitment status not public,,none,,,,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
+ntr,"Netherlands Trial Register (closed 2022, now in OMON)",no,Unknown,,none,,,,,http://web.archive.org/web/20211027084455/https://www.trialregister.nl/
+reec,Spanish Clinical Studies Registry (REec),no,No iniciado,not-yet-recruiting,exact,,,P R,,https://reec.aemps.es/
+reec,Spanish Clinical Studies Registry (REec),no,Reclutando,recruiting,close,,,I O0 O1,,https://reec.aemps.es/
+reec,Spanish Clinical Studies Registry (REec),no,Fin Reclutamiento,active-not-recruiting,close,,,A1 A2,,https://reec.aemps.es/
+reec,Spanish Clinical Studies Registry (REec),no,Activo,,broad,recruiting enrolling-by-invitation active-not-recruiting,,A1 A2 I O0 O1,,https://reec.aemps.es/
+reec,Spanish Clinical Studies Registry (REec),no,EC Finalizado,,broad,completed terminated,,C1 C2 C3 TG TS,An early end is a separate date.,https://reec.aemps.es/
+reec,Spanish Clinical Studies Registry (REec),no,Interrumpido,suspended,exact,,,SG SR SS,,https://reec.aemps.es/
+reec,Spanish Clinical Studies Registry (REec),no,Prematuro,terminated,exact,,,TG TS,"In the site's dictionary, not offered.",https://reec.aemps.es/
+hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,no,Planned,not-yet-recruiting,exact,,,P R,,https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/user-guide-hma-ema-catalogues-real-world-data-sources-studies_en.pdf
+hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,no,Ongoing,,broad,recruiting enrolling-by-invitation active-not-recruiting completed,,A1 A2 C1 I O0 O1,,https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/user-guide-hma-ema-catalogues-real-world-data-sources-studies_en.pdf
+hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,no,Finalised,,broad,completed terminated,,C1 C2 C3 TG TS,The final report exists; doesn't say how the study ended.,https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/user-guide-hma-ema-catalogues-real-world-data-sources-studies_en.pdf
+hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,no,Cancelled,withdrawn,exact,,,WG WS,,https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/user-guide-hma-ema-catalogues-real-world-data-sources-studies_en.pdf
+hma_ema_rwd,HMA-EMA Catalogue of real-world data studies,no,Discontinued,terminated,exact,,,TG TS,,https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/user-guide-hma-ema-catalogues-real-world-data-sources-studies_en.pdf
+pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Not yet recruiting,not-yet-recruiting,exact,,5,P R,,https://ctr.dra.gov.pk/ctr?advance=true
+pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Recruiting,recruiting,exact,,28,O0 O1,,https://ctr.dra.gov.pk/ctr?advance=true
+pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Enrolling by invitation,enrolling-by-invitation,exact,,0,I,,https://ctr.dra.gov.pk/ctr?advance=true
+pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,"Active, not recruiting",active-not-recruiting,exact,,34,A1 A2,,https://ctr.dra.gov.pk/ctr?advance=true
+pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Suspended,suspended,exact,,3,SG SR SS,,https://ctr.dra.gov.pk/ctr?advance=true
+pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Terminated,terminated,exact,,2,TG TS,,https://ctr.dra.gov.pk/ctr?advance=true
+pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Completed,completed,exact,,25,C1 C2 C3,,https://ctr.dra.gov.pk/ctr?advance=true
+pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Withdrawn,withdrawn,exact,,2,WG WS,,https://ctr.dra.gov.pk/ctr?advance=true
+pakistan_drap,Clinical Trial Registry of Pakistan (DRAP),no,Unknown status,,none,,7,,,https://ctr.dra.gov.pk/ctr?advance=true
+nepal_npctr,Nepal Clinical Trial Registry,no,Pending,not-yet-recruiting,exact,,,P R,,https://npctr.nhrc.gov.np/
+nepal_npctr,Nepal Clinical Trial Registry,no,Recruiting,recruiting,close,,,I O0 O1,,https://npctr.nhrc.gov.np/
+nepal_npctr,Nepal Clinical Trial Registry,no,Suspended,suspended,close,,,SG SR SS,,https://npctr.nhrc.gov.np/
+nepal_npctr,Nepal Clinical Trial Registry,no,Withdrawn,withdrawn,exact,,,WG WS,,https://npctr.nhrc.gov.np/
+nepal_npctr,Nepal Clinical Trial Registry,no,Complete,,broad,active-not-recruiting completed terminated,,A1 A2 C1 C2 C3 TG TS,About enrollment.,https://npctr.nhrc.gov.np/
+nepal_npctr,Nepal Clinical Trial Registry,no,Complete: follow-up continuing,active-not-recruiting,exact,,,A1 A2,,https://npctr.nhrc.gov.np/
+nepal_npctr,Nepal Clinical Trial Registry,no,Complete: follow-up complete,completed,exact,,,C1 C2 C3,,https://npctr.nhrc.gov.np/
+nepal_npctr,Nepal Clinical Trial Registry,no,Other (Specify),,none,,,,,https://npctr.nhrc.gov.np/
+nigeria_nctr,Nigeria Clinical Trials Registry,no,Not yet recruiting,not-yet-recruiting,exact,,,P R,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
+nigeria_nctr,Nigeria Clinical Trials Registry,no,Open to recruitment: actively recruiting participants,recruiting,close,,,I O0 O1,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
+nigeria_nctr,Nigeria Clinical Trials Registry,no,Closed to recruitment: follow up continuing,active-not-recruiting,exact,,,A1 A2,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
+nigeria_nctr,Nigeria Clinical Trials Registry,no,Closed to recruitment: follow up complete,completed,narrow,,,C1,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
+nigeria_nctr,Nigeria Clinical Trials Registry,no,Completed: recruitment & data analysis complete,completed,narrow,,,C2 C3,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
+nigeria_nctr,Nigeria Clinical Trials Registry,no,Temporary halt or suspension,suspended,exact,,,SG SR SS,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
+nigeria_nctr,Nigeria Clinical Trials Registry,no,Terminated,terminated,exact,,,TG TS,,https://web.archive.org/web/20161122180608/http://nctr.nhrec.net/1Trial_Reg.php
+colombia_invima,Colombia's clinical study finder (INVIMA),no,Activo,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,452,A1 A2 I O0 O1 P R,,https://www.invima.gov.co/estudios
+colombia_invima,Colombia's clinical study finder (INVIMA),no,Cerrado,,broad,completed terminated,463,C1 C2 C3 TG TS,"Closed, without saying how.",https://www.invima.gov.co/estudios
+colombia_invima,Colombia's clinical study finder (INVIMA),no,No Activo,,broad,not-yet-recruiting active-not-recruiting completed suspended terminated withdrawn,29,A1 A2 C1 C2 C3 P R SG SR SS TG TS WG WS,,https://www.invima.gov.co/estudios
+colombia_invima,Colombia's clinical study finder (INVIMA),no,Cerrado en Colombia,,broad,completed terminated,1,C1 C2 C3 TG TS,,https://www.invima.gov.co/estudios
+colombia_invima,Colombia's clinical study finder (INVIMA),no,Activo no iniciado en Colombia,not-yet-recruiting,exact,,0,P R,,https://www.invima.gov.co/estudios
+colombia_invima,Colombia's clinical study finder (INVIMA),no,Completado,completed,exact,,0,C1 C2 C3,,https://www.invima.gov.co/estudios
+colombia_invima,Colombia's clinical study finder (INVIMA),no,Terminado,,broad,completed terminated,0,C1 C2 C3 TG TS,,https://www.invima.gov.co/estudios
+colombia_invima,Colombia's clinical study finder (INVIMA),no,Suspendido,suspended,exact,,0,SG SR SS,,https://www.invima.gov.co/estudios
+colombia_invima,Colombia's clinical study finder (INVIMA),no,En Trámite,not-yet-recruiting,narrow,,0,R,,https://www.invima.gov.co/estudios
+russia,Russia's register of authorised clinical trials,no,проводится,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,,A1 A2 I O0 O1 P R,under way,https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/
+russia,Russia's register of authorised clinical trials,no,завершено,completed,close,,,C1 C2 C3,completed,https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/
+russia,Russia's register of authorised clinical trials,no,приостановлено,suspended,close,,,SG SR SS,suspended,https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/
+russia,Russia's register of authorised clinical trials,no,прекращено,terminated,close,,,TG TS,stopped,https://rulaws.ru/acts/Prikaz-Minzdrava-Rossii-ot-23.12.2024-N-708n/
+kenya_ppb,Kenya's Clinical Trials Registry,no,Approved,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,588,A1 A2 I O0 O1 P R,A regulator's decision; says nothing of recruiting.,https://ctr.pharmacyboardkenya.org/applications
+kenya_ppb,Kenya's Clinical Trials Registry,no,Rejected,,none,,4,X,"A refusal, not a status.",https://ctr.pharmacyboardkenya.org/applications
+kenya_ppb,Kenya's Clinical Trials Registry,no,Stopped,,broad,completed terminated withdrawn,75,C1 C2 C3 TG TS WG WS,,https://ctr.pharmacyboardkenya.org/applications
+kenya_ppb,Kenya's Clinical Trials Registry,no,Suspended,suspended,narrow,,11,SG,,https://ctr.pharmacyboardkenya.org/applications
+egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Approved,,broad,not-yet-recruiting recruiting enrolling-by-invitation active-not-recruiting,,A1 A2 I O0 O1 P R,No status update yet.,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
+egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Recruiting,recruiting,close,,,I O0 O1,,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
+egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Recruitment completion,,broad,active-not-recruiting completed terminated,,A1 A2 C1 C2 C3 TG TS,Enrollment closed.,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
+egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Completed,completed,exact,,,C1 C2 C3,Full study completion,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
+egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Withdrawn,,broad,terminated withdrawn,,TG TS WG WS,By sponsor or regulator.,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
+egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Suspended,suspended,exact,,,SG SR SS,,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf
+egypt_eda,Egypt's Clinical Trials Registry (EDA),no,Terminated,terminated,exact,,,TG TS,,https://edaegypt.gov.eg/media/5guh3f3k/ct-activity-reports_2023-2025-2.pdf

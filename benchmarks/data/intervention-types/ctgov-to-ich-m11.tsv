@@ -1,0 +1,12 @@
+ctgov_type	ich_m11_type	why
+DRUG	Drug	same kind
+DEVICE	Medical Device	same kind
+RADIATION	Radiation	same kind
+BEHAVIORAL	Behavioral	same kind
+GENETIC	Genetic	nearest; ICH M11 means gene therapy only, so this is generous to ICH M11
+DIETARY_SUPPLEMENT	Dietary Supplement	same kind
+COMBINATION_PRODUCT	Combination Product	same kind
+DIAGNOSTIC_TEST	Diagnostic	same kind
+BIOLOGICAL		Biologic or Vaccine: the type alone does not say which
+PROCEDURE		Surgery or Non-Surgical Procedure: the type alone does not say which
+OTHER		ICH M11 has no Other
