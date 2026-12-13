@@ -1,0 +1,105 @@
+found_by,model_answer,model_probability,linked,reports_results,pairs,judged,judged_results,estimated_results
+"a review, letter or the like","no, by rule",0-0.3,yes,no,1007435,299,1,3369
+"a review, letter or the like","no, by rule",0.3-0.8,yes,no,51275,60,4,3418
+"a review, letter or the like","no, by rule",0.8-1,yes,no,3985,15,11,2922
+cites the registry's record only,"no, by rule",0-0.3,yes,no,1427,30,0,0
+cites the registry's record only,"no, by rule",0.3-0.8,yes,no,24,23,10,10
+cites the registry's record only,"no, by rule",0.8-1,yes,no,27,25,19,21
+dated before the trial,"no, by rule",,yes,no,1666,0,0,0
+full text only,,0-0.3,yes,no,421516,84,1,5018
+full text only,,0.3-0.5,yes,no,20405,218,77,7207
+full text only,,0.5-0.8,yes,no,28470,338,205,17267
+full text only,,0.8-1,yes,yes,130204,420,412,127724
+"full text only, registry not loaded",,0-0.3,yes,no,23025,30,5,3838
+"full text only, registry not loaded",,0.3-0.5,yes,no,3506,13,7,1888
+"full text only, registry not loaded",,0.5-0.8,yes,no,7798,26,21,6298
+"full text only, registry not loaded",,0.8-1,yes,yes,71343,110,107,69397
+listed by the registry only,baseline only,0-0.3,no,no,1254,90,13,181
+listed by the registry only,baseline only,0-0.3,yes,no,205,90,13,30
+listed by the registry only,baseline only,0.3-0.5,no,no,341,17,6,120
+listed by the registry only,baseline only,0.3-0.5,yes,no,47,17,6,17
+listed by the registry only,baseline only,0.5-0.8,no,no,3,0,0,1
+listed by the registry only,can't tell,0-0.3,no,no,132,0,0,49
+listed by the registry only,can't tell,0-0.3,yes,no,13,0,0,5
+listed by the registry only,can't tell,0.3-0.5,no,no,27,0,0,10
+listed by the registry only,can't tell,0.3-0.5,yes,no,5,0,0,2
+listed by the registry only,other reference,0-0.3,no,no,453,6,3,226
+listed by the registry only,other reference,0-0.3,yes,no,48,6,3,24
+listed by the registry only,other reference,0.3-0.5,no,no,28,1,0,0
+listed by the registry only,other reference,0.3-0.5,yes,no,8,1,0,0
+listed by the registry only,protocol,0-0.3,no,no,991,31,3,96
+listed by the registry only,protocol,0-0.3,yes,no,237,31,3,23
+listed by the registry only,protocol,0.3-0.5,no,no,21,2,0,0
+listed by the registry only,protocol,0.3-0.5,yes,no,8,2,0,0
+listed by the registry only,results,0-0.3,no,no,9,0,0,3
+listed by the registry only,results,0.3-0.5,no,no,870,31,22,617
+listed by the registry only,results,0.3-0.5,yes,no,131,31,22,93
+listed by the registry only,unrelated,0-0.3,no,no,10119,30,12,4048
+listed by the registry only,unrelated,0-0.3,yes,no,602,30,12,241
+listed by the registry only,unrelated,0.3-0.5,no,no,1097,42,33,862
+listed by the registry only,unrelated,0.3-0.5,yes,no,109,42,33,86
+listed by the registry only,results,0.5-0.8,yes,yes,5013,227,195,4306
+listed by the registry only,results,0.8-1,yes,yes,21985,446,437,21541
+one number,baseline only,0-0.3,yes,no,3382,80,9,380
+one number,baseline only,0.3-0.5,yes,no,768,25,12,369
+one number,baseline only,0.5-0.8,yes,no,1,0,0,0
+one number,can't tell,0-0.3,yes,no,453,1,1,453
+one number,can't tell,0.3-0.5,yes,no,201,5,5,201
+one number,other reference,0-0.3,yes,no,5276,22,4,959
+one number,other reference,0.3-0.5,yes,no,381,9,6,254
+one number,other reference,0.5-0.8,yes,no,1,0,0,0
+one number,protocol,0-0.3,yes,no,9550,84,9,1023
+one number,protocol,0.3-0.5,yes,no,426,13,6,197
+one number,results,0-0.3,yes,no,11,0,0,4
+one number,results,0.3-0.5,yes,no,1203,77,62,969
+one number,unrelated,0-0.3,yes,no,6437,27,14,3338
+one number,unrelated,0.3-0.5,yes,no,601,8,6,451
+one number,results,0.5-0.8,yes,yes,7051,74,55,5241
+one number,results,0.8-1,yes,yes,72768,437,434,72268
+"one number, a protocol by title",baseline only,0-0.3,yes,no,11,3,0,0
+"one number, a protocol by title",baseline only,0-0.3,yes,no,25,2,0,0
+"one number, a protocol by title",baseline only,0.3-0.5,yes,no,1,0,0,0
+"one number, a protocol by title",other reference,0-0.3,yes,no,7,0,0,0
+"one number, a protocol by title",protocol,0-0.3,yes,no,520,164,1,3
+"one number, a protocol by title",protocol,0-0.3,yes,no,1214,108,1,11
+"one number, a protocol by title",protocol,0.3-0.5,yes,no,6,2,0,0
+"one number, a protocol by title",protocol,0.3-0.5,yes,no,27,4,0,0
+"one number, a protocol by title",results,0.3-0.5,yes,no,1,0,0,0
+"one number, a protocol by title",results,0.3-0.5,yes,no,7,0,0,0
+"one number, a protocol by title",results,0.5-0.8,yes,no,5,3,1,2
+"one number, a protocol by title",results,0.5-0.8,yes,no,27,4,0,0
+"one number, a protocol by title",results,0.8-1,yes,no,35,17,15,31
+"one number, a protocol by title",results,0.8-1,yes,no,55,8,8,55
+"one number, a protocol by title",unrelated,0-0.3,yes,no,1,0,0,0
+"one number, a protocol by title",unrelated,0-0.3,yes,no,22,1,0,0
+"one number, a trial report by type",baseline only,0-0.3,yes,no,3699,76,12,584
+"one number, a trial report by type",baseline only,0.3-0.5,yes,no,1250,24,9,469
+"one number, a trial report by type",baseline only,0.5-0.8,yes,no,5,0,0,2
+"one number, a trial report by type",can't tell,0-0.3,yes,no,155,0,0,55
+"one number, a trial report by type",can't tell,0.3-0.5,yes,no,97,0,0,34
+"one number, a trial report by type",other reference,0-0.3,yes,no,835,20,5,209
+"one number, a trial report by type",other reference,0.3-0.5,yes,no,117,0,0,41
+"one number, a trial report by type",protocol,0-0.3,yes,no,2480,51,6,292
+"one number, a trial report by type",protocol,0.3-0.5,yes,no,238,7,7,238
+"one number, a trial report by type",results,0-0.3,yes,no,13,0,0,5
+"one number, a trial report by type",results,0.3-0.5,yes,no,2522,23,18,1974
+"one number, a trial report by type",unrelated,0-0.3,yes,no,8476,66,28,3596
+"one number, a trial report by type",unrelated,0.3-0.5,yes,no,1926,17,15,1699
+"one number, a trial report by type",results,0.5-0.8,yes,yes,14193,41,37,12808
+"one number, a trial report by type",results,0.8-1,yes,yes,189568,505,503,188817
+"one number, tagged as a protocol","no, by rule",,yes,no,37820,157,0,0
+several numbers,baseline only,0-0.3,yes,no,1609,92,12,210
+several numbers,baseline only,0.3-0.5,yes,no,303,13,8,186
+several numbers,can't tell,0-0.3,yes,no,215,2,2,215
+several numbers,can't tell,0.3-0.5,yes,no,51,1,1,51
+several numbers,other reference,0-0.3,yes,no,9667,26,3,1115
+several numbers,other reference,0.3-0.5,yes,no,757,22,10,344
+several numbers,other reference,0.5-0.8,yes,no,5,0,0,1
+several numbers,protocol,0-0.3,yes,no,8337,104,6,481
+several numbers,protocol,0.3-0.5,yes,no,136,8,5,85
+several numbers,results,0-0.3,yes,no,7,0,0,2
+several numbers,results,0.3-0.5,yes,no,1442,38,26,987
+several numbers,unrelated,0-0.3,yes,no,17306,29,5,2984
+several numbers,unrelated,0.3-0.5,yes,no,935,7,7,935
+several numbers,results,0.5-0.8,yes,yes,7043,129,104,5678
+several numbers,results,0.8-1,yes,yes,49845,675,665,49107

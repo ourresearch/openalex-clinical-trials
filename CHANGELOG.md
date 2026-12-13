@@ -8,4 +8,5 @@ First public version.
 
 - **Trial statuses:** ClinicalTrials.gov's eight, with a crosswalk from 47 registries and portals.
 - **Treatment types:** ClinicalTrials.gov's eleven, with a crosswalk from the 23 registries that state a type (of 47 we read) and two international standards.
+- **Papers:** which papers report a trial's results, how we decide, and the verdicts behind the accuracy numbers.
 - **Grouping:** how registrations become one trial, with the verdicts behind the accuracy numbers.

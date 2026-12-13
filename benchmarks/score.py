@@ -7,6 +7,7 @@ Stops with a message at the first thing that doesn't hold. benchmarks/README.md 
 import collections
 import csv
 import json
+import math
 import pathlib
 import sys
 
@@ -102,6 +103,65 @@ def types():
     print(f"    and if Other were added to it: {pct(sum(k for s, k in sets if not any(m11[x] or x == 'OTHER' for x in s)), every)}")
 
 
+def spread(k, n, z=1.96):
+    """The 95% range of a share (Wilson)."""
+    p, d = k / n, 1 + z * z / n
+    mid, half = (p + z * z / (2 * n)) / d, z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
+    return f"{100 * (mid - half):.1f}-{100 * (mid + half):.1f}%"
+
+
+def linking():
+    print("\nPapers that report a trial's results")
+    g = DATA / "linking"
+    full, whole = "full text only", lambda mine: sum(int(r["pairs"]) for r in mine)
+    rs = once(rows(g / "verdicts.csv"), ("registration_number", "work_id"), "linking/verdicts.csv")
+    for r in rs:   # every yes and no follows from the rules in docs/linking-papers.md
+        kind, p = r["found_by"], float(r["model_probability"])
+        never = kind in ("a review, letter or the like", "cites the registry's record only") or r["model_answer"] == "no answer"
+        yes = not never and p >= (0.8 if kind.startswith(full) else 0.5)
+        need(yes == (r["reports_results"] == "yes"), f"linking/verdicts.csv: {r['registration_number']} and {r['work_id']} don't follow the rules")
+    groups = rows(g / "groups.csv")
+    yeses, noes = [r for r in groups if r["reports_results"] == "yes"], [r for r in groups if r["reports_results"] == "no"]
+    need(all(r["linked"] == "yes" for r in yeses), "linking/groups.csv: a yes that isn't linked")
+    for r in groups:
+        need(int(r["judged"]) == 0 or abs(int(r["pairs"]) * int(r["judged_results"]) / int(r["judged"]) - int(r["estimated_results"])) <= 1, f"linking/groups.csv: {r} doesn't add up")
+
+    def agreed(mine):
+        k, n = sum(r["judge_verdict"] == "results" for r in mine), sum(r["judge_verdict"] not in ("can't tell", "no answer") for r in mine)
+        return k, n, f"judge agreed on {pct(k, n)}, range {spread(k, n)}, and couldn't decide {len(mine) - n}"
+
+    right = 0
+    for kind in ("one number, a trial report by type", "one number", "several numbers", "listed by the registry only", full):
+        size = whole(r for r in yeses if r["found_by"].startswith(kind) and (kind == full or r["found_by"] == kind))
+        k, n, say = agreed([r for r in rs if r["found_by"] == kind and (r["reports_results"], r["drawn"], r["after_the_rule_was_fixed"]) == ("yes", "random", "yes")])
+        right += size * k / n
+        print(f"  yes, {kind}: {size:,} links; {say}")
+    print(f"  yes, all together, each kind weighted by its size: {100 * right / whole(yeses):.1f}% of {whole(yeses):,}")
+    print(f"  yes, full text only, registry not loaded: {agreed([r for r in rs if r['found_by'] == full + ', registry not loaded' and r['reports_results'] == 'yes'])[2]}")
+
+    missed = lambda mine: sum(int(r["estimated_results"]) for r in mine)  # noqa: E731
+    linked, review = [r for r in noes if r["linked"] == "yes"], "a review, letter or the like"
+    part = {review: "a review, letter or the like", "one number, tagged as a protocol": "a protocol, or older than the trial", "one number, a protocol by title": "a protocol, or older than the trial",
+            "dated before the trial": "a protocol, or older than the trial", "one number": "outside the full text, the model says no", "several numbers": "outside the full text, the model says no",
+            "one number, a trial report by type": "outside the full text, the model says no", "cites the registry's record only": "only through the registry", "listed by the registry only": "only through the registry"}
+    for name in dict.fromkeys([*part.values(), full, full + ", registry not loaded"]):
+        mine = [r for r in linked if part.get(r["found_by"], r["found_by"]) == name]
+        print(f"  no, {name}: {whole(mine):,} links, about {missed(mine):,} ({100 * missed(mine) / whole(mine):.1f}%) report results; {sum({(r['found_by'], r['model_answer'], r['model_probability']): int(r['judged']) for r in mine}.values())} judged")
+    rest = [r for r in linked if r["found_by"] != review]
+    for name, mine in (("without reviews, letters and the like", rest), ("all together", linked)):
+        print(f"  no, {name}: {whole(mine):,} links, about {missed(mine):,} ({100 * missed(mine) / whole(mine):.1f}%) report results")
+    print(f"  a yes goes to {100 * missed(yeses) / (missed(yeses) + missed(noes)):.0f}% of the results papers among the pairs we looked at")
+
+    hand = once(rows(g / "hand_search.csv"), ("registration_number",), "linking/hand_search.csv")
+    found, none = [r for r in hand if r["people_found"] == "paper"], [r for r in hand if r["people_found"] == "none"]
+    says, some = collections.Counter(r["openalex_says"] for r in found), lambda mine: sum(int(r["results_papers_in_openalex"]) > 0 for r in mine)
+    print(f"  against people's searches, {len(hand):,} trials: they found a paper for {len(found):,}; we have a results paper for {pct(some(found), len(found))} of those")
+    print(f"    their paper is results of the right trial for {pct(says['results'], len(found))}; linked, but not as results, {says['linked, not results']};"
+          f" not linked {says['not linked']}, not in OpenAlex {says['not in OpenAlex']}")
+    print(f"    they found nothing for {len(none)}; we have a results paper for {some(none)}, the first one out after they stopped searching for"
+          f" {sum(r['first_results_paper_in_openalex'] > r['searched_until'] for r in none if r['first_results_paper_in_openalex'])}")
+
+
 def grouping():
     print("\nGrouping registrations into trials")
     g = DATA / "grouping"
@@ -165,4 +225,5 @@ if __name__ == "__main__":
     check_crosswalks()
     statuses()
     types()
+    linking()
     grouping()
