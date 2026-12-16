@@ -56,9 +56,10 @@ Explained in [when two registrations are one trial](../docs/grouping-registratio
 | `second_reader.csv` | The second reader on pairs the reviewer called the same with medium confidence, and on controls. `drawn_as` says which: `known same` and `known different` have a known answer |
 | `screen.csv` | The small model that reads near titles first, beside the reviewer's verdict on the same pairs |
 | `blind_test.csv` | 343 records with their printed number hidden: how many near titles the search found, whether the printed trial was one of them, the trial the record joined, and the outcome |
-| `no_match_test.csv` | The same test with the record's right trial taken away, for the 258 records that still had a near title |
+| `no_match_test.csv` | The same test with the record's right trial taken away (342 records: one whose right trial is unclear is left out). `near_titles` is 0 where nothing else was near |
 | `read_by_hand.csv` | Every record of these tests that we read ourselves because it joined another trial than the one it prints, or none: the right trial, and why |
 | `hidden_trial_search.csv` | The search for duplicates, on records whose trial we knew |
+| `duplicate_checks.csv` | Each registry's duplicate check before it was added: records that would have started a trial of their own, and the trial the search found already held, if any, with the model's confidence |
 
 The known answers come from the numbers registrants print, and those are sometimes a related study's. Where a join and the printed number disagreed, we read both records. Where they agreed, we didn't.
 

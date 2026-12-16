@@ -36,7 +36,7 @@ We chose one record for the whole trial because people ask about trials: how man
 - one prints the other's number;
 - both print the same EU trial number;
 - both print the same sponsor's protocol code, and the sponsor or most of the title agrees;
-- their titles mean nearly the same thing, in any language. We turn each title into a vector with [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B). From each other registry, a record gets up to eight records with the nearest titles: those with a cosine similarity of at least 0.75 that are within 0.06 of the best one.
+- their titles mean nearly the same thing, in any language. A small model, Claude Haiku 5.5, first writes the two English titles ClinicalTrials.gov would give each national record: one for the public and one with the design, the treatment and the condition. We turn every title into a vector with [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B). Each of a record's titles, its own and the two English ones, gets a list from each other registry: up to eight records with the nearest titles, within 0.06 of the best one. The nearest must reach a cosine similarity of 0.80 on ClinicalTrials.gov, 0.85 on ISRCTN and 0.75 elsewhere.
 
 **2. Join the plain cases by rule.** The rule needs two things: a shared number, and records that agree.
 
@@ -58,7 +58,9 @@ When a pair rests on titles alone, a model must also have read and rejected ever
 
 **5. Check the whole group.** The strongest evidence joins first: printed numbers, then codes, then titles. A trial holds at most five registrations and at most one from each registry. The limit of five stops one wrong link from chaining many trials together. It is a safeguard for now: few trials reach it with eight registries, and we expect to raise it as we add more. Two records that were judged different never end up in one trial through a third. And a third registry's record can't be the only thing that links a ClinicalTrials.gov trial to an ISRCTN one, because those two are matched with each other first, by a rule we checked by hand.
 
-**6. If it is still open, wait.** A new record that may belong to a trial we already have is left out of OpenAlex until that is settled. A trial that is missing is easier to fix than one that is there twice. But a wait can be long: the models read a pair again only when one of the two records changes.
+**6. Take one more look before a record starts a trial.** The lists in step 1 are short, so a record whose title has many neighbours can miss its own trial. So a national record that would start a trial of its own gets one longer list first: its 12 nearest titles on ClinicalTrials.gov and ISRCTN, its 20 nearest among the ClinicalTrials.gov trials with a site in the record's own country, and up to 8 records that share a number or an acronym with it. The small model names up to three that could be the same study, and those are read like any other pair, in steps 3 to 5. This look can only add pairs to read. It never joins two records by itself.
+
+**7. If it is still open, wait.** A new record that may belong to a trial we already have is left out of OpenAlex until that is settled, and so is one that prints another registry's number without being joined to it. A trial that is missing is easier to fix than one that is there twice. But a wait can be long: the models read a pair again only when one of the two records changes.
 
 No rule joins two records on their titles alone: a model always reads both first. All of this runs every night on new and changed records, and the [code is public](https://github.com/ourresearch/openalex-walden/tree/main/notebooks/clinical_trials/sources/registry_pairs).
 
@@ -83,20 +85,20 @@ It called 10 of the other 11 the same with medium confidence. We added the secon
 
 The small model that reads near titles first kept all 186 pairs that the first model was sure of, and dropped 260 of 285 near titles drawn at random. Neither saw the printed numbers.
 
-**A record with its number hidden.** Can we find a record's trial without its number? We took 343 that print a ClinicalTrials.gov number, nearly all of them Swiss or Argentine and so mostly in German, French or Spanish. We drew 200 at random, and chose the other 143 because a sister trial looks much like theirs. We removed the number from both records and ran the steps above, looking for pairs by title only.
+**A record with its number hidden.** Can we find a record's trial without its number? We took 343 that print a ClinicalTrials.gov number, most of them Swiss or Argentine and some French, so mostly in German, Spanish or French. We drew 200 at random, and chose the other 143 because a sister trial looks much like theirs. We removed the number from both records and ran steps 1 to 5 and 7 above, looking for pairs by title only. Step 6, the one more look, runs only in the nightly build, so this test leaves it out.
 
 | What happened | Drawn at random | Chosen for a look-alike |
 |---|---:|---:|
-| Joined the trial whose number it prints | 142 | 106 |
-| Joined another trial | 2 | 4 |
-| Left to wait | 30 | 19 |
-| Started a trial of its own | 26 | 14 |
+| Joined the trial whose number it prints | 147 | 111 |
+| Joined another trial | 2 | 6 |
+| Left to wait | 45 | 24 |
+| Started a trial of its own | 6 | 2 |
 
-We read the six that joined another trial, and in each the join is right and the printed number is a related study's. One is a [Swiss record](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/44869) titled LEAP-003, a trial of two cancer drugs. It prints the number of [LEAP-004](https://clinicaltrials.gov/study/NCT03776136). We joined it to [LEAP-003](https://clinicaltrials.gov/study/NCT03820986). We didn't read the 248 that joined the trial they print.
+We read the eight that joined another trial, and in each the join is right and the printed number is a related study's. One is a [Swiss record](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/44869) titled LEAP-003, a trial of two cancer drugs. It prints the number of [LEAP-004](https://clinicaltrials.gov/study/NCT03776136). We joined it to [LEAP-003](https://clinicaltrials.gov/study/NCT03820986). We didn't read the 258 that joined the trial they print.
 
-So none of the 254 joins is known to be wrong. But nearly all of these records have a right trial to find, and a record that has none might be tempted by a look-alike. So we ran the test again with the right trial taken off the list: the one the record prints, or in eight cases the one we had found to be right. 258 of the records still had a similar title to choose from. None joined one of those: 12 were left to wait, and the rest started a trial of their own, which is then the right answer.
+So none of the 266 joins is known to be wrong. But nearly all of these records have a right trial to find, and a record that has none might be tempted by a look-alike. So we ran the test again with the right trial taken off the list: the one the record prints, or in eight cases the one we had found to be right. 317 of the records still had a similar title to choose from. None joined any trial: 150 were left to wait, and the rest started a trial of their own, which is then the right answer.
 
-The misses are in the last row of the table. We read all 40 of those records. At least 37 have a trial on ClinicalTrials.gov already, so each would become a second copy of it. For most of them, the title search never found the right one, because a Swiss record often has a title for the public and not the scientific one. One is called just ["PEERLESS-Studie"](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/60873).
+The misses are in the last row of the first table. We read all eight of those records, and each has its trial on ClinicalTrials.gov already, so each would become a second copy of it. In every case the title search never found the right one, because the two titles say it differently. The [Swiss record of FREEBASE](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/52544) calls it "a new, holistic exercise programme for patients after obesity surgery", and [ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT04413812) calls it "Fostering Exercise After Bariatric Surgery". Step 6 was added after this test to catch records like these.
 
 This doesn't tell us how many of the records that really print no number will be duplicates. All of these print one, so they have a ClinicalTrials.gov record to find. Many of the others may have none.
 
@@ -109,6 +111,19 @@ This doesn't tell us how many of the records that really print no number will be
 | Germany (DRKS) | 27 of 28 |
 | France (ECLAIRE) | 59 of 60 |
 | Argentina (RENIS) | 58 of 60 |
+
+Then, for each registry, we drew records that the process above would have made new trials, and searched for each. A registry is added only if at most 2 of 100 turn out to be a trial we already hold.
+
+| Registry | Records searched | Already held |
+|---|---:|---:|
+| Germany (DRKS) | 119 | 0 |
+| Switzerland (HumRes) | 100 | 2 |
+| France (ECLAIRE) | 100 | 2 |
+| Canada (Health Canada) | 100 | 1 |
+| Taiwan (TFDA) | 100 | 0 |
+| Argentina (RENIS) | 85, all it had | 2 |
+
+All six passed. One of France's two shows what still slips through: TOPGUN, a trial of a sirolimus gel for lymphatic malformations of the tongue, has the same title in English on both registries ([ECLAIRE 2024-515955-39-01](https://eclaire-api.sante.gouv.fr/R4/ResearchStudy/2024-515955-39-01) and [NCT04128722](https://clinicaltrials.gov/study/NCT04128722)), and the one more look missed it.
 
 The pairs and verdicts behind these numbers are in [benchmarks/data/grouping](../benchmarks/data/grouping), with a line on each record we read by hand. `python3 benchmarks/score.py` counts them again.
 

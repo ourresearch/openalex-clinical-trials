@@ -1,259 +1,343 @@
 record,drawn_as,near_titles,joined_trial,outcome
-eclaire:2022-A01811-42,random,5,,new trial
-eclaire:2023-503708-10-00,random,2,,new trial
-eclaire:2023-506948-17-00,look-alike,2,,new trial
-eclaire:2023-508636-61-00,random,1,,new trial
-eclaire:2023-A02418-37,random,1,,new trial
-eclaire:2024-511740-11-00,look-alike,6,,new trial
-eclaire:2024-516181-11-00,random,1,,new trial
+drks:DRKS00036275,random,7,,new trial
+eclaire:2020-A00468-31,random,7,,new trial
+eclaire:2022-A01811-42,random,13,,new trial
+eclaire:2023-503708-10-00,random,4,,new trial
+eclaire:2023-505483-11-00,random,0,,new trial
+eclaire:2023-506948-17-00,twins,8,,waits
+eclaire:2023-508636-61-00,random,4,,waits
+eclaire:2023-508842-17-00,random,0,,new trial
+eclaire:2023-510567-35-00,random,7,,new trial
+eclaire:2023-A02418-37,random,0,,new trial
+eclaire:2024-511740-11-00,twins,7,,waits
+eclaire:2024-516181-11-00,random,2,,new trial
+eclaire:2024-518895-30-00,random,2,,new trial
+eclaire:2024-519871-24-00,random,0,,new trial
+eclaire:2024-A01170-47,random,0,,new trial
 eclaire:2024-A01536-41,random,7,,new trial
-eclaire:2025-523590-42-00,look-alike,1,,new trial
-eclaire:2025-524209-34-00,look-alike,2,,new trial
-humres:SNCTP000000058,look-alike,8,,waits
-humres:SNCTP000000323,random,2,,new trial
-humres:SNCTP000000324,random,3,,new trial
-humres:SNCTP000000359,random,5,,new trial
-humres:SNCTP000000505,random,8,,new trial
-humres:SNCTP000000511,look-alike,7,,new trial
-humres:SNCTP000000608,look-alike,3,,new trial
-humres:SNCTP000000624,random,1,,new trial
-humres:SNCTP000000927,look-alike,6,,new trial
-humres:SNCTP000000971,random,7,,new trial
-humres:SNCTP000000972,look-alike,7,,new trial
-humres:SNCTP000000985,random,7,,new trial
-humres:SNCTP000001038,look-alike,7,,new trial
+eclaire:2025-521144-38-00,random,2,,new trial
+eclaire:2025-523213-29-00,random,1,,new trial
+eclaire:2025-523590-42-00,twins,9,,waits
+eclaire:2025-524209-34-00,twins,7,,waits
+eclaire:2025-524493-42-00,random,0,,new trial
+eclaire:2025-A00051-48,random,0,,new trial
+eclaire:2026-525171-20-00,random,0,,new trial
+eclaire:2026-525959-86-00,random,1,,waits
+humres:SNCTP000000058,twins,14,,waits
+humres:SNCTP000000323,random,10,,new trial
+humres:SNCTP000000324,random,5,,new trial
+humres:SNCTP000000359,random,9,,new trial
+humres:SNCTP000000505,random,17,,waits
+humres:SNCTP000000511,twins,12,,new trial
+humres:SNCTP000000608,twins,10,,new trial
+humres:SNCTP000000624,random,9,,new trial
+humres:SNCTP000000644,random,13,,new trial
+humres:SNCTP000000927,twins,20,,new trial
+humres:SNCTP000000971,random,12,,waits
+humres:SNCTP000000972,twins,10,,waits
+humres:SNCTP000000985,random,10,,waits
+humres:SNCTP000001038,twins,17,,new trial
 humres:SNCTP000001087,random,1,,new trial
-humres:SNCTP000001150,look-alike,7,,new trial
-humres:SNCTP000001153,random,7,,new trial
-humres:SNCTP000001175,random,7,,new trial
-humres:SNCTP000001195,random,7,,new trial
-humres:SNCTP000001211,random,8,,new trial
-humres:SNCTP000001216,random,5,,new trial
-humres:SNCTP000001235,random,3,,new trial
-humres:SNCTP000001247,look-alike,8,,new trial
-humres:SNCTP000001257,random,7,,new trial
-humres:SNCTP000001259,random,7,,new trial
-humres:SNCTP000001271,look-alike,5,,new trial
-humres:SNCTP000001291,look-alike,2,,new trial
-humres:SNCTP000001296,random,1,,new trial
-humres:SNCTP000001316,look-alike,7,,new trial
-humres:SNCTP000001351,look-alike,1,,new trial
-humres:SNCTP000001447,look-alike,7,,new trial
-humres:SNCTP000001453,look-alike,8,,new trial
-humres:SNCTP000001468,look-alike,2,,new trial
-humres:SNCTP000001476,look-alike,3,,new trial
-humres:SNCTP000001491,random,6,,new trial
+humres:SNCTP000001150,twins,9,,waits
+humres:SNCTP000001153,random,13,,new trial
+humres:SNCTP000001175,random,13,,waits
+humres:SNCTP000001195,random,12,,waits
+humres:SNCTP000001203,random,8,,new trial
+humres:SNCTP000001211,random,20,,new trial
+humres:SNCTP000001216,random,3,,new trial
+humres:SNCTP000001235,random,9,,waits
+humres:SNCTP000001247,twins,13,,new trial
+humres:SNCTP000001257,random,12,,waits
+humres:SNCTP000001259,random,10,,waits
+humres:SNCTP000001271,twins,8,,waits
+humres:SNCTP000001291,twins,13,,waits
+humres:SNCTP000001296,random,3,,waits
+humres:SNCTP000001316,twins,12,,new trial
+humres:SNCTP000001351,twins,10,,waits
+humres:SNCTP000001389,random,1,,new trial
+humres:SNCTP000001447,twins,4,,new trial
+humres:SNCTP000001453,twins,16,,waits
+humres:SNCTP000001454,random,3,,new trial
+humres:SNCTP000001468,twins,4,,new trial
+humres:SNCTP000001476,twins,8,,waits
+humres:SNCTP000001491,random,13,,waits
 humres:SNCTP000001501,random,1,,new trial
-humres:SNCTP000001715,random,1,,waits
-humres:SNCTP000001824,random,4,,new trial
-humres:SNCTP000001847,random,7,,new trial
-humres:SNCTP000001862,look-alike,7,,new trial
-humres:SNCTP000001917,look-alike,7,,new trial
-humres:SNCTP000001971,look-alike,7,,new trial
-humres:SNCTP000002002,look-alike,8,,new trial
-humres:SNCTP000002039,random,1,,new trial
-humres:SNCTP000002047,look-alike,2,,new trial
-humres:SNCTP000002056,look-alike,1,,new trial
-humres:SNCTP000002059,random,7,,new trial
+humres:SNCTP000001678,random,2,,new trial
+humres:SNCTP000001712,random,8,,new trial
+humres:SNCTP000001715,random,5,,waits
+humres:SNCTP000001751,random,7,,new trial
+humres:SNCTP000001786,random,0,,new trial
+humres:SNCTP000001824,random,7,,new trial
+humres:SNCTP000001847,random,14,,waits
+humres:SNCTP000001862,twins,8,,new trial
+humres:SNCTP000001917,twins,8,,waits
+humres:SNCTP000001971,twins,13,,waits
+humres:SNCTP000002002,twins,19,,waits
+humres:SNCTP000002029,random,8,,new trial
+humres:SNCTP000002039,random,15,,new trial
+humres:SNCTP000002047,twins,3,,new trial
+humres:SNCTP000002056,twins,7,,new trial
+humres:SNCTP000002059,random,14,,new trial
 humres:SNCTP000002062,random,1,,waits
 humres:SNCTP000002097,random,8,,waits
-humres:SNCTP000002126,look-alike,6,,new trial
-humres:SNCTP000002156,look-alike,8,,new trial
-humres:SNCTP000002173,look-alike,8,,new trial
-humres:SNCTP000002187,random,8,,new trial
-humres:SNCTP000002373,look-alike,8,,new trial
-humres:SNCTP000002393,random,3,,new trial
-humres:SNCTP000002459,look-alike,2,,new trial
-humres:SNCTP000002676,random,7,,new trial
-humres:SNCTP000002685,random,1,,new trial
-humres:SNCTP000002689,random,1,,new trial
-humres:SNCTP000002716,random,7,,new trial
-humres:SNCTP000002762,random,8,,new trial
-humres:SNCTP000002820,look-alike,6,,new trial
-humres:SNCTP000002848,look-alike,3,,new trial
-humres:SNCTP000002871,look-alike,3,,waits
-humres:SNCTP000002888,random,6,,waits
-humres:SNCTP000003094,random,5,,new trial
-humres:SNCTP000003118,random,8,,new trial
-humres:SNCTP000003178,look-alike,2,,waits
-humres:SNCTP000003181,look-alike,4,,new trial
-humres:SNCTP000003185,look-alike,2,,new trial
-humres:SNCTP000003253,look-alike,7,,new trial
-humres:SNCTP000003262,random,8,,waits
-humres:SNCTP000003305,random,8,,new trial
-humres:SNCTP000003316,random,7,,new trial
-humres:SNCTP000003386,random,3,,waits
-humres:SNCTP000003407,look-alike,2,,new trial
-humres:SNCTP000003480,look-alike,7,,new trial
-humres:SNCTP000003527,look-alike,8,,new trial
-humres:SNCTP000003588,random,1,,new trial
-humres:SNCTP000003663,random,6,,new trial
-humres:SNCTP000003668,random,8,,new trial
-humres:SNCTP000003699,look-alike,7,,new trial
-humres:SNCTP000003770,look-alike,2,,new trial
-humres:SNCTP000003837,look-alike,7,,new trial
-humres:SNCTP000003942,random,1,,new trial
-humres:SNCTP000003961,look-alike,8,,new trial
-humres:SNCTP000003964,random,2,,new trial
-humres:SNCTP000004000,random,7,,new trial
-humres:SNCTP000004017,look-alike,7,,new trial
-humres:SNCTP000004066,random,7,,new trial
-humres:SNCTP000004099,random,1,,new trial
-humres:SNCTP000004116,random,2,,new trial
-humres:SNCTP000004198,look-alike,2,,new trial
-humres:SNCTP000004297,random,1,,new trial
-humres:SNCTP000004340,look-alike,7,,new trial
-humres:SNCTP000004361,look-alike,7,,new trial
-humres:SNCTP000004378,look-alike,7,,new trial
-humres:SNCTP000004394,random,1,,new trial
-humres:SNCTP000004395,look-alike,3,,new trial
-humres:SNCTP000004418,look-alike,7,,new trial
-humres:SNCTP000004448,random,5,,new trial
-humres:SNCTP000004451,random,6,,new trial
-humres:SNCTP000004493,random,8,,new trial
-humres:SNCTP000004515,random,7,,new trial
-humres:SNCTP000004517,random,7,,new trial
-humres:SNCTP000004556,random,3,,waits
-humres:SNCTP000004595,look-alike,2,,new trial
-humres:SNCTP000004706,random,7,,new trial
+humres:SNCTP000002126,twins,1,,new trial
+humres:SNCTP000002156,twins,12,,waits
+humres:SNCTP000002173,twins,17,,new trial
+humres:SNCTP000002187,random,11,,new trial
+humres:SNCTP000002334,random,9,,new trial
+humres:SNCTP000002373,twins,12,,waits
+humres:SNCTP000002393,random,6,,new trial
+humres:SNCTP000002459,twins,13,,waits
+humres:SNCTP000002638,random,2,,new trial
+humres:SNCTP000002640,random,7,,new trial
+humres:SNCTP000002676,random,12,,waits
+humres:SNCTP000002685,random,7,,new trial
+humres:SNCTP000002689,random,9,,new trial
+humres:SNCTP000002716,random,16,,waits
+humres:SNCTP000002762,random,13,,new trial
+humres:SNCTP000002811,random,1,,new trial
+humres:SNCTP000002820,twins,11,,new trial
+humres:SNCTP000002848,twins,6,,waits
+humres:SNCTP000002871,twins,8,,waits
+humres:SNCTP000002888,random,11,,waits
+humres:SNCTP000003062,random,10,,new trial
+humres:SNCTP000003078,random,0,,new trial
+humres:SNCTP000003094,random,10,,waits
+humres:SNCTP000003118,random,15,,new trial
+humres:SNCTP000003148,random,0,,new trial
+humres:SNCTP000003178,twins,12,,waits
+humres:SNCTP000003181,twins,6,,waits
+humres:SNCTP000003185,twins,7,,waits
+humres:SNCTP000003253,twins,11,,new trial
+humres:SNCTP000003262,random,17,,waits
+humres:SNCTP000003279,random,8,,new trial
+humres:SNCTP000003297,random,5,,new trial
+humres:SNCTP000003305,random,8,,waits
+humres:SNCTP000003314,random,16,,waits
+humres:SNCTP000003316,random,10,,waits
+humres:SNCTP000003386,random,11,,waits
+humres:SNCTP000003407,twins,2,,waits
+humres:SNCTP000003480,twins,7,,new trial
+humres:SNCTP000003527,twins,20,,waits
+humres:SNCTP000003588,random,11,,waits
+humres:SNCTP000003663,random,10,,waits
+humres:SNCTP000003668,random,14,,waits
+humres:SNCTP000003699,twins,7,,waits
+humres:SNCTP000003767,random,7,,new trial
+humres:SNCTP000003770,twins,13,,waits
+humres:SNCTP000003837,twins,12,,new trial
+humres:SNCTP000003920,random,7,,new trial
+humres:SNCTP000003932,random,7,,new trial
+humres:SNCTP000003942,random,8,,new trial
+humres:SNCTP000003961,twins,13,,new trial
+humres:SNCTP000003964,random,7,,waits
+humres:SNCTP000004000,random,17,,new trial
+humres:SNCTP000004013,random,0,,new trial
+humres:SNCTP000004017,twins,8,,waits
+humres:SNCTP000004066,random,11,,new trial
+humres:SNCTP000004099,random,12,,new trial
+humres:SNCTP000004111,random,7,,new trial
+humres:SNCTP000004116,random,7,,waits
+humres:SNCTP000004198,twins,8,,waits
+humres:SNCTP000004271,random,7,,new trial
+humres:SNCTP000004297,random,9,,new trial
+humres:SNCTP000004340,twins,9,,waits
+humres:SNCTP000004361,twins,7,,waits
+humres:SNCTP000004378,twins,11,,waits
+humres:SNCTP000004394,random,13,,new trial
+humres:SNCTP000004395,twins,3,,waits
+humres:SNCTP000004418,twins,10,,waits
+humres:SNCTP000004421,random,14,,new trial
+humres:SNCTP000004448,random,9,,new trial
+humres:SNCTP000004451,random,8,,waits
+humres:SNCTP000004489,random,15,,new trial
+humres:SNCTP000004493,random,22,,new trial
+humres:SNCTP000004515,random,20,,new trial
+humres:SNCTP000004517,random,10,,new trial
+humres:SNCTP000004556,random,8,,waits
+humres:SNCTP000004595,twins,2,,new trial
+humres:SNCTP000004618,random,9,,waits
+humres:SNCTP000004671,random,2,,new trial
+humres:SNCTP000004706,random,13,,waits
 humres:SNCTP000004714,random,7,,new trial
-humres:SNCTP000004841,look-alike,1,,new trial
-humres:SNCTP000005331,random,7,,new trial
-humres:SNCTP000005363,look-alike,7,,new trial
-humres:SNCTP000005451,random,4,,new trial
-humres:SNCTP000005515,look-alike,7,,new trial
-humres:SNCTP000005516,look-alike,7,,new trial
-humres:SNCTP000005530,random,8,,new trial
-humres:SNCTP000005762,random,7,,new trial
-humres:SNCTP000005789,look-alike,3,,new trial
-humres:SNCTP000005976,random,2,,new trial
-humres:SNCTP000006071,random,7,,new trial
-humres:SNCTP000006368,random,1,,new trial
-humres:SNCTP000006509,random,1,,new trial
-humres:SNCTP000006525,look-alike,1,,new trial
-humres:SNCTP000006530,random,1,,new trial
-humres:SNCTP000006885,look-alike,1,,new trial
-renis:IS000066,look-alike,7,,new trial
-renis:IS000079,random,8,,new trial
-renis:IS000209,look-alike,3,,new trial
-renis:IS000253,look-alike,1,,new trial
-renis:IS000259,look-alike,7,,new trial
-renis:IS000277,random,3,,new trial
-renis:IS000290,random,7,,new trial
-renis:IS000313,random,3,,new trial
-renis:IS000324,look-alike,2,,new trial
-renis:IS000336,look-alike,6,,new trial
-renis:IS000346,look-alike,2,,new trial
-renis:IS000356,look-alike,1,,new trial
-renis:IS000372,look-alike,2,,new trial
-renis:IS000374,look-alike,1,,new trial
-renis:IS000386,random,7,,new trial
-renis:IS000425,look-alike,2,,new trial
-renis:IS000538,look-alike,5,,new trial
-renis:IS000544,random,2,,new trial
-renis:IS000603,look-alike,7,,new trial
-renis:IS000607,random,7,,new trial
-renis:IS000656,random,2,,new trial
-renis:IS000687,random,7,,new trial
-renis:IS000689,random,7,,new trial
-renis:IS000891,look-alike,7,,new trial
-renis:IS000906,look-alike,7,,new trial
-renis:IS000977,look-alike,7,,new trial
-renis:IS001000,random,7,,new trial
-renis:IS001105,look-alike,6,,new trial
-renis:IS001152,look-alike,8,,new trial
-renis:IS001158,look-alike,7,,new trial
-renis:IS001179,random,7,,new trial
-renis:IS001181,look-alike,4,,new trial
-renis:IS001193,random,7,,new trial
+humres:SNCTP000004811,random,7,,new trial
+humres:SNCTP000004841,twins,7,,new trial
+humres:SNCTP000004842,random,7,,new trial
+humres:SNCTP000004921,random,4,,new trial
+humres:SNCTP000004994,random,11,,new trial
+humres:SNCTP000005062,random,6,,new trial
+humres:SNCTP000005135,random,7,,new trial
+humres:SNCTP000005331,random,13,,new trial
+humres:SNCTP000005363,twins,11,,waits
+humres:SNCTP000005375,random,0,,new trial
+humres:SNCTP000005425,random,0,,new trial
+humres:SNCTP000005451,random,13,,waits
+humres:SNCTP000005515,twins,9,,waits
+humres:SNCTP000005516,twins,9,,waits
+humres:SNCTP000005530,random,5,,new trial
+humres:SNCTP000005732,random,0,,new trial
+humres:SNCTP000005762,random,12,,waits
+humres:SNCTP000005782,random,0,,new trial
+humres:SNCTP000005789,twins,10,,new trial
+humres:SNCTP000005920,random,5,,waits
+humres:SNCTP000005955,random,10,,new trial
+humres:SNCTP000005961,random,7,,new trial
+humres:SNCTP000005966,random,0,,new trial
+humres:SNCTP000005976,random,2,,waits
+humres:SNCTP000006021,random,1,,new trial
+humres:SNCTP000006030,random,2,,new trial
+humres:SNCTP000006050,random,5,,new trial
+humres:SNCTP000006071,random,12,,new trial
+humres:SNCTP000006137,random,11,,waits
+humres:SNCTP000006174,random,8,,waits
+humres:SNCTP000006207,random,7,,new trial
+humres:SNCTP000006236,random,12,,new trial
+humres:SNCTP000006292,random,3,,new trial
+humres:SNCTP000006368,random,1,,waits
+humres:SNCTP000006509,random,2,,new trial
+humres:SNCTP000006525,twins,7,,waits
+humres:SNCTP000006530,random,2,,new trial
+humres:SNCTP000006651,random,6,,new trial
+humres:SNCTP000006806,random,7,,new trial
+humres:SNCTP000006872,random,7,,new trial
+humres:SNCTP000006885,twins,1,,new trial
+humres:SNCTP000006960,random,7,,new trial
+humres:SNCTP000007113,random,12,,new trial
+renis:IS000066,twins,14,,new trial
+renis:IS000079,random,9,,new trial
+renis:IS000209,twins,5,,new trial
+renis:IS000253,twins,7,,new trial
+renis:IS000259,twins,10,,new trial
+renis:IS000277,random,9,,waits
+renis:IS000290,random,12,,new trial
+renis:IS000313,random,8,,waits
+renis:IS000324,twins,8,,new trial
+renis:IS000336,twins,12,,new trial
+renis:IS000346,twins,2,,waits
+renis:IS000356,twins,4,,waits
+renis:IS000372,twins,7,,new trial
+renis:IS000374,twins,1,,new trial
+renis:IS000386,random,9,,waits
+renis:IS000425,twins,5,,waits
+renis:IS000538,twins,14,,waits
+renis:IS000544,random,13,,waits
+renis:IS000603,twins,9,,waits
+renis:IS000607,random,10,,waits
+renis:IS000656,random,3,,new trial
+renis:IS000687,random,11,,waits
+renis:IS000689,random,9,,waits
+renis:IS000891,twins,10,,waits
+renis:IS000906,twins,10,,new trial
+renis:IS000977,twins,8,,waits
+renis:IS001000,random,12,,waits
+renis:IS001105,twins,9,,waits
+renis:IS001152,twins,15,,new trial
+renis:IS001158,twins,13,,waits
+renis:IS001179,random,16,,waits
+renis:IS001181,twins,10,,waits
+renis:IS001193,random,10,,new trial
 renis:IS001203,random,6,,waits
-renis:IS001212,random,7,,new trial
-renis:IS001215,look-alike,7,,new trial
-renis:IS001223,look-alike,6,,new trial
-renis:IS001234,look-alike,5,,new trial
-renis:IS001252,look-alike,2,,new trial
-renis:IS001300,look-alike,7,,new trial
-renis:IS001390,look-alike,7,,new trial
-renis:IS001413,look-alike,7,,new trial
-renis:IS001498,look-alike,4,,new trial
-renis:IS001545,look-alike,3,,new trial
-renis:IS001577,look-alike,7,,new trial
-renis:IS001615,look-alike,7,,new trial
-renis:IS001644,look-alike,7,,new trial
-renis:IS001795,look-alike,3,,new trial
-renis:IS001797,look-alike,7,,new trial
-renis:IS001799,look-alike,7,,new trial
-renis:IS001819,random,4,,new trial
-renis:IS001829,random,1,,new trial
-renis:IS001840,random,7,,new trial
-renis:IS001884,random,1,,new trial
-renis:IS001932,random,5,,new trial
-renis:IS002001,look-alike,7,,new trial
-renis:IS002064,look-alike,5,,new trial
-renis:IS002158,random,7,,new trial
-renis:IS002266,look-alike,7,,new trial
-renis:IS002296,random,4,,new trial
-renis:IS002302,look-alike,3,,new trial
-renis:IS002340,random,3,,new trial
-renis:IS002358,look-alike,2,,new trial
-renis:IS002428,look-alike,7,,new trial
-renis:IS002437,random,7,,new trial
-renis:IS002446,look-alike,7,,new trial
-renis:IS002465,look-alike,1,,new trial
-renis:IS002519,look-alike,2,,new trial
-renis:IS002584,look-alike,7,,new trial
-renis:IS002616,look-alike,7,,new trial
-renis:IS002625,look-alike,7,,new trial
-renis:IS002680,look-alike,4,,new trial
-renis:IS002874,random,7,,new trial
-renis:IS002880,look-alike,7,,new trial
-renis:IS002934,random,1,,new trial
-renis:IS002966,random,6,,new trial
-renis:IS002971,look-alike,1,,new trial
-renis:IS002983,random,1,,new trial
-renis:IS003010,look-alike,1,,new trial
-renis:IS003029,random,4,,new trial
-renis:IS003054,look-alike,7,,new trial
-renis:IS003069,random,7,,new trial
-renis:IS003106,look-alike,7,,new trial
-renis:IS003222,look-alike,3,,new trial
-renis:IS003269,look-alike,4,,new trial
-renis:IS003343,look-alike,2,,new trial
-renis:IS003354,look-alike,3,,new trial
-renis:IS003449,look-alike,7,,new trial
-renis:IS003513,random,7,,new trial
-renis:IS003641,random,1,,new trial
-renis:IS003679,look-alike,3,,new trial
-renis:IS003806,look-alike,7,,new trial
-renis:IS003929,look-alike,2,,new trial
-renis:IS003997,look-alike,3,,new trial
-renis:IS004146,random,4,,new trial
-renis:IS004210,random,1,,new trial
-renis:IS004242,look-alike,8,,new trial
-renis:IS004248,look-alike,1,,new trial
-renis:IS004308,look-alike,2,,new trial
-renis:IS004319,look-alike,2,,new trial
-renis:IS004408,look-alike,3,,new trial
-renis:IS004484,random,2,,new trial
-renis:IS004539,random,2,,new trial
-renis:IS004542,look-alike,7,,new trial
-renis:IS004642,look-alike,3,,new trial
-renis:IS004655,look-alike,2,,new trial
-renis:IS004670,look-alike,1,,new trial
-renis:IS004674,look-alike,6,,new trial
+renis:IS001212,random,10,,waits
+renis:IS001215,twins,12,,waits
+renis:IS001223,twins,10,,waits
+renis:IS001234,twins,5,,waits
+renis:IS001252,twins,6,,waits
+renis:IS001300,twins,8,,new trial
+renis:IS001390,twins,8,,new trial
+renis:IS001413,twins,14,,waits
+renis:IS001498,twins,7,,new trial
+renis:IS001545,twins,3,,new trial
+renis:IS001577,twins,8,,waits
+renis:IS001615,twins,7,,waits
+renis:IS001644,twins,15,,waits
+renis:IS001795,twins,3,,waits
+renis:IS001797,twins,17,,waits
+renis:IS001799,twins,16,,waits
+renis:IS001819,random,9,,new trial
+renis:IS001829,random,0,,new trial
+renis:IS001840,random,12,,waits
+renis:IS001884,random,2,,new trial
+renis:IS001892,random,4,,new trial
+renis:IS001932,random,5,,waits
+renis:IS002001,twins,9,,new trial
+renis:IS002064,twins,7,,waits
+renis:IS002158,random,9,,waits
+renis:IS002266,twins,10,,new trial
+renis:IS002296,random,5,,waits
+renis:IS002302,twins,5,,waits
+renis:IS002326,random,7,,new trial
+renis:IS002340,random,7,,new trial
+renis:IS002358,twins,2,,new trial
+renis:IS002428,twins,10,,waits
+renis:IS002437,random,10,,new trial
+renis:IS002446,twins,5,,waits
+renis:IS002465,twins,3,,waits
+renis:IS002519,twins,9,,waits
+renis:IS002584,twins,9,,new trial
+renis:IS002616,twins,14,,new trial
+renis:IS002625,twins,12,,new trial
+renis:IS002626,random,7,,new trial
+renis:IS002680,twins,5,,waits
+renis:IS002874,random,8,,waits
+renis:IS002880,twins,9,,waits
+renis:IS002934,random,8,,new trial
+renis:IS002966,random,7,,waits
+renis:IS002971,twins,1,,new trial
+renis:IS002983,random,4,,waits
+renis:IS003010,twins,8,,waits
+renis:IS003029,random,6,,waits
+renis:IS003054,twins,1,,new trial
+renis:IS003069,random,3,,waits
+renis:IS003072,random,0,,new trial
+renis:IS003106,twins,4,,new trial
+renis:IS003222,twins,9,,new trial
+renis:IS003269,twins,8,,new trial
+renis:IS003329,random,6,,new trial
+renis:IS003343,twins,3,,new trial
+renis:IS003354,twins,3,,waits
+renis:IS003449,twins,7,,waits
+renis:IS003469,random,0,,new trial
+renis:IS003513,random,0,,new trial
+renis:IS003641,random,6,,new trial
+renis:IS003679,twins,4,,waits
+renis:IS003806,twins,11,,waits
+renis:IS003821,random,3,,waits
+renis:IS003861,random,0,,new trial
+renis:IS003929,twins,2,,waits
+renis:IS003997,twins,10,,new trial
+renis:IS004146,random,10,,new trial
+renis:IS004210,random,2,,new trial
+renis:IS004242,twins,17,,waits
+renis:IS004248,twins,7,,new trial
+renis:IS004308,twins,2,,new trial
+renis:IS004319,twins,4,,waits
+renis:IS004341,random,3,,new trial
+renis:IS004384,random,0,,new trial
+renis:IS004408,twins,7,,new trial
+renis:IS004484,random,9,,waits
+renis:IS004539,random,2,,waits
+renis:IS004542,twins,3,,new trial
+renis:IS004547,random,1,,new trial
+renis:IS004642,twins,3,,waits
+renis:IS004655,twins,4,,waits
+renis:IS004670,twins,11,,new trial
+renis:IS004674,twins,6,,waits
 renis:IS004681,random,1,,new trial
-renis:IS004726,look-alike,4,,new trial
-renis:IS004761,random,2,,new trial
-renis:IS004774,random,2,,new trial
-renis:IS004790,look-alike,7,,new trial
-renis:IS004812,look-alike,7,,new trial
-renis:IS004910,look-alike,7,,waits
-renis:IS004912,random,7,,new trial
-renis:IS004924,random,7,,new trial
-renis:IS004926,look-alike,1,,new trial
-renis:IS004936,look-alike,2,,new trial
-renis:IS004954,look-alike,1,,new trial
-renis:IS004978,look-alike,2,,new trial
-renis:IS005286,look-alike,6,,new trial
-renis:IS005327,look-alike,2,,new trial
-renis:IS005414,random,7,,new trial
+renis:IS004708,random,14,,waits
+renis:IS004726,twins,3,,waits
+renis:IS004761,random,8,,new trial
+renis:IS004774,random,3,,new trial
+renis:IS004790,twins,10,,waits
+renis:IS004812,twins,8,,new trial
+renis:IS004910,twins,8,,waits
+renis:IS004912,random,7,,waits
+renis:IS004924,random,14,,new trial
+renis:IS004926,twins,1,,new trial
+renis:IS004936,twins,3,,new trial
+renis:IS004954,twins,1,,new trial
+renis:IS004978,twins,2,,waits
+renis:IS005079,random,0,,new trial
+renis:IS005100,random,0,,new trial
+renis:IS005286,twins,6,,waits
+renis:IS005327,twins,8,,new trial
+renis:IS005414,random,11,,waits

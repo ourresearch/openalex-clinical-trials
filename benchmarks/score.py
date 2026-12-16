@@ -207,10 +207,20 @@ def grouping():
         print(f"  blind test, {label}: {len(mine)} records; joined the trial they print {c['printed']}, joined another {c['another']}, wait {c['waits']}, start a trial of their own {c['new trial']}")
     other = [r for r in rs if r["joined_trial"] and r["joined_trial"] != r["printed_trial"]]
     need(all(("blind test", r["record"]) in hand for r in other), "a blind-test join to another trial wasn't read")
+    alone = [r for r in rs if r["outcome"] == "new trial"]
+    need(all(("blind test", r["record"]) in hand for r in alone), "a blind-test record that starts a trial of its own wasn't read")
+    held = [r for r in alone if hand[("blind test", r["record"])]["right_trial"]]
+    print(f"    of the {len(alone)} that start a trial of their own, {len(held)} have their trial on ClinicalTrials.gov already (read by hand)")
     for r in other:
         h = hand[("blind test", r["record"])]
         need(h["joined_trial"] == r["joined_trial"] and h["printed_trial"] == r["printed_trial"], f"read_by_hand.csv and blind_test.csv differ on {r['record']}")
         print(f"    {r['record']} joined {r['joined_trial']}, prints {r['printed_trial']}: the join is {'right' if h['join_is_right'] == 'yes' else 'wrong'}")
+    rs = once(rows(g / "duplicate_checks.csv"), ("record",), "duplicate_checks.csv")
+    by = collections.defaultdict(list)
+    for r in rs:
+        by[r["registry"]].append(r)
+    print("  duplicate checks, records that would start a trial and are already held:",
+          ", ".join(f"{k} {sum(bool(r['trial_already_held']) for r in v)} of {len(v)}" for k, v in by.items()))
     rs = once(rows(g / "no_match_test.csv"), ("record",), "no_match_test.csv")
     c = collections.Counter(r["outcome"] for r in rs)
     print(f"  with the right trial taken away: {len(rs)} records; joined a trial {c['joined']}, wait {c['waits']}, start a trial of their own {c['new trial']}")
