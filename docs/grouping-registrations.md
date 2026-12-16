@@ -36,7 +36,7 @@ We chose one record for the whole trial because people ask about trials: how man
 - one prints the other's number;
 - both print the same EU trial number;
 - both print the same sponsor's protocol code, and the sponsor or most of the title agrees;
-- their titles mean nearly the same thing, in any language. A small model, Claude Haiku 5.5, first writes the two English titles ClinicalTrials.gov would give each national record: one for the public and one with the design, the treatment and the condition. We turn every title into a vector with [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B). Each of a record's titles, its own and the two English ones, gets a list from each other registry: up to eight records with the nearest titles, within 0.06 of the best one. The nearest must reach a cosine similarity of 0.80 on ClinicalTrials.gov, 0.85 on ISRCTN and 0.75 elsewhere.
+- their titles mean nearly the same thing, in any language. A small model, Claude Haiku 5.5, first writes the two English titles ClinicalTrials.gov would give each national record: one for the public and one with the design, the treatment and the condition. We turn every title into a vector with [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B). Each of a record's titles, its own and the two English ones, gets a list from each other registry: up to eight records with the nearest titles, within 0.06 of the best one. Each must reach a cosine similarity of 0.80 on ClinicalTrials.gov, 0.85 on ISRCTN and 0.75 elsewhere.
 
 **2. Join the plain cases by rule.** The rule needs two things: a shared number, and records that agree.
 
@@ -96,13 +96,13 @@ The small model that reads near titles first kept all 186 pairs that the first m
 
 We read the eight that joined another trial, and in each the join is right and the printed number is a related study's. One is a [Swiss record](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/44869) titled LEAP-003, a trial of two cancer drugs. It prints the number of [LEAP-004](https://clinicaltrials.gov/study/NCT03776136). We joined it to [LEAP-003](https://clinicaltrials.gov/study/NCT03820986). We didn't read the 258 that joined the trial they print.
 
-So none of the 266 joins is known to be wrong. But nearly all of these records have a right trial to find, and a record that has none might be tempted by a look-alike. So we ran the test again with the right trial taken off the list: the one the record prints, or in eight cases the one we had found to be right. 317 of the records still had a similar title to choose from. None joined any trial: 150 were left to wait, and the rest started a trial of their own, which is then the right answer.
+So none of the 266 joins is known to be wrong. But nearly all of these records have a right trial to find, and a record that has none might be tempted by a look-alike. So we ran the test again with the right trial taken off the list: the one the record prints, or in eight cases the one we had found to be right. We left out one record whose right trial we couldn't tell, so this test has 342. Of them, 317 still had a similar title to choose from. None of the 342 joined any trial: 150 were left to wait, and the other 192 started a trial of their own, which is then the right answer. The price shows here too: even with no right trial to find, nearly half were held back.
 
-The misses are in the last row of the first table. We read all eight of those records, and each has its trial on ClinicalTrials.gov already, so each would become a second copy of it. In every case the title search never found the right one, because the two titles say it differently. The [Swiss record of FREEBASE](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/52544) calls it "a new, holistic exercise programme for patients after obesity surgery", and [ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT04413812) calls it "Fostering Exercise After Bariatric Surgery". Step 6 was added after this test to catch records like these.
+The misses are in the last row of the table above. We read all eight of those records, and each has its trial on ClinicalTrials.gov already, so each would become a second copy of it. In every case the title search never listed the right trial. Often the two titles say it differently: the [Swiss record of FREEBASE](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/52544) calls it "a new, holistic exercise programme for patients after obesity surgery", and [ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT04413812) calls it "Fostering Exercise After Bariatric Surgery". Step 6 was added after this test to catch records like these.
 
 This doesn't tell us how many of the records that really print no number will be duplicates. All of these print one, so they have a ClinicalTrials.gov record to find. Many of the others may have none.
 
-**Looking harder for duplicates.** To find that out, before we add a registry, we take a sample of the records that would become new trials and search for each one with more effort. A model writes the searches, in English, for ClinicalTrials.gov's own search and for ISRCTN, and reads what comes back. That tells us how many duplicates a registry would bring. To know whether the search can be trusted, we first ran it on records whose trial we knew, with the number hidden:
+**Looking harder for duplicates.** To find that out, before we add a registry, we take a sample of the records that would become new trials and search for each one with more effort. A model writes the searches, in English, for ClinicalTrials.gov's own search and for ISRCTN, and reads what comes back. That estimates how often a record we would make a new trial already has one on ClinicalTrials.gov or ISRCTN. The search can miss a match, and it doesn't look in the other national registries. To know whether the search can be trusted, we first ran it on records whose trial we knew, with the number hidden:
 
 | Registry | Its trial was found |
 |---|---:|
@@ -112,9 +112,11 @@ This doesn't tell us how many of the records that really print no number will be
 | France (ECLAIRE) | 59 of 60 |
 | Argentina (RENIS) | 58 of 60 |
 
-Then, for each registry, we drew records that the process above would have made new trials, and searched for each. A registry is added only if at most 2 of 100 turn out to be a trial we already hold.
+Taiwan isn't in this table: we had no such records to test on, so its result below rests on a search we couldn't check there.
 
-| Registry | Records searched | Already held |
+Then, for each registry, we drew 100 records that the process above would have made new trials (Germany 119, over two draws), and searched for each. A registry is added only if the model finds the trial already on ClinicalTrials.gov or ISRCTN for at most 2 of them. We count every match it finds, however unsure. Argentina had only 85 such records, so we searched them all and held it to the same 2.
+
+| Registry | Records searched | Matches found |
 |---|---:|---:|
 | Germany (DRKS) | 119 | 0 |
 | Switzerland (HumRes) | 100 | 2 |
@@ -123,7 +125,7 @@ Then, for each registry, we drew records that the process above would have made 
 | Taiwan (TFDA) | 100 | 0 |
 | Argentina (RENIS) | 85, all it had | 2 |
 
-All six passed. One of France's two shows what still slips through: TOPGUN, a trial of a sirolimus gel for lymphatic malformations of the tongue, has the same title in English on both registries ([ECLAIRE 2024-515955-39-01](https://eclaire-api.sante.gouv.fr/R4/ResearchStudy/2024-515955-39-01) and [NCT04128722](https://clinicaltrials.gov/study/NCT04128722)), and the one more look missed it.
+All six passed. One of France's two shows what still slips through: TOPGUN, a trial of a sirolimus gel for lymphatic malformations of the tongue, has the same title in English on both registries ([ECLAIRE 2024-515955-39-01](https://eclaire-api.sante.gouv.fr/R4/ResearchStudy/2024-515955-39-01) and [NCT04128722](https://clinicaltrials.gov/study/NCT04128722)), and we are still finding out why the one more look missed it.
 
 The pairs and verdicts behind these numbers are in [benchmarks/data/grouping](../benchmarks/data/grouping), with a line on each record we read by hand. `python3 benchmarks/score.py` counts them again.
 
